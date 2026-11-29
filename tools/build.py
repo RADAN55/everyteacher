@@ -727,8 +727,13 @@ wired = 0
 NO_CHROME = {"commercial.html", "video-stage.html", "avatar-stage.html", "timer.html",  # a full-screen stage; no bar, no theme toggle
              "storm-reading-sets.html", "storm-writing-sets.html", "storm-listening-sets.html", "storm-speaking-sets.html",
              "el-special-2026-12-world-interactive.html"}  # Storm Studio engine: own rail, own dark mode; home-button.js links back
+GC_TAG = '<script data-goatcounter="https://elpublishing.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'  # visit counts; hub-chrome.js adds it on every other page
 for page in sorted(ROOT.glob("*.html")):
     if page.name in NO_CHROME:
+        t = page.read_text(encoding="utf-8")
+        if "data-goatcounter" not in t and "</body>" in t:
+            page.write_text(insert_at(t, "</body>", GC_TAG, last=True), encoding="utf-8")
+            changed.append(f"visit counts on {page.name}")
         continue
     s = page.read_text(encoding="utf-8")
     before = s
@@ -752,7 +757,7 @@ if wired:
 # 57 titles for a crawler to follow. all.html is listed first after the root.
 SITE = "https://radan55.github.io/everyteacher/"
 pages = ["", "all.html"] + sorted(
-    f.name for f in ROOT.glob("*.html") if f.name not in {"index.html", "all.html", "video-stage.html", "avatar-stage.html", "timer.html", "offline.html"}
+    f.name for f in ROOT.glob("*.html") if f.name not in {"index.html", "all.html", "video-stage.html", "avatar-stage.html", "timer.html", "offline.html", "my-stats.html"}
 )
 pages += sorted({r["href"] for r in C
                  if not r["ext"] and r["href"].endswith("/")})

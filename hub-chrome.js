@@ -9,6 +9,22 @@
   if (window.__elHubBar) return;
   window.__elHubBar = true;
 
+  /* ---- visit counts (for Richard only) ----------------------------------
+     GoatCounter: no cookies, no personal data, nothing shown to visitors.
+     The dashboard at elpublishing.goatcounter.com needs his login.
+     Some older pages carry the tag themselves; this adds it everywhere else,
+     never twice. my-stats.html turns his own visits off on a device. */
+  (function count() {
+    try {
+      if (document.querySelector("script[data-goatcounter]")) return;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://gc.zgo.at/count.js";
+      s.setAttribute("data-goatcounter", "https://elpublishing.goatcounter.com/count");
+      document.head.appendChild(s);
+    } catch (e) {}
+  })();
+
   /* ---- the app ----------------------------------------------------------
      The hub installs as an app (a PWA): a home-screen icon on a phone or a
      Chromebook, its own window, and the pages you have opened kept on the

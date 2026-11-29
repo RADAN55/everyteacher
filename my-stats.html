@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>/* set the theme before first paint, so nothing flashes white */try{var _t=localStorage.getItem("elhub.theme");document.documentElement.setAttribute("data-theme",_t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>My Stats · EL Publishing</title>
+<link rel="stylesheet" href="theme.css">
+<style>
+  body{margin:0;font-family:Inter,"Source Sans 3",system-ui,sans-serif;background:#F7F4EC;color:#1E2761}
+  main{max-width:560px;margin:0 auto;padding:48px 22px 80px}
+  h1{font-family:Fraunces,Georgia,serif;font-size:2rem;margin:0 0 6px}
+  .kicker{color:#C9A227;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+  .card{background:#fff;border:1px solid #e4dcc6;border-radius:14px;padding:22px;margin:22px 0}
+  .card h2{font-family:Fraunces,Georgia,serif;font-size:1.2rem;margin:0 0 8px}
+  .state{font-size:1.05rem;font-weight:700;margin:10px 0 14px}
+  .state.off{color:#2e7d4f}.state.on{color:#a0522d}
+  a.btn,button{display:inline-block;border:0;border-radius:999px;padding:12px 22px;font:700 1rem inherit;font-family:inherit;cursor:pointer;text-decoration:none}
+  a.btn{background:#1E2761;color:#fff}
+  button{background:#C9A227;color:#1E2761}
+  p{line-height:1.55}
+  small{color:#5a5f7a}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<main>
+  <div class="kicker">Private · not listed on the hub</div>
+  <h1>My Stats</h1>
+  <p>Visit counts for the hub, for you only. Visitors see nothing. No cookies, and no names or personal data are collected.</p>
+
+  <div class="card">
+    <h2>1 · See the numbers</h2>
+    <p>Visits, top pages, where people came from, phone vs. Chromebook, and which states. You'll need to sign in.</p>
+    <a class="btn" href="https://elpublishing.goatcounter.com/" target="_blank" rel="noopener">Open my dashboard</a>
+  </div>
+
+  <div class="card">
+    <h2>2 · Don't count me</h2>
+    <p>Your own visits shouldn't make the numbers look bigger than they are. Turn this on once on each phone, laptop and Chromebook you use.</p>
+    <div id="state" class="state"></div>
+    <button id="toggle" type="button"></button>
+    <p><small>This uses the browser's own storage, so clearing your browser data turns it back off.</small></p>
+  </div>
+</main>
+<script>
+(function(){
+  var st=document.getElementById("state"), b=document.getElementById("toggle");
+  function skipped(){try{return localStorage.getItem("skipgc")==="t"}catch(e){return false}}
+  function show(){
+    var off=skipped();
+    st.className="state "+(off?"off":"on");
+    st.textContent=off?"✓ Your visits on this device are NOT counted.":"Your visits on this device are being counted.";
+    b.textContent=off?"Count me again":"Stop counting me on this device";
+  }
+  b.addEventListener("click",function(){
+    try{ if(skipped()) localStorage.removeItem("skipgc"); else localStorage.setItem("skipgc","t"); }catch(e){}
+    show();
+  });
+  show();
+})();
+</script>
+<script src="hub-chrome.js" defer></script>
+</body>
+</html>
