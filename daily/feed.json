@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T18:27+00:00",
+"updated": "2026-11-29T18:51+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -15,12 +15,12 @@
 {
 "source": "Language Magazine",
 "ok": true,
-"items": 8
+"items": 9
 },
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 14
+"items": 11
 },
 {
 "source": "Cult of Pedagogy",
@@ -40,7 +40,7 @@
 {
 "source": "KQED MindShift",
 "ok": true,
-"items": 9
+"items": 8
 },
 {
 "source": "NPR Education",
@@ -69,10 +69,64 @@
 }
 ],
 "counts": {
-"el": 84,
-"gen": 240
+"el": 87,
+"gen": 241
 },
 "items": [
+{
+"title": "Why School Districts Are Using Corporate Buzzwords to Rebrand School Closures",
+"link": "https://www.the74million.org/article/why-school-districts-are-using-corporate-buzzwords-to-rebrand-school-closures/",
+"source": "The 74",
+"date": "2026-11-29",
+"summary": "A sleek Minneapolis school district webpage markets a “districtwide effort to reimagine a district where every student thrives.” A Tucson, Arizona school district presentation promises that the community is “Reimagining Our Schools Together.” In Fort Worth, Texas, parents can read about how students will be afforded “B",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Research Studies Of The Week",
+"link": "https://larryferlazzo.edublogs.org/2026/11/29/research-studies-of-the-week-217/",
+"source": "Larry Ferlazzo",
+"date": "2026-11-29",
+"summary": "I often write about research studies from various fields and how they can be applied to the classroom. I write individual posts about ones that I think are especially significant, and will continue to do so. However, so many studies are published that it’s hard to keep up. So I’ve started writing a “round-up” […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It.",
+"link": "https://www.the74million.org/article/oklahoma-added-millions-in-childrens-literacy-funding-schools-are-still-waiting-for-it/",
+"source": "The 74",
+"date": "2026-11-29",
+"summary": "OKLAHOMA CITY — While ratcheting up pressure on third-grade reading scores, Oklahoma lawmakers more than doubled state funding for early literacy support, but public school leaders complain they’re still waiting to receive the money. District leaders said the timing of the $43.57 million Strong Readers Act funding, usu",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "My Best Posts That Appeared In November",
+"link": "https://larryferlazzo.edublogs.org/2026/11/29/my-best-posts-that-appeared-in-november-5/",
+"source": "Larry Ferlazzo",
+"date": "2026-11-29",
+"summary": "I regularly highlight my picks for the most useful posts for each month — not including “The Best…” lists. I also use some of them in a more extensive monthly newsletter I send-out. You can see older Best Posts of the Month at Websites Of The Month (more recent lists can be found here). […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Just Sent-Out Free Monthly Email Newsletter",
+"link": "https://larryferlazzo.edublogs.org/2026/11/29/just-sent-out-free-monthly-email-newsletter-101/",
+"source": "Larry Ferlazzo",
+"date": "2026-11-29",
+"summary": "I’ve just mailed out the December issue of my very simple free monthly email newsletter. It has over 3,000 subscribers, and you can subscribe here. Of course, you can also join the tens of thousands of others who subscribe to this blog daily: 7 WAYS YOU CAN SUBSCRIBE TO MY DAILY BLOG POSTS FOR […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "College Board says hackers likely used AI to access student accounts",
+"link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+"source": "NPR Education",
+"date": "2026-11-29",
+"summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "“World AIDS Day” Is On December 1st – Here Are Teaching & Learning Resources",
 "link": "https://larryferlazzo.edublogs.org/2026/11/28/world-aids-day-is-on-december-1st-here-are-teaching-learning-resources-8/",
@@ -88,6 +142,15 @@
 "source": "Larry Ferlazzo",
 "date": "2026-11-28",
 "summary": "Giving students “constraints,” or limitations, in practice and in assignments can be an effective instructional strategy. I’ve published a few posts about, and others have, too. Here are some of them: Setting Up Constraints to Inspire Creative Thinking is from Edutopia. What Is The “Constraints-Led Approach,” The Hotte",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Spanish Growth Worldwide",
+"link": "https://languagemagazine.com/2026/11/28/spanish-growth-worldwide/?utm_source=rss&utm_medium=rss&utm_campaign=spanish-growth-worldwide",
+"source": "Language Magazine",
+"date": "2026-11-28",
+"summary": "Spanish Boom in China Fuels Teacher Demand The number of students learning Spanish in China is growing at an incredible rate, according to figures recently released by the Instituto Cervantes. Enrollments in Spanish as a foreign language courses soared by 12.6% between 2023 and 2025, resulting in a shortage of teachers",
 "bucket": "el",
 "ms": false
 },
@@ -2960,33 +3023,6 @@
 "date": "2026-10-30",
 "summary": "A reorganization of civil rights investigations in education likely means many complaints will never be investigated and others will take years to solve.",
 "bucket": "gen",
-"ms": false
-},
-{
-"title": "Rethinking Performance Assessment",
-"link": "https://www.cultofpedagogy.com/performance-assessments/",
-"source": "Cult of Pedagogy",
-"date": "2026-10-29",
-"summary": "Knowing the content and mastering the skills is one thing. Putting them to use is another. The post Rethinking Performance Assessment first appeared on Cult of Pedagogy .",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Faculty and students show how reporting is done when a university partners with local news",
-"link": "https://theconversation.com/faculty-and-students-show-how-reporting-is-done-when-a-university-partners-with-local-news-292102",
-"source": "The Conversation — Education",
-"date": "2026-10-29",
-"summary": "Some universities are developing innovative arrangements with media outlets where students help report and faculty provide guidance.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "AI Foundations for Learners",
-"link": "https://languagemagazine.com/2026/10/29/ai-foundations-for-learners/?utm_source=rss&utm_medium=rss&utm_campaign=ai-foundations-for-learners",
-"source": "Language Magazine",
-"date": "2026-10-29",
-"summary": "Sara Davila directs students toward responsible and creative use of AI Students today encounter AI across nearly every aspect of their learning, from search engines and writing tools to content recommendations and automated feedback. Students may rely on AI regularly without fully understanding how it works, what it pr",
-"bucket": "el",
 "ms": false
 }
 ]
