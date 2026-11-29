@@ -10,5 +10,17 @@
     "length": "1:34",
     "tool": "Read Your Roster",
     "href": "read-your-roster.html"
+  },
+  {
+    "week": 3,
+    "date": "2026-11-29",
+    "series": "Ed Tech for ELs",
+    "title": "5 Free Tools Already on Your EL Students’ Chromebooks",
+    "blurb": "Read aloud, voice typing, live captions, translation and a reading coach are already built in. Here’s how to turn each one on and one way to use it tomorrow.",
+    "src": "video/chromebook-tools-for-els.mp4",
+    "poster": "video/chromebook-tools-for-els-poster.jpg",
+    "length": "4:08",
+    "tool": "the step-by-step page",
+    "href": "chromebook-tools.html"
   }
 ]
