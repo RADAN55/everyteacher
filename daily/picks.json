@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-28T11:20:17Z",
+  "updated": "2026-11-30T11:20:25Z",
   "picks": [
     {
-      "title": "More Than $1 Million in Funding Awarded to Teams Building AI Tools for Multilingual Classrooms",
-      "url": "https://teachmag.com/funding-awarded-to-ai-tools-for-multilingual-classrooms",
-      "source": "TEACH Magazine",
-      "date": "2026-11-27",
-      "take": "Multilingual by Design gave $350,000 each to three teams building AI tools for teachers of multilingual students: live transcription of small-group math talk, a tool that chunks and glosses grade-level texts, and a math lesson planner keyed to proficiency levels. Pilots run this year in Wisconsin, Massachusetts and Colorado, so nothing ships to Mississippi yet.",
-      "try": "Do the Medley move by hand: cut tomorrow's reading into short chunks and add a one-line definition next to each hard word.",
+      "title": "How a School Stopped Pulling English Learners Out of Class So Often",
+      "url": "https://www.edweek.org/teaching-learning/how-a-school-stopped-pulling-english-learners-out-of-class-so-often/2026/11",
+      "source": "Education Week",
+      "date": "2026-11-19",
+      "take": "Decatur High School in Alabama saw ELs failing ninth-grade math and English while ESL teachers spent their time on pull-out and ACCESS prep. In 2024 they built push-in ninth and tenth grade English and math and a co-taught junior English class. Content teachers slowed down for vocabulary and gave quiet students ways to answer; pacing was the main friction.",
+      "try": "If you co-teach, write down before class which of you leads, who checks vocabulary, and who follows up with the two quietest ELs.",
       "lanes": [
         "Emerging",
         "Progressing",
@@ -15,27 +15,27 @@
       ]
     },
     {
-      "title": "More CCSD students reach English proficiency, but growth targets plateau",
-      "url": "https://www.live5news.com/2026/11/10/more-ccsd-students-reach-english-proficiency-growth-targets-plateau/",
-      "source": "Live 5 News (Charleston, SC)",
-      "date": "2026-11-09",
-      "take": "Charleston County reported more than 1,400 multilingual students reaching proficiency this year, yet only about 36 percent met their individual growth targets, flat for two years. The district credits a harder academic-language test and 1,700 newcomers, and plans to copy practices from schools that moved up. Mississippi's ELPT accountability points work the same way.",
-      "try": "Pull your ELs' last two ELPT scores and sort by growth, not level; the flat students are the ones to plan for first.",
+      "title": "Santa Monica-Malibu schools top state ratings, English learners lag",
+      "url": "https://smdp.com/santa-monica-malibu-schools-post-top-marks-on-state-dashboard-but-long-term-english-learners-lag",
+      "source": "Santa Monica Daily Press",
+      "date": "2026-11-26",
+      "take": "A district with top state ratings in English, science and graduation still earned the lowest rating for long-term English learners in every tested subject; their graduation rate trailed the district by about ten points. Roughly one in five of its ELs has been classified six years or more. Strong averages hide the students ELPT growth points track.",
+      "try": "List your ELs who have been classified five or more years and check whether each one is actually enrolled in grade-level English this semester.",
       "lanes": [
-        "Admin",
-        "Progressing"
+        "Progressing",
+        "Challenge",
+        "Admin"
       ]
     },
     {
-      "title": "How Schools Can Better Support Older English Learners",
-      "url": "https://www.edweek.org/teaching-learning/how-schools-can-better-support-older-english-learners/2026/09",
-      "source": "Education Week",
-      "date": "2026-09-21",
-      "take": "EdWeek lays out four kinds of secondary ELs (newcomers, long-term, near-reclassification, and dually identified) and what each needs. An Oregon study found fewer than one in five ELs get extra instructional time, and two or more high school years of it raised diploma odds. Chelsea, Massachusetts coaches content teachers to teach language inside their classes.",
-      "try": "Check one EL's schedule: if the language-support period is costing them English or an elective, raise it with the counselor this week.",
+      "title": "Multilingual student enrollment declines",
+      "url": "https://www.thesomervilletimes.com/archives/151926",
+      "source": "The Somerville Times",
+      "date": "2026-11-12",
+      "take": "Somerville, Massachusetts reported its multilingual enrollment fell from 1,170 to 1,027 in a year, a steeper drop than overall enrollment. The department credits fewer newcomers arriving over two years plus more students exiting EL status. Mississippi districts are seeing the same mix, and the exits change who still needs service.",
+      "try": "Ask your EL coordinator for this year's newcomer count and exit count side by side, then adjust which students get your pull-out minutes.",
       "lanes": [
         "Newcomer",
-        "Challenge",
         "Admin"
       ]
     }
