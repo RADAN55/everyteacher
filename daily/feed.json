@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T18:51+00:00",
+"updated": "2026-11-30T23:40+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -69,10 +69,154 @@
 }
 ],
 "counts": {
-"el": 87,
-"gen": 241
+"el": 93,
+"gen": 246
 },
 "items": [
+{
+"title": "Schools Think They Do a Good Job Communicating With Families. Parents Disagree.",
+"link": "https://www.edsurge.com/news/schools-think-they-do-a-good-job-communicating-with-families-parents-disagree",
+"source": "EdSurge",
+"date": "2026-11-30",
+"summary": "District leaders lean on social media and push notifications to reach families. A new study finds parents want something else.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Before Selling a Closed School, Reimagine What Its Campus Could Be",
+"link": "https://www.the74million.org/article/before-selling-a-closed-school-reimagine-what-its-campus-could-be/",
+"source": "The 74",
+"date": "2026-11-30",
+"summary": "Declining birthrates, housing affordability, mobility, immigration enforcement and school choice are resulting in decreasing enrollment across U.S. schools. As over 30 states experience these reductions in school population, districts face tough decisions about closures, consolidations, and layoffs of teachers and staf",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "One in Three Texas Students Leaves College Without a Degree, New Study Says",
+"link": "https://www.the74million.org/article/one-in-three-texas-students-leaves-college-without-a-degree-new-study-says/",
+"source": "The 74",
+"date": "2026-11-30",
+"summary": "About one in three Texas students left college without earning a degree — and in the last five years, they accumulated $1.1 billion in student debt, a new study found. Most of those who left did so in the first year of college. Signs that students were academically struggling were apparent as their grade averages […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Officials: 1K Fewer Multilingual Learners Attend Delaware Schools This Year",
+"link": "https://www.the74million.org/article/officials-1k-fewer-multilingual-learners-attend-delaware-schools-this-year/",
+"source": "The 74",
+"date": "2026-11-30",
+"summary": "Delaware schools lost about 1,000 multilingual students over the past year, state education officials said this week — the second year in a row of steep declines for a student population that draws from immigrant communities. The loss comes from a total of more than 19,000 multilingual students across the Delaware’s pu",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "OPINION: We need to let go of the idea that the four-year degree is the only legitimate destination after high school",
+"link": "https://hechingerreport.org/opinion-let-go-of-the-idea-that-four-year-degree-is-the-only-legitimate-destination-after-high-school/",
+"source": "The Hechinger Report",
+"date": "2026-11-30",
+"summary": "The college-for-all era was rooted in something generous: the belief that every student deserves a shot at opportunity. But today, students are finding opportunities through other workforce pathways at growing rates. The post OPINION: We need to let go of the idea that the four-year degree is the only legitimate destin",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "November’s “Best” Lists – There Are Now 2,631 Of Them!",
+"link": "https://larryferlazzo.edublogs.org/2026/11/30/novembers-best-lists-there-are-now-2631-of-them/",
+"source": "Larry Ferlazzo",
+"date": "2026-11-30",
+"summary": "Here’s my regular round-up of new “The Best…” lists I posted this month (you can see all 2,618 of them categorized here – you might also want to check out THREE ACCESSIBLE WAYS TO SEARCH FOR & FIND MY “BEST” LISTS). Here are the lists from this month: The Best Resources For Learning About […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "More than 85% of Chicago’s midterm voters cast ballots for the city’s first fully elected school board",
+"link": "https://www.chalkbeat.org/chicago/2026/11/30/voter-participation-increased-for-2026-school-board-election/",
+"source": "Chalkbeat",
+"date": "2026-11-30",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. More than 85% of Chicago voters who cast a ballot in the 2026 midterms made a pick for school board, according to data ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Memphis charter schools have some of the district’s highest teacher turnover rates",
+"link": "https://www.chalkbeat.org/tennessee/2026/11/30/memphis-charter-schools-face-high-teacher-turnover-rates/",
+"source": "Chalkbeat",
+"date": "2026-11-30",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. When Compass Community School opened in 2018, social studies teacher Kathleen Rice joined around 30 other teachers at t",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Kobi Yamada on Helping Young Children Grasp Big Ideas",
+"link": "https://www.the74million.org/zero2eight/kobi-yamada-on-helping-young-children-grasp-big-ideas/",
+"source": "The 74",
+"date": "2026-11-30",
+"summary": "To grasp an abstract concept, young children need something concrete they can anchor it to — something they can connect to emotionally. In Kobi Yamada’s first book, “What Do You Do With an Idea?,” published in 2014, an idea is represented as an egg with legs and a crown. The words and pictures give young […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners",
+"link": "https://larryferlazzo.edublogs.org/2026/11/29/ive-created-a-new-better-version-of-an-ai-powered-writing-tool-that-researchers-say-can-help-beginning-english-language-learners/",
+"source": "Larry Ferlazzo",
+"date": "2026-11-30",
+"summary": "Editor’s Note: The tool described in this post works best for fifth-graders and above. I’ve also created a similar tool for younger students: Here’s A New AI-Powered Interactive To Help ELLs Write – This Time For Very Young Students Two-and-half years ago, researchers created an AI writing tool that periodically gave E",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Improving kids’ literacy is hard. This state bets that coaching for teachers can help",
+"link": "https://hechingerreport.org/improving-kids-literacy-is-hard-georgia-bets-that-coaching-for-teachers-can-help/",
+"source": "The Hechinger Report",
+"date": "2026-11-30",
+"summary": "VALDOSTA, Ga. — The 16 students in Katelyn Watson’s second-grade classroom were slogging through one of the maddening features of the English language: words that use the same sounds but are spelled different ways — like how the same sound is spelled “tch” in match but “ch” in church. Watson dictated words for her stud",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Here’s A New AI-Powered Interactive To Help ELLs Write – This Time For Very Young Students",
+"link": "https://larryferlazzo.edublogs.org/2026/11/30/heres-a-new-ai-powered-interactive-to-help-ells-write-this-time-for-very-young-students/",
+"source": "Larry Ferlazzo",
+"date": "2026-11-30",
+"summary": "Late last night, while I was watching a great 49ers football game, I had Google Gemini create a free research-backed tool to help Beginning ELLs develop writing skills. You can check it out at I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Connecticut’s New Homeschooling Restrictions Anger Parents",
+"link": "https://www.the74million.org/article/connecticuts-new-homeschooling-restrictions-anger-parents/",
+"source": "The 74",
+"date": "2026-11-30",
+"summary": "In October 2025, the remains of an 11-year-old girl were discovered in New Britain, Connecticut, after police said her mother and others abused and starved her. Two months before her death, the mother alerted a school in Farmington that she was planning to homeschool her daughter. Earlier that year, a 32-year-old Conne",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Classroom Instruction Resources Of The Week",
+"link": "https://larryferlazzo.edublogs.org/2026/11/30/classroom-instruction-resources-of-the-week-563/",
+"source": "Larry Ferlazzo",
+"date": "2026-11-30",
+"summary": "Each week, I publish a post or two containing three or four particularly useful resources on classroom instruction, and you can see them all here. You can also see all my “Best” lists on instructional strategies here. Here are this week’s picks: 6 Evidence-Based Ways to Center a Paper Notebook is from Edutopia. I’m […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "As some colleges strain for students, others with hot majors are bursting at the seams",
+"link": "https://hechingerreport.org/as-some-colleges-strain-for-students-others-with-hot-majors-are-bursting-at-the-seams/",
+"source": "The Hechinger Report",
+"date": "2026-11-30",
+"summary": "CASTINE, Maine — The wooden sailing yacht Wizard, a 1930 Herreshoff just back from winning its division in the world’s biggest wooden boat regatta, glides under blue skies through the wide mouth of the Penobscot River and past historic colonial homes that crowd the shore like spectators. The crew members’ self-assured ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Around The Web In ESL/EFL/ELL",
+"link": "https://larryferlazzo.edublogs.org/2026/11/30/around-the-web-in-esl-efl-ell-388/",
+"source": "Larry Ferlazzo",
+"date": "2026-11-30",
+"summary": "Ten years ago I began this regular feature where I share a few posts and resources from around the Web related to ESL/EFL or to language in general that have caught my attention. You might also be interested in all my Best lists on teaching ELLs. Also, check out A Collection Of My Best […]",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "Why School Districts Are Using Corporate Buzzwords to Rebrand School Closures",
 "link": "https://www.the74million.org/article/why-school-districts-are-using-corporate-buzzwords-to-rebrand-school-closures/",
@@ -2978,51 +3122,6 @@
 "date": "2026-11-02",
 "summary": "Scholastic Children’s Book Group president Sasha Quinton on the reading engagement crisis, the need for greater responsiveness in publishing, and why the industry’s future depends on leaving room for creativity and possibility Reading is not just about skill. It’s about desire. I am deeply passionate about reading enga",
 "bucket": "el",
-"ms": false
-},
-{
-"title": "What the Cornell 7 sexual assault allegations reveal about how parents talk to their kids about rape",
-"link": "https://theconversation.com/what-the-cornell-7-sexual-assault-allegations-reveal-about-how-parents-talk-to-their-kids-about-rape-294629",
-"source": "The Conversation — Education",
-"date": "2026-10-30",
-"summary": "Repeatedly talking about consent with teenagers and young adults is necessary to help them understand the risks of sexual assault.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Philadelphia’s Academy of Natural Sciences just closed – a blow for budding young scientists like me",
-"link": "https://theconversation.com/philadelphias-academy-of-natural-sciences-just-closed-a-blow-for-budding-young-scientists-like-me-293504",
-"source": "The Conversation — Education",
-"date": "2026-10-30",
-"summary": "Generations of young Philadelphians experienced science firsthand by wandering through Dinosaur Hall, examining dozens of wildlife dioramas or visiting the butterfly garden.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Lost Your Spark? Why Parents and Caregivers Should Know About High-functioning Depression",
-"link": "https://ww2.kqed.org/mindshift/2026/10/30/lost-your-spark-why-parents-and-caregivers-should-know-about-high-functioning-depression/",
-"source": "KQED MindShift",
-"date": "2026-10-30",
-"summary": "Always busy, but rarely joyful? Parents and caregivers had the highest anhedonia and high-functioning depression scores in the study. But there's a tool that can help.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Jackson State employees face layoffs amid restrictions on federal funding",
-"link": "https://mississippitoday.org/2026/10/30/jackson-state-layoffs-federal-funding/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-10-30",
-"summary": "Jackson State University is eliminating eight positions amid restrictions on federal funding.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "How moving civil rights enforcement out of the US Department of Education threatens students’ protections from race, sex and disability discrimination",
-"link": "https://theconversation.com/how-moving-civil-rights-enforcement-out-of-the-us-department-of-education-threatens-students-protections-from-race-sex-and-disability-discrimination-288262",
-"source": "The Conversation — Education",
-"date": "2026-10-30",
-"summary": "A reorganization of civil rights investigations in education likely means many complaints will never be investigated and others will take years to solve.",
-"bucket": "gen",
 "ms": false
 }
 ]
