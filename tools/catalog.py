@@ -203,7 +203,7 @@ R = [
   "The first ten days with a young newcomer, and the printables for tomorrow.", False),
  ("showcase.html", "Showcase: Built by Teachers", "classroom", "Gallery", "Open submissions",
   "What other Mississippi teachers made with these tools and chose to share.", False),
- ("tech-radar.html", "Six New Tech Tools for English Learners", "classroom", "Radar", "Updated weekly",
+ ("tech-radar.html", "Thirteen New Tech Tools for English Learners", "classroom", "Radar", "Updated weekly",
   "What is new and free this month, with a classroom use for each lane.", False),
  ("language-bridge-2026-09.html", "The Language Bridge", "classroom", "Bulletin", "Sept 2026",
   "The monthly one-page bulletin for content teachers: five findings, five moves.", False),
