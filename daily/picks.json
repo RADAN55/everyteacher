@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-30T11:20:25Z",
+  "updated": "2026-12-01T11:20:01Z",
   "picks": [
     {
-      "title": "How a School Stopped Pulling English Learners Out of Class So Often",
-      "url": "https://www.edweek.org/teaching-learning/how-a-school-stopped-pulling-english-learners-out-of-class-so-often/2026/11",
+      "title": "Inside a Middle School's Shift to Dual-Language Instruction",
+      "url": "https://www.edweek.org/teaching-learning/inside-a-middle-schools-shift-to-dual-language-instruction/2026/11",
       "source": "Education Week",
-      "date": "2026-11-19",
-      "take": "Decatur High School in Alabama saw ELs failing ninth-grade math and English while ESL teachers spent their time on pull-out and ACCESS prep. In 2024 they built push-in ninth and tenth grade English and math and a co-taught junior English class. Content teachers slowed down for vocabulary and gave quiet students ways to answer; pacing was the main friction.",
-      "try": "If you co-teach, write down before class which of you leads, who checks vocabulary, and who follows up with the two quietest ELs.",
+      "date": "2026-11-30",
+      "take": "A Chelsea, Massachusetts middle school is three years into becoming a 50-50 English/Spanish dual-language school by 2029. Teachers got endorsement training, meet daily by grade level to plan, and teach academic language inside their content. The principal reports better teacher retention, but enrollment has dropped and no achievement data is reported yet.",
+      "try": "Pick the three academic words your lesson cannot work without and teach them explicitly in the first five minutes, with the Spanish cognate where one exists.",
       "lanes": [
         "Emerging",
         "Progressing",
@@ -15,27 +15,27 @@
       ]
     },
     {
-      "title": "Santa Monica-Malibu schools top state ratings, English learners lag",
-      "url": "https://smdp.com/santa-monica-malibu-schools-post-top-marks-on-state-dashboard-but-long-term-english-learners-lag",
-      "source": "Santa Monica Daily Press",
-      "date": "2026-11-26",
-      "take": "A district with top state ratings in English, science and graduation still earned the lowest rating for long-term English learners in every tested subject; their graduation rate trailed the district by about ten points. Roughly one in five of its ELs has been classified six years or more. Strong averages hide the students ELPT growth points track.",
-      "try": "List your ELs who have been classified five or more years and check whether each one is actually enrolled in grade-level English this semester.",
+      "title": "I've Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners",
+      "url": "https://larryferlazzo.edublogs.org/2026/11/29/ive-created-a-new-better-version-of-an-ai-powered-writing-tool-that-researchers-say-can-help-beginning-english-language-learners/",
+      "source": "Larry Ferlazzo",
+      "date": "2026-11-29",
+      "take": "Ferlazzo rebuilt his free, no-login Write In English tool for beginning ELs in fifth grade and up. It offers sentence starters, suggests next words from the most common 1,000, translates into a dozen home languages, flags spelling and capitalization, reads text aloud, and lets a teacher preload a class word bank and share one link through Google Classroom.",
+      "try": "Load ten words from this week's unit into the class word bank, post the link in Classroom, and have newcomers write four sentences with it tomorrow.",
       "lanes": [
-        "Progressing",
-        "Challenge",
-        "Admin"
+        "Newcomer",
+        "Emerging"
       ]
     },
     {
-      "title": "Multilingual student enrollment declines",
-      "url": "https://www.thesomervilletimes.com/archives/151926",
-      "source": "The Somerville Times",
-      "date": "2026-11-12",
-      "take": "Somerville, Massachusetts reported its multilingual enrollment fell from 1,170 to 1,027 in a year, a steeper drop than overall enrollment. The department credits fewer newcomers arriving over two years plus more students exiting EL status. Mississippi districts are seeing the same mix, and the exits change who still needs service.",
-      "try": "Ask your EL coordinator for this year's newcomer count and exit count side by side, then adjust which students get your pull-out minutes.",
+      "title": "Schools Think They Do a Good Job Communicating With Families. Parents Disagree.",
+      "url": "https://www.edsurge.com/news/schools-think-they-do-a-good-job-communicating-with-families-parents-disagree",
+      "source": "EdSurge",
+      "date": "2026-11-30",
+      "take": "A Project Tomorrow report finds 80 percent of district leaders think families are satisfied with communication, while only 56 percent of families agree. Families want specific news about their own child from the teacher, not mass alerts. Over a third of leaders name language as the biggest barrier, and about half want tools that message in families' preferred language.",
+      "try": "Send one two-line note in the family's home language this week about something specific one EL student did well in your class.",
       "lanes": [
         "Newcomer",
+        "Emerging",
         "Admin"
       ]
     }
