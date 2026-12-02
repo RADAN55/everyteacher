@@ -1,41 +1,40 @@
 {
-  "updated": "2026-12-01T11:20:01Z",
+  "updated": "2026-12-02T11:24:56Z",
   "picks": [
     {
-      "title": "Inside a Middle School's Shift to Dual-Language Instruction",
-      "url": "https://www.edweek.org/teaching-learning/inside-a-middle-schools-shift-to-dual-language-instruction/2026/11",
-      "source": "Education Week",
-      "date": "2026-11-30",
-      "take": "A Chelsea, Massachusetts middle school is three years into becoming a 50-50 English/Spanish dual-language school by 2029. Teachers got endorsement training, meet daily by grade level to plan, and teach academic language inside their content. The principal reports better teacher retention, but enrollment has dropped and no achievement data is reported yet.",
-      "try": "Pick the three academic words your lesson cannot work without and teach them explicitly in the first five minutes, with the Spanish cognate where one exists.",
-      "lanes": [
-        "Emerging",
-        "Progressing",
-        "Admin"
-      ]
-    },
-    {
-      "title": "I've Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners",
-      "url": "https://larryferlazzo.edublogs.org/2026/11/29/ive-created-a-new-better-version-of-an-ai-powered-writing-tool-that-researchers-say-can-help-beginning-english-language-learners/",
+      "title": "An Online Dictation Tool For Younger & Older ELLs Is The Latest AI Tool I've Created",
+      "url": "https://larryferlazzo.edublogs.org/2026/12/02/an-online-dictation-tool-for-younger-older-ells-is-the-latest-ai-tool-ive-created/",
       "source": "Larry Ferlazzo",
-      "date": "2026-11-29",
-      "take": "Ferlazzo rebuilt his free, no-login Write In English tool for beginning ELs in fifth grade and up. It offers sentence starters, suggests next words from the most common 1,000, translates into a dozen home languages, flags spelling and capitalization, reads text aloud, and lets a teacher preload a class word bank and share one link through Google Classroom.",
-      "try": "Load ten words from this week's unit into the class word bank, post the link in Classroom, and have newcomers write four sentences with it tomorrow.",
+      "date": "2026-12-02",
+      "take": "Ferlazzo released Listen & Write in English, a free, no-login dictation tool for beginning ELs. Students hear a sentence slowed down or word by word, type it with a scrambled word bank and first-letter hints, and get color-coded spelling feedback. Teachers can load up to eight sentences from their own lesson and share a class link.",
+      "try": "Type four sentences from tomorrow's lesson into the tool, share the class link, and use it as a five-minute warm-up for newcomers.",
       "lanes": [
         "Newcomer",
         "Emerging"
       ]
     },
     {
-      "title": "Schools Think They Do a Good Job Communicating With Families. Parents Disagree.",
-      "url": "https://www.edsurge.com/news/schools-think-they-do-a-good-job-communicating-with-families-parents-disagree",
-      "source": "EdSurge",
-      "date": "2026-11-30",
-      "take": "A Project Tomorrow report finds 80 percent of district leaders think families are satisfied with communication, while only 56 percent of families agree. Families want specific news about their own child from the teacher, not mass alerts. Over a third of leaders name language as the biggest barrier, and about half want tools that message in families' preferred language.",
-      "try": "Send one two-line note in the family's home language this week about something specific one EL student did well in your class.",
+      "title": "Here's A Pronunciation Practice Tool I've Created For Younger & Older English Language Learners",
+      "url": "https://larryferlazzo.edublogs.org/2026/12/01/heres-a-pronunciation-practice-tool-ive-created-for-younger-older-english-language-learners/",
+      "source": "Larry Ferlazzo",
+      "date": "2026-12-01",
+      "take": "A companion tool, Listen & Speak in English, has students hear a model sentence, record themselves, and see each word marked clear or try-again, then compare their voice to the model. Audio stays on the device, no login, and teachers can preload sentences. It gives shy newcomers a low-stakes way to practice speaking before doing it in front of peers.",
+      "try": "Before a class discussion, have ELs rehearse the two question stems you will use in Echo Practice mode on a Chromebook.",
       "lanes": [
         "Newcomer",
-        "Emerging",
+        "Emerging"
+      ]
+    },
+    {
+      "title": "Improving kids' literacy is hard. This state bets that coaching for teachers can help",
+      "url": "https://hechingerreport.org/improving-kids-literacy-is-hard-georgia-bets-that-coaching-for-teachers-can-help/",
+      "source": "The Hechinger Report",
+      "date": "2026-11-30",
+      "take": "Georgia is spending $70 million to put literacy coaches in every K-3 school, following Mississippi, Alabama and South Carolina. Coaches observe, model lessons and help teachers use data; early screener gains showed up in the lowest-performing schools. The piece says nothing about ELs or secondary grades, the gap Mississippi secondary teachers should name when coaching comes up.",
+      "try": "Ask your literacy coach or department lead to observe one lesson this week with a single question: where do my ELs lose the thread?",
+      "lanes": [
+        "Progressing",
+        "Challenge",
         "Admin"
       ]
     }
