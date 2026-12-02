@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T23:40+00:00",
+"updated": "2026-12-02T08:14+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -15,12 +15,12 @@
 {
 "source": "Language Magazine",
 "ok": true,
-"items": 9
+"items": 10
 },
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 11
+"items": 12
 },
 {
 "source": "Cult of Pedagogy",
@@ -69,16 +69,223 @@
 }
 ],
 "counts": {
-"el": 93,
-"gen": 246
+"el": 101,
+"gen": 260
 },
 "items": [
+{
+"title": "Sentences Of The Week",
+"link": "https://larryferlazzo.edublogs.org/2026/12/02/sentences-of-the-week-47/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-02",
+"summary": "I thought readers might, or might not, find this new regular post useful. Each week, I highlight several sentences, with links to their sources, that I find interesting/concerning/useful. And they may, or may not, be directly connected to education. I may also include my own comments or related links. This regular post",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "It’s Great That Schools Schools In English Will Now Require Setting Aside Reading For Pleasure Time, But…..",
+"link": "https://larryferlazzo.edublogs.org/2026/12/02/its-great-that-schools-schools-in-english-will-now-require-setting-aside-reading-for-pleasure-time-but/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-02",
+"summary": "Schools in England must set aside time for pupils to read for pleasure is the headline of a recent article in The Guardian. I’m a big fan of creating reading for pleasure time in class (see The Best Resources Documenting The Effectiveness of Free Voluntary Reading). And, I Think It’s Okay Not To Teach […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Are schools hitting snooze on an easy academic boost?",
+"link": "https://hechingerreport.org/are-schools-hitting-snooze-on-an-easy-academic-boost/",
+"source": "The Hechinger Report",
+"date": "2026-12-02",
+"summary": "LAS VEGAS — On a warm fall morning, students shuffled toward a check-in station, swiped their identification cards and filed into Palo Verde High School. A steady beeping sound filled the air. Principal Lisa Schumacher gestured toward the orderly line and smiled. Gone was the crowded scene from prior academic years whe",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "An Online Dictation Tool For Younger & Older ELLs Is The Latest AI Tool I’ve Created",
+"link": "https://larryferlazzo.edublogs.org/2026/12/02/an-online-dictation-tool-for-younger-older-ells-is-the-latest-ai-tool-ive-created/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-02",
+"summary": "As regular readers know, I’ve been using Google Gemini to create online tools for ELLs over the past few days. AI has finally reached the point where a tech novice like me can have it create the exact kind of tools I’ve always wanted. In fact, it’s so easy that any ELL teacher can […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "‘The rug’s pulled out’: Costs triple for some student borrowers forced to switch loan programs",
+"link": "https://hechingerreport.org/costs-triple-for-some-student-borrowers-forced-to-switch-loan-programs/",
+"source": "The Hechinger Report",
+"date": "2026-12-01",
+"summary": "Cindy Scott, who just turned 70, expected to coast through retirement. Social Security, a small pension and IRA distributions bring in about $5,000 a month after taxes. But costs are squeezing her. Her mortgage payment on her home in western Oregon has climbed to $2,150. A loan for a new roof tacked on $400 a […] The p",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Where Reading Joy Meets the Science of Reading",
+"link": "https://languagemagazine.com/2026/12/01/where-reading-joy-meets-the-science-of-reading/?utm_source=rss&utm_medium=rss&utm_campaign=where-reading-joy-meets-the-science-of-reading",
+"source": "Language Magazine",
+"date": "2026-12-01",
+"summary": "Erin Bailey lays out the formula to blend joy with rigor The Decline of Reading for PleasurePick up a newspaper or turn on the news and you will probably see that reading for pleasure has declined among youth and adults (Horowitch, 2026). The 2024 National Assessment of Educational Progress found that eighth graders re",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "What’s keeping Democratic governors from embracing a new source of education funding?",
+"link": "https://www.chalkbeat.org/2026/12/01/wes-moore-concerns-over-federal-school-choice-tax-credit/",
+"source": "Chalkbeat",
+"date": "2026-12-01",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Many Democratic governors are leaving a high-stakes decision to the last moment: whether to participate in a new federa",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "School Climate, Safety Are Strongly Tied to Attendance. How to Boost Those Links",
+"link": "https://www.the74million.org/article/school-climate-safety-are-strongly-tied-to-attendance-how-to-boost-those-links/",
+"source": "The 74",
+"date": "2026-12-01",
+"summary": "Chronic absenteeism remains above pre-pandemic levels nationwide, with the highest rates among traditionally underserved students. The stubborn nature of the challenge can, in part, be attributed to a new and more complicated set of barriers that go beyond chronic illness, inconsistent transportation and other longstan",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Rosa Parks Arrested On This Day For Refusing To Give Up Her Seat To A White Person – Here Are Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/01/rosa-parks-arrested-on-this-day-for-refusing-to-give-up-her-seat-to-a-white-person-here-are-teaching-learning-resources-2/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-01",
+"summary": "From The Associated Press: On Dec. 1, 1955, Rosa Parks, a Black seamstress, was arrested after refusing to give up her seat to a white man on a Montgomery, Alabama, city bus; the incident sparked a yearlong boycott of the buses and helped fuel the U.S. civil rights movement. You might be interested in […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Portland Is Closing 10 District Schools. Will the Students Land in Better Ones?",
+"link": "https://www.the74million.org/article/portland-is-closing-10-district-schools-will-the-students-land-in-better-ones/",
+"source": "The 74",
+"date": "2026-12-01",
+"summary": "In October, the Portland, Oregon, school district released a proposal to close up to 14 schools. That initial “rightsizing” plan would have resulted in 27% of its students being reassigned to a new school. The district superintendent has since narrowed the list of schools at risk of closure or consolidation down to 10,",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Pearl Harbor Remembrance Day Is On December 7th – Here Are Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/01/pearl-harbor-remembrance-day-is-on-december-7th-here-are-teaching-learning-resources-8/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-01",
+"summary": "Pearl Harbor Remembrance Day is on December 7th here in the United States. You might be interested in The Best Sites For Learning About Pearl Harbor.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine",
+"link": "https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126",
+"source": "The Conversation — Education",
+"date": "2026-12-01",
+"summary": "From 1935 to 1965, the organization offered rural Black boys and young men a chance to reclaim their agricultural heritage, on their own terms.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "More New Jersey Parents Need Help Affording Childcare, Advocates Say",
+"link": "https://www.the74million.org/article/more-new-jersey-parents-need-help-affording-childcare-advocates-say/",
+"source": "The 74",
+"date": "2026-12-01",
+"summary": "New Jersey has ramped up what it spends to help people afford childcare, but people like Patricia Velez, the longtime owner of Wonder World childcare center in Union, say that too many families are still struggling to get the services they need. “Ultimately you want to keep parents in the workforce. And you want to […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Mamdani weighs midyear budget cuts for NYC schools with declining enrollment, sources say",
+"link": "https://www.chalkbeat.org/newyork/2026/12/01/mamdani-weighs-nyc-midyear-school-budget-cuts/",
+"source": "Chalkbeat",
+"date": "2026-12-01",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Mayor Zohran Mamdani is considering ending a pandemic-era policy of holding budgets steady at New York City’s shrinking",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Kids Count Survey Shows Education Levels Rising in West Virginia",
+"link": "https://www.the74million.org/article/kids-count-survey-shows-education-levels-rising-in-west-virginia/",
+"source": "The 74",
+"date": "2026-12-01",
+"summary": "Reading and math skills appear to be rising, according to the latest West Virginia Kids Count Survey. The annual survey measures the well-being of children across the Mountain State, looking at poverty, education and health. As a part of a national survey by the Annie E Casey Foundation, the state survey is performed b",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Jackson State celebrates alumna Denise Jones Gregory’s ‘full circle moment’ as its 14th president",
+"link": "https://mississippitoday.org/2026/12/01/jackson-state-celebrates-alumna-denise-jones-gregorys-full-circle-moment-as-its-14th-president/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-01",
+"summary": "Denise Jones Gregory was officially installed as Jackson State University's 14th president during a ceremony Tuesday.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Homeschool reporting bill wins OK from NJ Senate panel",
+"link": "https://www.chalkbeat.org/newark/2026/12/01/homeschool-reform-bill-passes-new-jersey-senatecommittee/",
+"source": "Chalkbeat",
+"date": "2026-12-01",
+"summary": "This story was originally published by the New Jersey Monitor. A controversial bill that would require parents of children not taught in public schools to annually report where their child is being educated cleared the Senate Education Committee by a party-line vote after nearly five hours of testimony Monday. Supporte",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Here’s A Pronunciation Practice Tool I’ve Created For Younger & Older English Language Learners",
+"link": "https://larryferlazzo.edublogs.org/2026/12/01/heres-a-pronunciation-practice-tool-ive-created-for-younger-older-english-language-learners/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-01",
+"summary": "As regular readers know, I’ve been creating a series of AI-powered tools through Google Gemini for Beginning English Language Learners. AI appears to have finally reached the point where a tech novice like me can use it to create tools for ELLs exactly like I want them! Here are links to my previous tools: […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Detroit school district eyes $200 million plan to rebuild or combine Northwestern and Sampson-Webber",
+"link": "https://www.chalkbeat.org/detroit/2026/12/01/dpscd-weighs-new-buildings-for-two-schools-with-major-infrastructure-needs/",
+"source": "Chalkbeat",
+"date": "2026-12-01",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Two Detroit schools with “extreme infrastructure needs” could be moved into new buildings, district officials said last",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Detroit school board weighs $4.4 million mentoring expansion with community violence intervention groups",
+"link": "https://www.chalkbeat.org/detroit/2026/11/25/dpscd-weighs-student-mentoring-expansion-to-prevent-violence/",
+"source": "Chalkbeat",
+"date": "2026-12-01",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Detroit school district plans to contract with a handful of community violence intervention programs to expand the ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Denver school board approves superintendent’s yearly goals after tense discussion",
+"link": "https://www.chalkbeat.org/colorado/2026/12/01/split-denver-school-board-approves-superintendent-yearly-goals/",
+"source": "Chalkbeat",
+"date": "2026-12-01",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. After a tense discussion on Monday during which Superintendent Alex Marrero said he was frustrated, the Denver school b",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "A Clinic, Food Bank & More: How a California Community School Supports Students",
+"link": "https://www.the74million.org/article/a-clinic-food-bank-more-how-a-california-community-school-supports-students/",
+"source": "The 74",
+"date": "2026-12-01",
+"summary": "In mid-October, the principal of Huron Elementary School got word that federal immigration agents were spotted in the rural town an hour south of Fresno, California. More than 100 kids stayed away from school and when counselors called, 45 parents acknowledged they’d kept their children home because of the potential ra",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "Schools Think They Do a Good Job Communicating With Families. Parents Disagree.",
 "link": "https://www.edsurge.com/news/schools-think-they-do-a-good-job-communicating-with-families-parents-disagree",
 "source": "EdSurge",
 "date": "2026-11-30",
 "summary": "District leaders lean on social media and push notifications to reach families. A new study finds parents want something else.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "School districts look to close public schools amid declining enrollment",
+"link": "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment",
+"source": "NPR Education",
+"date": "2026-11-30",
+"summary": "Tucson is a microcosm of the national wave of public school closures across the country due to falling birthrates, vouchers and aggressive immigration enforcement.",
 "bucket": "gen",
 "ms": false
 },
@@ -556,15 +763,6 @@
 "source": "The 74",
 "date": "2026-11-25",
 "summary": "“I just don’t want to die having my baby,” a pregnant woman told her doula, Taya Partin, at their first meeting. Partin shared that memory at a doula training workshop in the Halifax County town of Enfield, where 14 women attended three days of intensive classes offered by N.C. Central University. Fear of death is […]",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Detroit school board weighs $4.4 million mentoring expansion with community violence intervention groups",
-"link": "https://www.chalkbeat.org/detroit/2026/11/25/dpscd-weighs-student-mentoring-expansion-to-prevent-violence/",
-"source": "Chalkbeat",
-"date": "2026-11-25",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Detroit school district plans to contract with a handful of community violence intervention programs to expand the ",
 "bucket": "gen",
 "ms": false
 },
