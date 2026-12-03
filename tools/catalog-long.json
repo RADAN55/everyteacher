@@ -640,5 +640,10 @@
   "long": "A free 4-minute narrated video for every teacher with English learners: five tools already built into a Chromebook, with no new apps, no accounts and nothing to unblock. Select-to-speak reads any text aloud and highlights each word; voice typing in Google Docs lets students talk, then write, and doubles as pronunciation feedback; Live Caption adds captions to any video in Chrome, with Live Translate on some devices; Translate in Chrome as a bridge, not a destination; and Microsoft Reading Coach, free at coach.microsoft.com, listens while students read aloud. Step-by-step setup for each, one classroom move for each, the turn it on, teach it, fade it routine, and a reminder to check the accommodations manual before the ELPT. Captions and chapters. Ed tech, educational technology, assistive technology, text-to-speech, speech-to-text, accessibility, ELL, ESL.",
   "thumb": "thumbs/chromebook-tools.jpg",
   "who": "Teachers"
+ },
+ "https://radan55.github.io/elpa21academy/": {
+  "long": "The ELPA21 Academy is an explorable 3D school campus, by Richard A. Daniel, M.Ed., for English learners getting ready for the ELPA21 English proficiency test, and for their teachers. Each building is one ELPA21 grade band (K, 1, 2–3, 4–5, 6–8 and 9–12), and the buildings rise as the grades go up. The Main Office explains how the test works, the proficiency rules (Emerging, Progressing, Proficient) and how the six bands compare. Spec sheets in every wing give the items and score points per domain, every task type for listening, reading, speaking and writing, and the ELP standards each domain covers. Practice rooms hold eight original practice items per wing (48 in all), each labeled with its task type and standard and answered in the test's own response formats; progress saves in the browser. The Lecture Hall, Newcomer Hall, Video Library, Speaking Studio and Gym Arcade round out the campus. The practice items are original, not actual test items; check MDE's current ELPA21 materials before quoting numbers.",
+  "thumb": "thumbs/elpa21-academy.jpg",
+  "who": "Students K–12 and their teachers"
  }
 }

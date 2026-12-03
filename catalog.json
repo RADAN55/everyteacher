@@ -58,9 +58,9 @@
   "u": "series-elpt-practice.html",
   "t": "The ELPT Practice Center",
   "o": "Practice for every domain of the spring English test: interactive sets for reading, writing, listening and speaking, plus the full form and the question-types guide.",
-  "f": "Series · 4 domains · 13 tools",
+  "f": "Series · 4 domains · 14 tools",
   "g": "Students & families",
-  "k": "Every ELPT practice tool for students in one place, by domain. Reading: Storm Reading Sets (five interactive sets), the ELPA21 Reading Studio under mock-test conditions, and Read the Graph (a 20-minute graph-reading lesson on the world’s most spoken languages). Writing: Storm Writing Sets (the five ELPA21 writing tasks with live self-checks). Listening: Storm Listening Sets (seven task types, a voice per speaker) and Listening Practice Sets 1 and 2. Speaking: Storm Speaking Sets (record, replay, self-check) and the Listening & Speaking Studio. Before the window: Dress Rehearsal, the device check (headset, microphone, typing, scrolling, flag-and-review). All four domains: English On Your Own (a full form with every task type), the student Task Practice packet and the ELPA Question Types guide. Every Storm set has a teacher key at #key.",
+  "k": "Every ELPT practice tool for students in one place, by domain. Reading: Storm Reading Sets (five interactive sets), the ELPA21 Reading Studio under mock-test conditions, and Read the Graph (a 20-minute graph-reading lesson on the world’s most spoken languages). Writing: Storm Writing Sets (the five ELPA21 writing tasks with live self-checks). Listening: Storm Listening Sets (seven task types, a voice per speaker) and Listening Practice Sets 1 and 2. Speaking: Storm Speaking Sets (record, replay, self-check) and the Listening & Speaking Studio. Before the window: Dress Rehearsal, the device check (headset, microphone, typing, scrolling, flag-and-review). All four domains: the ELPA21 Academy (a 3D campus with a wing for every grade band, spec sheets and 48 practice items), English On Your Own (a full form with every task type), the student Task Practice packet and the ELPA Question Types guide. Every Storm set has a teacher key at #key.",
   "th": "",
   "pin": "",
   "new": ""
@@ -174,6 +174,17 @@
   "th": "thumbs/74-listening-practice.jpg",
   "pin": "2026-11-25",
   "new": "2026-11-04"
+ },
+ {
+  "u": "https://radan55.github.io/elpa21academy/",
+  "t": "ELPA21 Academy: the 3D Test-Prep Campus",
+  "o": "Walk a 3D campus built on the ELPA21 test: a wing for every grade band, spec sheets, and practice rooms in the test's own formats.",
+  "f": "3D campus · 6 grade-band wings · 48 practice items",
+  "g": "Students & families",
+  "k": "The ELPA21 Academy is an explorable 3D school campus, by Richard A. Daniel, M.Ed., for English learners getting ready for the ELPA21 English proficiency test, and for their teachers. Each building is one ELPA21 grade band (K, 1, 2–3, 4–5, 6–8 and 9–12), and the buildings rise as the grades go up. The Main Office explains how the test works, the proficiency rules (Emerging, Progressing, Proficient) and how the six bands compare. Spec sheets in every wing give the items and score points per domain, every task type for listening, reading, speaking and writing, and the ELP standards each domain covers. Practice rooms hold eight original practice items per wing (48 in all), each labeled with its task type and standard and answered in the test's own response formats; progress saves in the browser. The Lecture Hall, Newcomer Hall, Video Library, Speaking Studio and Gym Arcade round out the campus. The practice items are original, not actual test items; check MDE's current ELPA21 materials before quoting numbers.",
+  "th": "thumbs/elpa21-academy.jpg",
+  "pin": "2026-12-16",
+  "new": "2026-12-02"
  },
  {
   "u": "storm-reading-sets.html",
@@ -1017,7 +1028,7 @@
   "o": "What is new and free this month, with a classroom use for each lane.",
   "f": "Radar · Updated weekly",
   "g": "Every classroom teacher",
-  "k": "Verified this month: Listen & Speak in English (newest, Dec 1 — Larry Ferlazzo's free, no-login pronunciation tool), Khan Academy Writing Coach, Guided Learning in Google Classroom, Snorkl, Ask YouTube, Canva Learn Grid, Gemini in Google Classroom, Read Along, SpeakingMonkey, MinuteMic, Brisk Boost and Google Translate Practice — what's new, what it costs, a four-lane classroom use for each, and a watch list.",
+  "k": "Verified this month: Gemini in Google Classroom student study tools (newest, Oct 6), Read Along in Google Classroom, SpeakingMonkey, MinuteMic, Brisk Boost and Google Translate Practice — what's new, what it costs, a four-lane classroom use for each, and a watch list.",
   "th": "",
   "pin": "",
   "new": ""
