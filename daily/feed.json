@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T08:14+00:00",
+"updated": "2026-12-03T12:52+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -20,7 +20,7 @@
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 12
+"items": 11
 },
 {
 "source": "Cult of Pedagogy",
@@ -40,7 +40,7 @@
 {
 "source": "KQED MindShift",
 "ok": true,
-"items": 8
+"items": 7
 },
 {
 "source": "NPR Education",
@@ -69,10 +69,136 @@
 }
 ],
 "counts": {
-"el": 101,
-"gen": 260
+"el": 105,
+"gen": 279
 },
 "items": [
+{
+"title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+"link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+"source": "NPR Education",
+"date": "2026-12-03",
+"summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "This Week’s “Round-Up” Of Useful Posts & Articles On Ed Policy Issues",
+"link": "https://larryferlazzo.edublogs.org/2026/12/03/this-weeks-round-up-of-useful-posts-articles-on-ed-policy-issues-533/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-03",
+"summary": "Here are some recent useful posts and articles on educational policy issues (You might also be interested in seeing all my “Best” lists related to education policy here): Pentagon hires conservative contractors to audit military base schools and pilot ‘classical’ PE apnews.com/article/defe… [image or embed] — Larry Fer",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The great homework retreat: How a staple of American childhood fell out of favor",
+"link": "https://www.chalkbeat.org/2026/12/03/why-homework-is-disappearing-from-american-schools/",
+"source": "Chalkbeat",
+"date": "2026-12-03",
+"summary": "Chalkbeat Ideas is a section featuring reported columns on the big ideas and debates shaping American schools. Sign up for the Ideas newsletter to follow our work. A version of this story also appeared in the Washington Post . Alexandria Speller first noticed it as a teacher, then as a parent: Homework was disappearing",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "The Best Ed Tech Resources Of 2026 – Part Two",
+"link": "https://larryferlazzo.edublogs.org/2026/12/03/the-best-ed-tech-resources-of-2026-part-two/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-03",
+"summary": "My end-of-year “Best” list posts continue… I publish a regular series called Ed Tech Digest, and I thought it would useful to readers and to me to review them and highlight the ones I think are the best of the year. You can see previous editions of this list, along with all the “Best” lists related […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It",
+"link": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it",
+"source": "EdSurge",
+"date": "2026-12-03",
+"summary": "K-12 AI approaches should be multifaceted and, most importantly, include preparing students for a world transformed by AI.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Teacher Morale and Prestige at an All-Time Low. What Will It Take To Fix That?",
+"link": "https://www.the74million.org/article/teacher-morale-and-prestige-at-an-all-time-low-what-will-it-take-to-fix-that/",
+"source": "The 74",
+"date": "2026-12-03",
+"summary": "Tuan Nguyen has long been fascinated by what makes the teacher workforce tick. Now an associate professor in the Education Leadership and Policy Analysis Department at the University of Missouri, he spent the first seven years of his career teaching middle and high school math in St. Louis. He realized he wanted to bec",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Recount confirms Jeffco Public Schools Ballot Issue 5A passes by 322 votes",
+"link": "https://www.chalkbeat.org/colorado/2026/12/03/jeffco-public-schools-5a-election-results-recount-passes-by-322-votes/",
+"source": "Chalkbeat",
+"date": "2026-12-03",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A $73 million tax increase to benefit Jeffco Public Schools passed by 322 votes, according to the results of a recount ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Denver school board to meet in closed-door session to discuss superintendent’s retirement payments",
+"link": "https://www.chalkbeat.org/colorado/2026/12/03/denver-school-board-executive-session-marrero-retirement-payments/",
+"source": "Chalkbeat",
+"date": "2026-12-03",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Denver school board is set to meet in a closed-door executive session with its new outside attorney later this mont",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "A Phonics & Decodable Reading Tool Is My Latest AI-Powered Interactive For Beginning ELLs",
+"link": "https://larryferlazzo.edublogs.org/2026/12/03/a-phonics-decodable-reading-tool-is-my-latest-ai-powered-interactive-for-beginning-ells/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-03",
+"summary": "This week I’ve been sharing new and free AI tools I’ve been creating for Beginning ELLs. You find other ones at: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners Here’s A New AI-Powered Interactive To Help ELLs Write – This Time […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "‘Real harm’: Behind the teachers union standoff over a brutal pension clawback",
+"link": "https://www.chalkbeat.org/newyork/2026/12/02/uft-teachers-union-fight-against-paraprofessional-pension-clawback/",
+"source": "Chalkbeat",
+"date": "2026-12-02",
+"summary": "This story was originally published on Dec. 2 by The City Reporter. Sign up here to get the latest stories from The City Reporter delivered to you each morning. Minutes after it began, a recent board meeting of the Teachers Retirement System — the pension fund at the center of a fiasco stemming from years of overpaymen",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Why a Teacher in the Loop Isn’t Optional in the Classroom",
+"link": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom",
+"source": "EdSurge",
+"date": "2026-12-02",
+"summary": "Guests on the latest “This Week with EdSurge” podcast say teachers need to be present to catch what artificial intelligence misses.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Watch Live: The ABCs of Apprenticeship Degrees",
+"link": "https://www.the74million.org/article/the-abcs-of-apprenticeship-degrees/",
+"source": "The 74",
+"date": "2026-12-02",
+"summary": "Designed for working adults, an apprenticeship degree combines classroom learning with hands-on training, letting candidates earn a degree while gaining real-world experience in their chosen profession. The workplace becomes a learning environment, with half of the learning coming from on-the-job training. Coursework h",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "The Hard Sell of Learning Effectiveness: Emily Hanford Talks ‘Sold a Story 2’",
+"link": "https://www.the74million.org/article/the-hard-sell-of-learning-effectiveness-emily-hanford-talks-sold-a-story-2/",
+"source": "The 74",
+"date": "2026-12-02",
+"summary": "It’s been a month since American Public Media’s Emily Hanford launched the second season of her “Sold a Story” podcast. The first season helped spark an overhaul of U.S. early literacy policies across the country. This time around, Hanford has widened her aperture to explore the science of teaching and learning more ge",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Some thought she would be a short-timer. This Ypsilanti superintendent proved them wrong.",
+"link": "https://www.chalkbeat.org/detroit/2026/12/02/ypsilanti-alena-zachery-ross-named-superintendent-of-the-year/",
+"source": "Chalkbeat",
+"date": "2026-12-02",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Soon after Alena Zachery-Ross took on the superintendent’s role in Ypsilanti Community Schools, she learned that some w",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "Sentences Of The Week",
 "link": "https://larryferlazzo.edublogs.org/2026/12/02/sentences-of-the-week-47/",
@@ -83,12 +209,120 @@
 "ms": false
 },
 {
+"title": "Schools and Edtech Providers Must Work Together to Assess and Improve Student Learning",
+"link": "https://www.edsurge.com/news/beyond-adoption-what-schools-and-edtech-partners-owe-students-and-parents",
+"source": "EdSurge",
+"date": "2026-12-02",
+"summary": "Attending an edtech forum filled with diverse perspectives inspired the author to build more meaningful edtech partnerships with providers, educators ...",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Philadelphia changes magnet school admissions process amid ongoing state test score delay",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/02/philadelphia-changes-magnet-school-admissions-amid-test-score-delay/",
+"source": "Chalkbeat",
+"date": "2026-12-02",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Philadelphia’s process for admitting students to competitive magnet schools just got more complicated — and a statewide",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Philadelphia City Council president withdraws proposed advertising tax to fund schools",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/02/philadelphia-ad-tax-proposal-to-fund-schools-withdrawn/",
+"source": "Chalkbeat",
+"date": "2026-12-02",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. City Council’s latest proposal to secure additional funding for Philadelphia’s school district fell through Wednesday, ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: I Was a Continuation School Student. These Schools Owe Kids More Than a Seat",
+"link": "https://www.the74million.org/article/i-was-a-continuation-school-student-these-schools-owe-kids-more-than-a-seat/",
+"source": "The 74",
+"date": "2026-12-02",
+"summary": "When a district runs out of patience with a student, there is usually one more building to send them to. For me, that building was a continuation school. In middle school, I was expelled from my entire school district. From age 13 to 18, I spent more time in juvenile hall than I did with […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Before Dec. 11, Congress Should Protect Students’ Rights and Fund Their Needs",
+"link": "https://www.the74million.org/article/before-dec-11-congress-should-protect-students-rights-and-fund-their-needs/",
+"source": "The 74",
+"date": "2026-12-02",
+"summary": "For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Tennessee’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep. Jahana Hayes, I’ve worked with leaders in both parties and disagreed with plenty of them, sometimes loudly. Wha",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Microsoft Pledges to Bake Safety Into Its AI for Schools. Some Observers Want More.",
+"link": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more",
+"source": "EdSurge",
+"date": "2026-12-02",
+"summary": "The tech giant’s safety and privacy commitments come amid nationwide efforts to ban AI in schools.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Mandated Tennessee voucher accountability report is months behind schedule",
+"link": "https://www.chalkbeat.org/tennessee/2026/12/02/education-department-delays-voucher-data-needed-for-orea-testing-accountability-report/",
+"source": "Chalkbeat",
+"date": "2026-12-02",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. For more than six months, the Tennessee Department of Education has delayed providing key voucher program data despite ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Making short-term training even shorter: Ultra-quick credentials",
+"link": "https://hechingerreport.org/making-short-term-training-even-shorter-ultra-quick-credentials/",
+"source": "The Hechinger Report",
+"date": "2026-12-02",
+"summary": "GREAT FALLS, Mont. — Shayna McCann felt trapped. The 35-year-old former stay-at-home mom was newly divorced and working a low-paying job in health care when she learned about a seven-week welding program offered by Great Falls College. Beyond a fascination with welding, she saw the class as an opportunity to vault hers",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Longer waits, missed therapies, rising autism rates: Key takeaways on new NYC special education data",
+"link": "https://www.chalkbeat.org/newyork/2026/12/02/nyc-students-with-disabilities-missing-mandated-services/",
+"source": "Chalkbeat",
+"date": "2026-12-02",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Mayor Zohran Mamdani has pledged to improve New York City’s special education system . But he faces an uphill battle: A",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+"link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+"source": "NPR Education",
+"date": "2026-12-02",
+"summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "It’s Great That Schools Schools In English Will Now Require Setting Aside Reading For Pleasure Time, But…..",
 "link": "https://larryferlazzo.edublogs.org/2026/12/02/its-great-that-schools-schools-in-english-will-now-require-setting-aside-reading-for-pleasure-time-but/",
 "source": "Larry Ferlazzo",
 "date": "2026-12-02",
 "summary": "Schools in England must set aside time for pupils to read for pleasure is the headline of a recent article in The Guardian. I’m a big fan of creating reading for pleasure time in class (see The Best Resources Documenting The Effectiveness of Free Voluntary Reading). And, I Think It’s Okay Not To Teach […]",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "IPS Innovation Network’s future wavers as district and charters dispute its true cost",
+"link": "https://www.chalkbeat.org/indiana/2026/12/02/ips-innovation-network-cost-disputed-by-school-district-and-charters/",
+"source": "Chalkbeat",
+"date": "2026-12-02",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The fate of a network of Indianapolis schools serving thousands of students remains in limbo as a key deadline looms. L",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Beyond the Game: How Two Early Childhood Teachers Made Classroom Tech Creative",
+"link": "https://www.edsurge.com/news/beyond-the-game-how-two-early-childhood-teachers-made-classroom-tech-creative",
+"source": "EdSurge",
+"date": "2026-12-02",
+"summary": "Two early childhood teachers in ISTE’s innovation cohort traded passive apps for active projects — and found their own confidence growing along the way.",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -106,6 +340,24 @@
 "source": "Larry Ferlazzo",
 "date": "2026-12-02",
 "summary": "As regular readers know, I’ve been using Google Gemini to create online tools for ELLs over the past few days. AI has finally reached the point where a tech novice like me can have it create the exact kind of tools I’ve always wanted. In fact, it’s so easy that any ELL teacher can […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "After Texas Passes Parental Rights Law, Schools Face Barriers Helping Students",
+"link": "https://www.the74million.org/article/after-texas-passes-parental-rights-law-schools-face-barriers-helping-students/",
+"source": "The 74",
+"date": "2026-12-02",
+"summary": "This fall, Linda Lopez took a big step toward her dream of becoming an OBGYN. The first-generation American started classes at the University of Richmond, where she’s studying health sciences after four years as a high school biomedical intern at UT Health in San Antonio. Driven and high achieving, Lopez graduated from",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "AI ‘Could Destroy Spanish Variations’",
+"link": "https://languagemagazine.com/2026/12/02/ai-could-destroy-spanish-variations/?utm_source=rss&utm_medium=rss&utm_campaign=ai-could-destroy-spanish-variations",
+"source": "Language Magazine",
+"date": "2026-12-02",
+"summary": "At the recent opening of the Second International Conference on Spanish as a Foreign Language, held at the University of Viña del Mar in Chile, the director of the Instituto Cervantes, Luis García Montero, warned of the risks AI poses to teaching and highlighted the importance of the “watchdog” role played by Spanish t",
 "bucket": "el",
 "ms": false
 },
@@ -3274,51 +3526,6 @@
 "source": "Language Magazine",
 "date": "2026-11-03",
 "summary": "Diep Nguyen focuses on advice from teachers on how best to implement the Science of Reading for Multilingual Learners For the past several years, a revolution in how we teach English reading has spread across the US, mainly through state policies that mandated a reading curriculum based on the Science of Reading (SoR) ",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Why AI Tools Work Differently on Middle Schoolers Compared to College Students, According to a Researcher",
-"link": "https://ww2.kqed.org/mindshift/2026/11/02/why-ai-tools-work-differently-on-middle-schoolers-compared-to-college-students-according-to-a-researcher/",
-"source": "KQED MindShift",
-"date": "2026-11-02",
-"summary": "One AI tutor engaged middle schoolers. Another backfired with college students.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Want Students to Think With AI? Raise the Stakes.",
-"link": "https://www.edsurge.com/news/want-students-to-think-with-ai-raise-the-stakes",
-"source": "EdSurge",
-"date": "2026-11-02",
-"summary": "AI tutors won’t teach students to think until the conversation itself becomes the assessment.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Students who attended Miami-Dade public school pre-K outperformed peers in 18-year study",
-"link": "https://theconversation.com/students-who-attended-miami-dade-public-school-pre-k-outperformed-peers-in-18-year-study-288884",
-"source": "The Conversation — Education",
-"date": "2026-11-02",
-"summary": "A new longitudinal study followed kids from pre-K through grade 12 and found that those who attended public school pre-K programs had an academic advantage.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Mississippians will soon be able to participate in a school-choice tax credit program. Here’s what to know",
-"link": "https://mississippitoday.org/2026/11/02/mississippians-will-soon-be-able-to-participate-in-a-school-choice-tax-credit-program-heres-what-to-know/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-02",
-"summary": "Proponents of school choice policies say a new federal tax credit program is a win for the state. Opponents say it undermines Mississippi voters' rejection of school choice.",
-"bucket": "gen",
-"ms": true
-},
-{
-"title": "From Learning to Read to Loving to Read: Rethinking the Future of Publishing",
-"link": "https://languagemagazine.com/2026/11/02/on-the-decline-in-reading/?utm_source=rss&utm_medium=rss&utm_campaign=on-the-decline-in-reading",
-"source": "Language Magazine",
-"date": "2026-11-02",
-"summary": "Scholastic Children’s Book Group president Sasha Quinton on the reading engagement crisis, the need for greater responsiveness in publishing, and why the industry’s future depends on leaving room for creativity and possibility Reading is not just about skill. It’s about desire. I am deeply passionate about reading enga",
 "bucket": "el",
 "ms": false
 }
