@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T12:52+00:00",
+"updated": "2026-12-04T19:26+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -15,12 +15,12 @@
 {
 "source": "Language Magazine",
 "ok": true,
-"items": 10
+"items": 8
 },
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 11
+"items": 10
 },
 {
 "source": "Cult of Pedagogy",
@@ -40,7 +40,7 @@
 {
 "source": "KQED MindShift",
 "ok": true,
-"items": 7
+"items": 9
 },
 {
 "source": "NPR Education",
@@ -69,10 +69,118 @@
 }
 ],
 "counts": {
-"el": 105,
-"gen": 279
+"el": 108,
+"gen": 292
 },
 "items": [
+{
+"title": "Second Tennessee voucher accountability report delayed as state offices disagree on law",
+"link": "https://www.chalkbeat.org/tennessee/2026/12/04/voucher-accountability-reports-delayed-gov-lee-blocks-data/",
+"source": "Chalkbeat",
+"date": "2026-12-04",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Months after a Tennessee oversight office published a critical analysis of a state voucher program , the education depa",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Philadelphia school district proposes $60 million in budget cuts. No teachers would be laid off — yet.",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/04/district-proposes-60-million-in-budget-cuts-for-fiscal-year-2027/",
+"source": "Chalkbeat",
+"date": "2026-12-04",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Philadelphia’s school district wants to make $60 million in budget cuts next fiscal year — and more cuts will likely be",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: ‘Sold a Story’ Shows That Direct Instruction Works. Educators Reject It Anyway",
+"link": "https://www.the74million.org/article/sold-a-story-shows-that-direct-instruction-works-educators-reject-it-anyway/",
+"source": "The 74",
+"date": "2026-12-04",
+"summary": "A version of this essay originally appeared on Robert Pondiscio’s Substack. The finale of Emily Hanford’s Sold a Story features a remarkable, awkward question. It’s one that seems obvious, but it goes mostly unasked in our field: Why does our education system keep rejecting something that works? What is it about us? An",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Hope Is a Skill That Young People Can Learn — Even Inside the Classroom",
+"link": "https://www.the74million.org/article/hope-is-a-skill-that-young-people-can-learn-even-inside-the-classroom/",
+"source": "The 74",
+"date": "2026-12-04",
+"summary": "Ask American students about their futures and most sound confident. In the 2026 Voices of Gen Z study, released in late August by Gallup and the Walton Family Foundation, 80% of K-12 students said they have a great future ahead of them. But only 6 in 10 said they feel prepared for it. Does that […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: College Is Still the Best Bet for Return on Investment, Salary & Quality of Life",
+"link": "https://www.the74million.org/article/college-is-still-the-best-bet-for-return-on-investment-salary-quality-of-life/",
+"source": "The 74",
+"date": "2026-12-04",
+"summary": "As prospective college students, both high schoolers and adults, weigh whether higher education justifies the cost, understanding its return on investment is an important part of making an informed decision. A new federal earnings requirement has raised the stakes. Beginning next year, the federal government will evalu",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "New Mexico Gov. Lujan Grisham Releases Universal Childcare ‘Blueprint’ for Other States",
+"link": "https://www.the74million.org/zero2eight/new-mexico-gov-lujan-grisham-releases-universal-childcare-blueprint-for-other-states/",
+"source": "The 74",
+"date": "2026-12-04",
+"summary": "Outgoing New Mexico Gov. Michelle Lujan Grisham on Tuesday released a “blueprint” for the state’s nascent universal childcare program intended to help other states implement their own. Lujan Grisham signed the universal childcare program — the country’s first — into law in March. In a statement on Tuesday, the governor",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "HUD launches investigation into CU Boulder over housing communities geared toward students of color",
+"link": "https://www.chalkbeat.org/colorado/2026/12/04/hud-launches-discrimination-investigation-into-cu-boulder-housing/",
+"source": "Chalkbeat",
+"date": "2026-12-04",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Department of Housing and Urban Development announced Thursday it is investigating the University of Colorado Bould",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Google Unveils “Pillowfort,” An Impressive & Easy Way For ELL Teachers To Create Language-Learning Video Games For Students",
+"link": "https://larryferlazzo.edublogs.org/2026/12/04/google-unveils-pillowfort-an-impressive-easy-way-for-ell-teachers-to-create-language-learning-video-games-for-students/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-04",
+"summary": "In October, Google shared a an AI deal designed to create online games. As I posted at the time, I was not impressed (see Google Unveils An AI Game-Creating Tool That MIGHT Be Useful To ELLs, But It’s Certainly Not A “Game-Changer”). Today, they unveiled another AI tool to create online games. And I […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Dec. 12th Is The Day Of The Virgin Of Guadalupe – Here Are Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/04/dec-12th-is-the-day-of-the-virgin-of-guadalupe-here-are-teaching-learning-resources-8/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-04",
+"summary": "December 12th is a Mexican National Holiday, and an important day for many Mexican-Americans — The Day Of The Virgin Of Guadalupe. You might be interested in The Best Sites For Learning & Teaching About The Day Of The Virgin Of Guadalupe.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Chicago’s school board will mull a resolution on noncitizens voting in board elections",
+"link": "https://www.chalkbeat.org/chicago/2026/12/04/chicago-public-schools-board-eyes-noncitizen-voting-resolution/",
+"source": "Chalkbeat",
+"date": "2026-12-04",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A Chicago school board member is asking her colleagues to support a resolution to grant residents who are not U.S. citi",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Chicago Public Schools finds buyers for more vacant campuses",
+"link": "https://www.chalkbeat.org/chicago/2026/12/04/chicago-public-schools-to-sell-four-vacant-properties/",
+"source": "Chalkbeat",
+"date": "2026-12-04",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Chicago Public Schools has found buyers for a couple of vacant school campuses, an empty lot where one once stood, and ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "A Reading Interactive Is My Latest AI-Powered Tool For Beginning English Language Learners",
+"link": "https://larryferlazzo.edublogs.org/2026/12/04/a-reading-interactive-is-my-latest-ai-powered-tool-for-beginning-english-language-learners/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-04",
+"summary": "I’ve been sharing new and free AI tools I’ve been creating for Beginning ELLs. You find other ones at: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners Here’s A New AI-Powered Interactive To Help ELLs Write – This Time For Very […]",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
 "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
@@ -128,6 +236,15 @@
 "ms": false
 },
 {
+"title": "Shutdown of embattled Canton charter school can continue",
+"link": "https://mississippitoday.org/2026/12/03/shutdown-of-embattled-canton-charter-school-can-continue/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-03",
+"summary": "A temporary restraining to stop the Mississippi Charter School Authorizer Board from shutting down SR1 College Preparatory and STEM Academy has expired.",
+"bucket": "gen",
+"ms": true
+},
+{
 "title": "Recount confirms Jeffco Public Schools Ballot Issue 5A passes by 322 votes",
 "link": "https://www.chalkbeat.org/colorado/2026/12/03/jeffco-public-schools-5a-election-results-recount-passes-by-322-votes/",
 "source": "Chalkbeat",
@@ -137,11 +254,119 @@
 "ms": false
 },
 {
+"title": "Pritzker Says Illinois Won’t Join Trump’s Tax Credit Scholarship Program",
+"link": "https://www.the74million.org/article/pritzker-says-illinois-wont-join-trumps-tax-credit-scholarship-program/",
+"source": "The 74",
+"date": "2026-12-03",
+"summary": "Gov. JB Pritzker announced Tuesday that Illinois won’t opt in to the federal tax credit scholarship program, making it the sixth state to reject the Trump administration’s initiative. Pritzker, who won reelection for his third term as governor earlier this month, had kept quiet this year about whether he would elect to",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Philadelphia educators, officials protest district’s plan to replace social studies curriculum",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/03/teachers-protest-district-plan-to-change-social-studies-curriculum/",
+"source": "Chalkbeat",
+"date": "2026-12-03",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Philadelphia teachers and two members of City Council protested Thursday against the district’s plan to replace its soc",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Your Child’s School Has Cameras. Do You Know Your Rights to See the Footage?",
+"link": "https://www.the74million.org/article/your-childs-school-has-cameras-do-you-know-your-rights-to-see-the-footage/",
+"source": "The 74",
+"date": "2026-12-03",
+"summary": "When your child comes home from school and tells you they were bullied, involved in a fight or mistreated in the classroom, you want to know what happened. You might call their teacher, request a meeting with the principal or ask other parents what they know. You may also wonder whether the incident was caught […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Newark teachers seek donations for classroom supplies more often than wealthier neighbors, report finds",
+"link": "https://www.chalkbeat.org/newark/2026/12/03/newark-teachers-seek-classroom-supply-donations-more-frequently/",
+"source": "Chalkbeat",
+"date": "2026-12-03",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Keanna Daly’s annual classroom supply allowance works out to about $1.76 for each of her Newark students. The $150 from",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "New reports urge improvements in the state’s high school to college pipeline",
+"link": "https://www.chalkbeat.org/colorado/2026/12/03/colorado-keystone-report-focuses-on-improving-college-pathways/",
+"source": "Chalkbeat",
+"date": "2026-12-03",
+"summary": "Sign up for our free monthly newsletter Beyond High School to get the latest news about college and career paths for Colorado’s high school grads. Colorado is one of the nation’s most-educated states, but that ranking masks a weakness: The state struggles to get its own high school graduates to college and into high-pa",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "More State Money is Reaching NC Childcare Centers, But Families Are Still Struggling",
+"link": "https://www.the74million.org/article/more-state-money-is-reaching-nc-childcare-centers-but-families-are-still-struggling/",
+"source": "The 74",
+"date": "2026-12-03",
+"summary": "For Cassandra Brooks, the owner of Little Believer’s Academy in Raleigh, the state’s new, higher childcare subsidies have meant more money to invest in her classrooms, hire staff and give longtime workers raises. Like many states, North Carolina pays childcare centers a set amount of money for each child of a low-incom",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Memphis schools state takeover remains on hold until end of December",
+"link": "https://www.chalkbeat.org/tennessee/2026/12/03/memphis-schools-state-takeover-remains-blocked/",
+"source": "Chalkbeat",
+"date": "2026-12-03",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The elected Memphis school board will remain in control of the district until at least the end of December as its ongoi",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students",
+"link": "https://theconversation.com/many-teachers-use-ai-for-lesson-plans-which-rarely-suggest-meaningful-uses-of-technology-for-students-295229",
+"source": "The Conversation — Education",
+"date": "2026-12-03",
+"summary": "As educators and parents question using AI for learning, research shows that what matters most is how teachers use AI.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Housing assistance for young children could be key to reducing chronic disease",
+"link": "https://hechingerreport.org/stable-housing-reduces-chronic-disease/",
+"source": "The Hechinger Report",
+"date": "2026-12-03",
+"summary": "Children whose families receive housing assistance in the form of vouchers or subsidized public housing early in childhood may experience health benefits far into adulthood, including a lower risk of high blood pressure and diabetes, according to a new national study published in Health Affairs. Researchers looked at m",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Hawaiʻi Special Education May Leave Thousands Behind, Report Says",
+"link": "https://www.the74million.org/article/hawai%ca%bbi-special-education-may-leave-thousands-behind-report-says/",
+"source": "The 74",
+"date": "2026-12-03",
+"summary": "Nearly 7,000 Hawaiʻi students with disabilities may be missing out on federally-mandated services in schools, according to a recent report from the University of Hawaiʻi Economic Research Organization. Hawaiʻi enrolls the smallest percentage of special education students in the nation, said report author and UHERO rese",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Google threatens to cut search access for schools that ban AI. How NYC is fighting back.",
+"link": "https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/",
+"source": "Chalkbeat",
+"date": "2026-12-03",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The nation’s largest school district has turned off artificial intelligence features in Google Search while it continue",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Denver school board to meet in closed-door session to discuss superintendent’s retirement payments",
 "link": "https://www.chalkbeat.org/colorado/2026/12/03/denver-school-board-executive-session-marrero-retirement-payments/",
 "source": "Chalkbeat",
 "date": "2026-12-03",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Denver school board is set to meet in a closed-door executive session with its new outside attorney later this mont",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "DPSCD, city of Detroit to partner on providing resources for unhoused families",
+"link": "https://www.chalkbeat.org/detroit/2026/12/03/dpscd-city-to-partner-to-identify-homelessness-foster-youth/",
+"source": "Chalkbeat",
+"date": "2026-12-03",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Detroit’s public school district is finalizing a partnership with the city aimed at better serving some of its most vul",
 "bucket": "gen",
 "ms": false
 },
@@ -249,7 +474,25 @@
 "link": "https://www.the74million.org/article/before-dec-11-congress-should-protect-students-rights-and-fund-their-needs/",
 "source": "The 74",
 "date": "2026-12-02",
-"summary": "For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Tennessee’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep. Jahana Hayes, I’ve worked with leaders in both parties and disagreed with plenty of them, sometimes loudly. Wha",
+"summary": "For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Louisiana’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep. Jahana Hayes, I’ve worked with leaders in both parties and disagreed with plenty of them, sometimes loudly. Wha",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "New hires need critical-thinking skills more than AI tricks, companies say",
+"link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+"source": "NPR Education",
+"date": "2026-12-02",
+"summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "New Hires Need Critical-thinking Skills More Than AI Tricks, Companies Say",
+"link": "https://ww2.kqed.org/mindshift/2026/12/02/new-hires-need-critical-thinking-skills-more-than-ai-tricks-companies-say/",
+"source": "KQED MindShift",
+"date": "2026-12-02",
+"summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
 "bucket": "gen",
 "ms": false
 },
@@ -287,15 +530,6 @@
 "date": "2026-12-02",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Mayor Zohran Mamdani has pledged to improve New York City’s special education system . But he faces an uphill battle: A",
 "bucket": "el",
-"ms": false
-},
-{
-"title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
-"link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-"source": "NPR Education",
-"date": "2026-12-02",
-"summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
-"bucket": "gen",
 "ms": false
 },
 {
@@ -1337,6 +1571,15 @@
 "title": "K is for kindness, but families worry the world has less of it",
 "link": "https://www.npr.org/2026/11/23/nx-s1-6035702/kindness-kids-sesame-street-parents-survey",
 "source": "NPR Education",
+"date": "2026-11-23",
+"summary": "A decade after first asking families about kindness, Sesame Workshop asked parents similar questions. They responded that their kids are getting kinder even as the wider world becomes less so.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "K is for Kindness, But Families Worry the World Has Less of It",
+"link": "https://ww2.kqed.org/mindshift/2026/11/23/k-is-for-kindness-but-families-worry-the-world-has-less-of-it/",
+"source": "KQED MindShift",
 "date": "2026-11-23",
 "summary": "A decade after first asking families about kindness, Sesame Workshop asked parents similar questions. They responded that their kids are getting kinder even as the wider world becomes less so.",
 "bucket": "gen",
@@ -3428,105 +3671,6 @@
 "date": "2026-11-04",
 "summary": "By some measures, schools are a great equalizer for children coming from different backgrounds. But this isn’t the full story.",
 "bucket": "gen",
-"ms": false
-},
-{
-"title": "Voters approve Indianapolis tax measure for IPS and charter schools",
-"link": "https://www.chalkbeat.org/indiana/2026/11/03/indianapolis-tax-measure-for-ips-and-charter-schools-live-election-results/",
-"source": "Chalkbeat",
-"date": "2026-11-03",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Voters approved a $95 million tax measure benefiting Indianapolis Public Schools and the city’s charter schools , accor",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Survey: Most Parents Want Students to Use AI in School — With Strong Safeguards",
-"link": "https://www.edsurge.com/news/survey-most-parents-want-students-to-use-ai-in-school-with-strong-safeguards",
-"source": "EdSurge",
-"date": "2026-11-03",
-"summary": "Parents want schools to teach AI — but 4 in 10 teachers say they’ve had no training at all.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Strengthening Interactions with Academic Listening Scaffolds",
-"link": "https://languagemagazine.com/2026/11/03/strengthening-interactions-with-academic-listening-scaffolds/?utm_source=rss&utm_medium=rss&utm_campaign=strengthening-interactions-with-academic-listening-scaffolds",
-"source": "Language Magazine",
-"date": "2026-11-03",
-"summary": "Kate Kinsella provides guidance and resources to support Multilingual Learners in becoming focused and responsive communicators during task-based learning From kindergarten to AP coursework, young scholars are routinely expected to demonstrate their ability to work productively with diverse lesson partners and contribu",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Nearly 7 in 10 professors report being bullied, often by students over grades",
-"link": "https://theconversation.com/nearly-7-in-10-professors-report-being-bullied-often-by-students-over-grades-244397",
-"source": "The Conversation — Education",
-"date": "2026-11-03",
-"summary": "The rates are similar to high-stress workplaces like emergency services.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "IPS election results could extend conflicts with charters but change balance of power elsewhere",
-"link": "https://www.chalkbeat.org/indiana/2026/11/03/indianapolis-school-board-election-results-2026/",
-"source": "Chalkbeat",
-"date": "2026-11-03",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Indianapolis Public Schools board incumbents won four of five races in Tuesday’s election, unofficial results showed, w",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "How a Democrat in Iowa and a Republican in Oregon are making education a campaign issue",
-"link": "https://www.chalkbeat.org/2026/11/03/iowa-oregon-governor-races-education-2026/",
-"source": "Chalkbeat",
-"date": "2026-11-03",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. As voters go to the polls today , education issues are not top of mind in most cases — but there are some notable excep",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Here’s what the Supreme Court said during oral arguments in Colorado’s Catholic preschool case",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/st-mary-catholic-parish-v-roy-supreme-court-oral-arguments/",
-"source": "Chalkbeat",
-"date": "2026-11-03",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The U.S. Supreme Court heard two hours of arguments Tuesday in a Colorado case that could have nationwide implications ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Gov. Jared Polis releases his final budget, but education funding calculations could change",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/governor-jared-polis-releases-his-final-budget-proposal/",
-"source": "Chalkbeat",
-"date": "2026-11-03",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Colorado Gov. Jared Polis released his eighth and final budget plan on Monday, but the state’s education funding pictur",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Google promises to stop doing students’ homework for them",
-"link": "https://www.chalkbeat.org/2026/11/03/google-pushes-gemini-guided-learning-amid-ai-backlash/",
-"source": "Chalkbeat",
-"date": "2026-11-03",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. It’s one of the biggest problems with AI and education: Students can present a chatbot with any question, from the volu",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Colorado students will spend less time taking state math and science tests in 2027",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/colorado-to-shorten-cmas-standardized-testing-time-math-and-science/",
-"source": "Chalkbeat",
-"date": "2026-11-03",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Colorado students will spend less time taking state standardized math and science tests in the spring, the Colorado Dep",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Beyond the Mandated Curriculum",
-"link": "https://languagemagazine.com/2026/11/03/beyond-the-mandated-curriculum/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-mandated-curriculum",
-"source": "Language Magazine",
-"date": "2026-11-03",
-"summary": "Diep Nguyen focuses on advice from teachers on how best to implement the Science of Reading for Multilingual Learners For the past several years, a revolution in how we teach English reading has spread across the US, mainly through state policies that mandated a reading curriculum based on the Science of Reading (SoR) ",
-"bucket": "el",
 "ms": false
 }
 ]
