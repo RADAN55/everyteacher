@@ -1,41 +1,40 @@
 {
-  "updated": "2026-12-02T11:24:56Z",
+  "updated": "2026-12-04T11:24:34Z",
   "picks": [
     {
-      "title": "An Online Dictation Tool For Younger & Older ELLs Is The Latest AI Tool I've Created",
-      "url": "https://larryferlazzo.edublogs.org/2026/12/02/an-online-dictation-tool-for-younger-older-ells-is-the-latest-ai-tool-ive-created/",
+      "title": "Google Unveils “Pillowfort,” An Impressive & Easy Way For ELL Teachers To Create Language-Learning Video Games For Students",
+      "url": "https://larryferlazzo.edublogs.org/2026/12/04/google-unveils-pillowfort-an-impressive-easy-way-for-ell-teachers-to-create-language-learning-video-games-for-students/",
       "source": "Larry Ferlazzo",
-      "date": "2026-12-02",
-      "take": "Ferlazzo released Listen & Write in English, a free, no-login dictation tool for beginning ELs. Students hear a sentence slowed down or word by word, type it with a scrambled word bank and first-letter hints, and get color-coded spelling feedback. Teachers can load up to eight sentences from their own lesson and share a class link.",
-      "try": "Type four sentences from tomorrow's lesson into the tool, share the class link, and use it as a five-minute warm-up for newcomers.",
+      "date": "2026-12-04",
+      "take": "Ferlazzo tried Pillowfort, a new Google Labs tool that turns a plain-language prompt into a playable game, and used one prompt to build an island adventure for beginning ELs with reading and listening built in. He has not tested it with students yet, but it needs no game-design skill.",
+      "try": "Prompt Pillowfort with this week's content vocabulary and a reading-plus-listening goal, play the result yourself, then let one EL group try it as a station.",
       "lanes": [
         "Newcomer",
         "Emerging"
       ]
     },
     {
-      "title": "Here's A Pronunciation Practice Tool I've Created For Younger & Older English Language Learners",
-      "url": "https://larryferlazzo.edublogs.org/2026/12/01/heres-a-pronunciation-practice-tool-ive-created-for-younger-older-english-language-learners/",
+      "title": "A Phonics & Decodable Reading Tool Is My Latest AI-Powered Interactive For Beginning ELLs",
+      "url": "https://larryferlazzo.edublogs.org/2026/12/03/a-phonics-decodable-reading-tool-is-my-latest-ai-powered-interactive-for-beginning-ells/",
       "source": "Larry Ferlazzo",
-      "date": "2026-12-01",
-      "take": "A companion tool, Listen & Speak in English, has students hear a model sentence, record themselves, and see each word marked clear or try-again, then compare their voice to the model. Audio stays on the device, no login, and teachers can preload sentences. It gives shy newcomers a low-stakes way to practice speaking before doing it in front of peers.",
-      "try": "Before a class discussion, have ELs rehearse the two question stems you will use in Echo Practice mode on a Chromebook.",
+      "date": "2026-12-03",
+      "take": "A free, no-login phonics tool with a Grades 5–Adult edition: 14 sound patterns, tap-to-blend tiles, decodable passages with read-aloud highlighting, and glosses in 11 languages including Spanish, Arabic, Vietnamese and Pashto. Secondary newcomers who are still decoding rarely get materials built for their age; this fills that gap on a Chromebook or phone.",
+      "try": "Put the Older Edition link in Google Classroom for your newest arrivals and have each student print the PDF progress report at the end of the week.",
       "lanes": [
-        "Newcomer",
-        "Emerging"
+        "Newcomer"
       ]
     },
     {
-      "title": "Improving kids' literacy is hard. This state bets that coaching for teachers can help",
-      "url": "https://hechingerreport.org/improving-kids-literacy-is-hard-georgia-bets-that-coaching-for-teachers-can-help/",
-      "source": "The Hechinger Report",
-      "date": "2026-11-30",
-      "take": "Georgia is spending $70 million to put literacy coaches in every K-3 school, following Mississippi, Alabama and South Carolina. Coaches observe, model lessons and help teachers use data; early screener gains showed up in the lowest-performing schools. The piece says nothing about ELs or secondary grades, the gap Mississippi secondary teachers should name when coaching comes up.",
-      "try": "Ask your literacy coach or department lead to observe one lesson this week with a single question: where do my ELs lose the thread?",
+      "title": "A Reading Interactive Is My Latest AI-Powered Tool For Beginning English Language Learners",
+      "url": "https://larryferlazzo.edublogs.org/2026/12/04/a-reading-interactive-is-my-latest-ai-powered-tool-for-beginning-english-language-learners/",
+      "source": "Larry Ferlazzo",
+      "date": "2026-12-04",
+      "take": "Read In English gives beginners past the decoding stage 32 short informational articles in history, science and world cultures, with picture vocabulary, read-aloud highlighting, and a microphone check that reports word accuracy and words per minute. Teachers can paste their own nonfiction text and generate a single class link.",
+      "try": "Paste a 100-word passage from tomorrow's science or history lesson into the customizer and have ELs read it aloud for a fluency score before class.",
       "lanes": [
-        "Progressing",
-        "Challenge",
-        "Admin"
+        "Newcomer",
+        "Emerging",
+        "Progressing"
       ]
     }
   ]
