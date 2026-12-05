@@ -1,11 +1,11 @@
 {
-"updated": "2026-12-04T19:26+00:00",
+"updated": "2026-12-05T18:57+00:00",
 "keep_days": 30,
 "sources": [
 {
 "source": "Colorín Colorado",
 "ok": true,
-"items": 3
+"items": 4
 },
 {
 "source": "Larry Ferlazzo",
@@ -15,12 +15,12 @@
 {
 "source": "Language Magazine",
 "ok": true,
-"items": 8
+"items": 10
 },
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 10
+"items": 8
 },
 {
 "source": "Cult of Pedagogy",
@@ -69,10 +69,73 @@
 }
 ],
 "counts": {
-"el": 108,
-"gen": 292
+"el": 112,
+"gen": 284
 },
 "items": [
+{
+"title": "Ohio Lawmakers Pass Bill That Would Allow Public Schools to Display 10 Commandments",
+"link": "https://www.the74million.org/article/ohio-lawmakers-pass-bill-that-would-allow-public-schools-to-display-10-commandments/",
+"source": "The 74",
+"date": "2026-12-05",
+"summary": "A bill that would allow public schools and public universities to teach the positive impacts of Judeo-Christian religion on American history and allow public schools to display the Ten Commandments is going to Ohio Gov. Mike DeWine’s desk. The Ohio Senate passed Ohio House Bill 486, also known as the Charlie Kirk Ameri",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Christmas, Hanukkah, & Kwanzaa Are All Coming Up – Here Are Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/05/christmas-hanukkah-kwanzaa-are-all-coming-up-here-are-teaching-learning-resources-6/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-05",
+"summary": "It’s that time of year… You might be interested in The Best Places To Learn About Christmas, Hanukkah, & Kwanzaa (I just did my annual cleaning out of dead links).",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Brooklyn Librarians Train in Science of Reading to Support NYC Literacy Push",
+"link": "https://www.the74million.org/article/brooklyn-librarians-train-in-science-of-reading-to-support-nyc-literacy-push/",
+"source": "The 74",
+"date": "2026-12-05",
+"summary": "To support New York City’s literacy instruction overhaul, it takes a village. The Brooklyn Public Library is joining the effort to support the public school system’s shift to the science of reading, training its librarians on the body of research about how children learn to read. Other library systems may soon follow. ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Around The Web In ESL/EFL/ELL",
+"link": "https://larryferlazzo.edublogs.org/2026/12/05/around-the-web-in-esl-efl-ell-389/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-05",
+"summary": "Ten years ago I began this regular feature where I share a few posts and resources from around the Web related to ESL/EFL or to language in general that have caught my attention. You might also be interested in all my Best lists on teaching ELLs. Also, check out A Collection Of My Best […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "An English-Learning Tool That Parents Can Use With Their Kids Is My Latest AI Interactive For Beginning ELLs",
+"link": "https://larryferlazzo.edublogs.org/2026/12/05/an-english-learning-tool-that-parents-can-use-with-their-kids-is-my-latest-ai-interactive-for-beginning-ells/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-05",
+"summary": "Another day, another AI tool for Beginning ELLs. You find other ones at: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners Here’s A New AI-Powered Interactive To Help ELLs Write – This Time For Very Young Students Here’s A Pronunciation P",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Why Speaking Fluently Doesn’t Always Mean Communicating Effectively",
+"link": "https://languagemagazine.com/2026/12/04/why-speaking-fluently-doesnt-always-mean-communicating-effectively/?utm_source=rss&utm_medium=rss&utm_campaign=why-speaking-fluently-doesnt-always-mean-communicating-effectively",
+"source": "Language Magazine",
+"date": "2026-12-04",
+"summary": "Communication pops up on every list of skills you need in the workplace. It is touted as a core strength for maintaining long-term relationships. It’s a highly sought-after personality trait. And yet, many people misunderstand or misattribute communication. Often, one assumes that someone who speaks fluently in their l",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Video Interview: Dr. Sonia Nieto",
+"link": "https://www.colorincolorado.org/slide/video-interview-dr-sonia-nieto",
+"source": "Colorín Colorado",
+"date": "2026-12-04",
+"summary": "Link https://www.colorincolorado.org/videos/meet-experts/dr-sonia-nieto Image",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "Second Tennessee voucher accountability report delayed as state offices disagree on law",
 "link": "https://www.chalkbeat.org/tennessee/2026/12/04/voucher-accountability-reports-delayed-gov-lee-blocks-data/",
@@ -128,6 +191,24 @@
 "ms": false
 },
 {
+"title": "Missouri Moves Ahead With A-F School Grades Despite Educator Pushback",
+"link": "https://www.the74million.org/article/missouri-moves-ahead-with-a-f-school-grades-despite-pushback/",
+"source": "The 74",
+"date": "2026-12-04",
+"summary": "Public school report cards with A-F grades will be released by the end of the year after tweaks to the scoring system by the Missouri Department of Elementary and Secondary Education. But the changes have not been enough to win over school districts. “The new system does consider student growth, which I support,” Riple",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "How Oral Language Shapes a Child’s Ability to Read for Meaning",
+"link": "https://languagemagazine.com/2026/12/04/how-oral-language-shapes-a-childs-ability-to-read-for-meaning/?utm_source=rss&utm_medium=rss&utm_campaign=how-oral-language-shapes-a-childs-ability-to-read-for-meaning",
+"source": "Language Magazine",
+"date": "2026-12-04",
+"summary": "Most teachers have encountered children who can read a passage fluently but struggle to explain its central idea. They may fumble when asked to connect the events or explain a character’s actions. This is a common challenge, where reading fluency does not translate into reading comprehension. Useful insights were share",
+"bucket": "el",
+"ms": false
+},
+{
 "title": "HUD launches investigation into CU Boulder over housing communities geared toward students of color",
 "link": "https://www.chalkbeat.org/colorado/2026/12/04/hud-launches-discrimination-investigation-into-cu-boulder-housing/",
 "source": "Chalkbeat",
@@ -164,6 +245,15 @@
 "ms": false
 },
 {
+"title": "Chicago Public Schools lays off 283 people to close midyear budget gap",
+"link": "https://www.chalkbeat.org/chicago/2026/12/04/cps-lays-off-283-employees-to-close-midyear-budget-deficit/",
+"source": "Chalkbeat",
+"date": "2026-12-04",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Chicago Public Schools will lay off 283 educators it rehired this fall after state lawmakers this week declined to send",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Chicago Public Schools finds buyers for more vacant campuses",
 "link": "https://www.chalkbeat.org/chicago/2026/12/04/chicago-public-schools-to-sell-four-vacant-properties/",
 "source": "Chalkbeat",
@@ -173,12 +263,30 @@
 "ms": false
 },
 {
+"title": "Acero is changing its approach to bilingual education. Teachers say kids have lost support.",
+"link": "https://www.chalkbeat.org/chicago/2026/12/04/cps-charter-bilingual-layoffs-raise-compliance-concerns/",
+"source": "Chalkbeat",
+"date": "2026-12-04",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Jorge Cisneros’ job used to be helping students learn English at Acero Clemente elementary school on Chicago’s Northwes",
+"bucket": "el",
+"ms": false
+},
+{
 "title": "A Reading Interactive Is My Latest AI-Powered Tool For Beginning English Language Learners",
 "link": "https://larryferlazzo.edublogs.org/2026/12/04/a-reading-interactive-is-my-latest-ai-powered-tool-for-beginning-english-language-learners/",
 "source": "Larry Ferlazzo",
 "date": "2026-12-04",
 "summary": "I’ve been sharing new and free AI tools I’ve been creating for Beginning ELLs. You find other ones at: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners Here’s A New AI-Powered Interactive To Help ELLs Write – This Time For Very […]",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "Washington law requiring biological sex certification for girls' sports takes effect",
+"link": "https://www.npr.org/2026/12/03/nx-s1-6060843/washington-law-requiring-biological-sex-certification-for-girls-sports-takes-effect",
+"source": "NPR Education",
+"date": "2026-12-03",
+"summary": "In November, Washington voters passed an initiative that bars transgender girls from playing girls K-12 sports. It's supposed to go into effect Thursday. Doctors are expressing ethical concerns.",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -3526,150 +3634,6 @@
 "source": "Chalkbeat",
 "date": "2026-11-05",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. About half of Aims Community College’s students report they don’t have insurance, are underinsured, or on Medicaid. Hal",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Sen. Marsha Blackburn, staunch voucher advocate, elected Tennessee governor",
-"link": "https://www.chalkbeat.org/tennessee/2026/11/04/marsha-blackburn-elected-governor-education-policy/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. U.S. Sen. Marsha Blackburn is Tennessee’s next governor. Blackburn, a Republican, pulled out a win in the unusually com",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Jocelyn Benson is Michigan’s next governor. Here’s what education will look like in her administration.",
-"link": "https://www.chalkbeat.org/detroit/2026/11/04/jocelyn-benson-elected-governor-in-michigan-education-plan/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Michigan voters have elected a new governor, Jocelyn Benson, who promises to transform education and guarantee that whe",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Incumbents leading in Colorado State Board of Education election, results show",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/election-results-colorado-state-board-of-education-2026/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. After Democrats were leading in early returns on Election Day, one Republican candidate for the Colorado State Board of",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "How the 2026 election scrambled the politics of American education",
-"link": "https://www.chalkbeat.org/2026/11/04/2026-election-midterms-education-politics-school-vouchers/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Democrats’ far-reaching victories on Tuesday have the potential to reshape American schools and politics. Here’s how. T",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Hochul criticizes plan to drop Regents exams, renews push for control of state Education Department",
-"link": "https://www.chalkbeat.org/newyork/2026/11/04/hochul-regents-exams-graduation-requirements-education-control/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. New York’s slow-moving transition away from requiring Regents exams to graduate has a new critic: Gov. Kathy Hochul. Ho",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Here’s who won five seats on the Detroit school board",
-"link": "https://www.chalkbeat.org/detroit/2026/11/03/2026-dpscd-school-board-election-results/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Voters elected two former board members, an incumbent, a newcomer, and a familiar face to the Detroit school board Tues",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Finding Our Way Forward: The Struggle and Promise of AI Literacy",
-"link": "https://www.edsurge.com/news/finding-our-way-forward-the-struggle-and-promise-of-ai-literacy",
-"source": "EdSurge",
-"date": "2026-11-04",
-"summary": "Preparing students for an AI-driven future requires prioritizing the human qualities and values we cannot afford to lose along the way.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Election results: Proposition NN passes, with money going to Colorado education",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/colorado-proposition-nn-2026-election-night-results/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Colorado voters have approved Proposition NN, which will secure billions of dollars for K-12 education over the next 10",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Election 2026: In historic vote, Chicago elected 21 school board members, including almost half backed by the teachers union",
-"link": "https://www.chalkbeat.org/chicago/2026/11/03/election-2026-chicago-school-board-results/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Chicago voters made history Tuesday, casting ballots for 21 members of the Board of Education , ending 30 years of mayo",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Do Classroom Games Teach or Just Entertain?",
-"link": "https://www.edsurge.com/news/do-classroom-games-teach-or-just-entertain",
-"source": "EdSurge",
-"date": "2026-11-04",
-"summary": "",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Democrats take full control of Pennsylvania government. What does it mean for schools?",
-"link": "https://www.chalkbeat.org/philadelphia/2026/11/04/pennsylvania-democratic-sweep-could-mean-changes-for-education-policy/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Pennsylvania’s legislature will no longer be divided. Tuesday night’s Democratic midterm election sweep handed the part",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Democrats sweep in blue tsunami. What does it mean for education?",
-"link": "https://www.chalkbeat.org/2026/11/04/democrats-sweep-2026-midterms-what-does-it-mean-for-public-schools/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Democrats swept key midterm races across the country, potentially setting the stage for a harder line against President",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Democrats sweep University of Colorado Board of Regents 2026 election",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/2026-university-of-colorado-board-of-regents-election-results/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Democrats running for the University of Colorado Board of Regents won the three seats up for election on Tuesday night.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Chicago elects Jessica Biggs, current school board member and former principal, as school board president",
-"link": "https://www.chalkbeat.org/chicago/2026/11/04/chicago-public-schools-will-have-first-elected-school-board-president/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Former principal and current school board member Jessica Biggs has won the race to serve as Chicago Public Schools’ fir",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Bob Behning, who helped start vouchers and grow charters in Indiana, toppled in election shocker",
-"link": "https://www.chalkbeat.org/indiana/2026/11/04/bob-behning-indiana-education-reform-champion-loses-reelection/",
-"source": "Chalkbeat",
-"date": "2026-11-04",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Before Bob Behning took the reins of the Indiana House Education Committee, there were no school vouchers in the state.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Are schools a great equalizer? They help kids catch up, but wealthier children still pull ahead",
-"link": "https://theconversation.com/are-schools-a-great-equalizer-they-help-kids-catch-up-but-wealthier-children-still-pull-ahead-295330",
-"source": "The Conversation — Education",
-"date": "2026-11-04",
-"summary": "By some measures, schools are a great equalizer for children coming from different backgrounds. But this isn’t the full story.",
 "bucket": "gen",
 "ms": false
 }
