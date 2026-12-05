@@ -1,40 +1,42 @@
 {
-  "updated": "2026-12-04T11:24:34Z",
+  "updated": "2026-12-05T11:26:13Z",
   "picks": [
     {
-      "title": "Google Unveils “Pillowfort,” An Impressive & Easy Way For ELL Teachers To Create Language-Learning Video Games For Students",
-      "url": "https://larryferlazzo.edublogs.org/2026/12/04/google-unveils-pillowfort-an-impressive-easy-way-for-ell-teachers-to-create-language-learning-video-games-for-students/",
-      "source": "Larry Ferlazzo",
-      "date": "2026-12-04",
-      "take": "Ferlazzo tried Pillowfort, a new Google Labs tool that turns a plain-language prompt into a playable game, and used one prompt to build an island adventure for beginning ELs with reading and listening built in. He has not tested it with students yet, but it needs no game-design skill.",
-      "try": "Prompt Pillowfort with this week's content vocabulary and a reading-plus-listening goal, play the result yourself, then let one EL group try it as a station.",
+      "title": "Teacher Collaboration Helps English Learners. But It Rarely Happens",
+      "url": "https://www.edweek.org/teaching-learning/teacher-collaboration-helps-english-learners-but-it-rarely-happens/2026/11",
+      "source": "Education Week",
+      "date": "2026-11-30",
+      "take": "An EdWeek Research Center survey of 1,122 educators found that EL and content teachers plan together daily in only 13% of cases, and that more than half of high school respondents say it rarely or never happens. Co-planning is one of the better-supported levers for language growth, and high school is where it is weakest.",
+      "try": "Book one 20-minute slot this week with the EL specialist to go through next unit's vocabulary and one assessment before you teach it.",
+      "lanes": [
+        "Emerging",
+        "Progressing",
+        "Admin"
+      ]
+    },
+    {
+      "title": "Millions of kids are doing less homework. What if the skeptics got it wrong?",
+      "url": "https://www.chalkbeat.org/2026/12/03/why-homework-is-disappearing-from-american-schools/",
+      "source": "Chalkbeat",
+      "date": "2026-12-03",
+      "take": "Matt Barnum tracks the drop in homework since 2008 and finds the research still points to a positive effect, especially from the better studies. The fairness argument against it is real for ELs whose parents cannot help, but the schools that improved completion did it with daytime help, tracking and clear explanations of why the work matters.",
+      "try": "Give one short, predictable practice task per week with a model answer attached, and set aside ten minutes of class time for students who cannot do it at home.",
+      "lanes": [
+        "Emerging",
+        "Progressing",
+        "Challenge"
+      ]
+    },
+    {
+      "title": "The Hard Sell of Learning Effectiveness: Emily Hanford Talks ‘Sold a Story 2’",
+      "url": "https://www.the74million.org/article/the-hard-sell-of-learning-effectiveness-emily-hanford-talks-sold-a-story-2/",
+      "source": "The 74",
+      "date": "2026-12-02",
+      "take": "In this interview Hanford explains why season two of her podcast turned to Direct Instruction: structured routines, scripted explanations and frequent call-and-response with a long research record that schools mostly ignore. Asked about later grades, she says the evidence supports its use there too. For newcomers, explicit modeling and choral response is familiar ground.",
+      "try": "Teach tomorrow's key term with a three-step script: say it, students repeat it twice, then every student uses it in one sentence on a whiteboard.",
       "lanes": [
         "Newcomer",
         "Emerging"
-      ]
-    },
-    {
-      "title": "A Phonics & Decodable Reading Tool Is My Latest AI-Powered Interactive For Beginning ELLs",
-      "url": "https://larryferlazzo.edublogs.org/2026/12/03/a-phonics-decodable-reading-tool-is-my-latest-ai-powered-interactive-for-beginning-ells/",
-      "source": "Larry Ferlazzo",
-      "date": "2026-12-03",
-      "take": "A free, no-login phonics tool with a Grades 5–Adult edition: 14 sound patterns, tap-to-blend tiles, decodable passages with read-aloud highlighting, and glosses in 11 languages including Spanish, Arabic, Vietnamese and Pashto. Secondary newcomers who are still decoding rarely get materials built for their age; this fills that gap on a Chromebook or phone.",
-      "try": "Put the Older Edition link in Google Classroom for your newest arrivals and have each student print the PDF progress report at the end of the week.",
-      "lanes": [
-        "Newcomer"
-      ]
-    },
-    {
-      "title": "A Reading Interactive Is My Latest AI-Powered Tool For Beginning English Language Learners",
-      "url": "https://larryferlazzo.edublogs.org/2026/12/04/a-reading-interactive-is-my-latest-ai-powered-tool-for-beginning-english-language-learners/",
-      "source": "Larry Ferlazzo",
-      "date": "2026-12-04",
-      "take": "Read In English gives beginners past the decoding stage 32 short informational articles in history, science and world cultures, with picture vocabulary, read-aloud highlighting, and a microphone check that reports word accuracy and words per minute. Teachers can paste their own nonfiction text and generate a single class link.",
-      "try": "Paste a 100-word passage from tomorrow's science or history lesson into the customizer and have ELs read it aloud for a fluency score before class.",
-      "lanes": [
-        "Newcomer",
-        "Emerging",
-        "Progressing"
       ]
     }
   ]
