@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T18:57+00:00",
+"updated": "2026-12-06T18:51+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -20,12 +20,12 @@
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 8
+"items": 7
 },
 {
 "source": "Cult of Pedagogy",
 "ok": true,
-"items": 1
+"items": 2
 },
 {
 "source": "The Hechinger Report",
@@ -69,10 +69,73 @@
 }
 ],
 "counts": {
-"el": 112,
-"gen": 284
+"el": 115,
+"gen": 279
 },
 "items": [
+{
+"title": "Video: A Great Introductory Poetry Lesson & More!",
+"link": "https://larryferlazzo.edublogs.org/2026/12/05/video-a-great-introductory-poetry-lesson-more/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-06",
+"summary": "I led a short discussion earlier this week with the authors of La lotería del aula dual, an amazing book for dual language teachers. The whole video is worth watching, but the key takeaway is ten minutes into it where they discuss three great instructional strategies – for dual language classrooms and for any classroom",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Some Called Her a Short-Timer. Ypsilanti’s Superintendent Proved Them Wrong",
+"link": "https://www.the74million.org/article/some-called-her-a-short-timer-ypsilantis-superintendent-proved-them-wrong/",
+"source": "The 74",
+"date": "2026-12-06",
+"summary": "Soon after Alena Zachery-Ross took on the superintendent’s role in Ypsilanti Community Schools, she learned that some were quietly referring to her tenure as NFL, and it had nothing to do with football. The NFL stood for “not for long,” and the implication was that she would be a short-timer. Zachery-Ross understood th",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Nelson Mandela Died On This Day In 2013 – Here Are Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/06/nelson-mandela-died-on-this-day-in-2013-here-are-teaching-learning-resources-2/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-06",
+"summary": "Nelson Mandela died on this day in 2013, at the age of 95. You might be interested in: The Best Sites For Learning About Nelson Mandela The Best Resources Honoring Nelson Mandela At His Passing….",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Nearly 86,000 CA Infants & Toddlers Estimated To Be Experiencing Homelessness",
+"link": "https://www.the74million.org/zero2eight/nearly-86000-ca-infants-toddlers-estimated-to-be-experiencing-homelessness/",
+"source": "The 74",
+"date": "2026-12-06",
+"summary": "An estimated 86,000 infants and toddlers in California experienced homelessness in 2023-24, roughly 5% of young children in the state, according to a report out this year. That includes roughly 20,000 children under age 1, with the remainder being ages 1, 2 and 3. The actual number could be higher, say advocates, who a",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Four Stealth Moves for Better Classroom Management",
+"link": "https://www.cultofpedagogy.com/stealth-classroom-management/",
+"source": "Cult of Pedagogy",
+"date": "2026-12-06",
+"summary": "Sometimes our attempts to stop disruptive behavior create an even bigger disruption. These four subtle moves can help us avoid that. The post Four Stealth Moves for Better Classroom Management first appeared on Cult of Pedagogy .",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Dec. 18th Is International Migrants Day – Here Are Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/06/dec-18th-is-international-migrants-day-here-are-teaching-learning-resources-8/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-06",
+"summary": "The United Nations has declared December 18th to be International Migrants Day. You might be interested in: The Best Sites For Learning About World Refugee Day The Best Sites For Learning About Immigration In The United States The Best Places Where Students Can Tell Their – And/Or Their Families – Immigration Story The",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "An Animation “Studio” Where Beginning ELL Students Can Practice Pronunciation Is My Latest AI Tool",
+"link": "https://larryferlazzo.edublogs.org/2026/12/06/an-animation-studio-where-beginning-ell-students-can-practice-pronunciation-is-my-latest-ai-tool/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-06",
+"summary": "Here’s my latest AI tool for Beginning ELLs. You find other ones at: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners Here’s A New AI-Powered Interactive To Help ELLs Write – This Time For Very Young Students Here’s A Pronunciation Pract",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "Ohio Lawmakers Pass Bill That Would Allow Public Schools to Display 10 Commandments",
 "link": "https://www.the74million.org/article/ohio-lawmakers-pass-bill-that-would-allow-public-schools-to-display-10-commandments/",
@@ -3553,87 +3616,6 @@
 "source": "Chalkbeat",
 "date": "2026-11-06",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. “Independent” yet “collaborative” was a common way the 12 applicants to fill a vacancy on the Denver school board descr",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Philadelphia state test scores are months late. Now state officials want to change the cut scores.",
-"link": "https://www.chalkbeat.org/philadelphia/2026/11/05/pennsylvania-proposes-changing-math-and-reading-cut-scores/",
-"source": "Chalkbeat",
-"date": "2026-11-05",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Pennsylvania state officials have proposed changing how they score students’ performance on state math and reading test",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "NYC sends 30% of students with emotional disabilities to segregated schools. Is this program a way out?",
-"link": "https://www.chalkbeat.org/newyork/2026/11/05/nyc-path-program-helps-with-emotional-disabilities-in-classrooms/",
-"source": "Chalkbeat",
-"date": "2026-11-05",
-"summary": "This is part one of a three-part series. Read part two here. Sign up for Chalkbeat New York’s free email newsletter to be the first to know when the next story publishes. At the beginning of last school year, a second grader in Emily Levin and Christina O’Connell’s class at P.S. 105 in Far Rockaway kept walking out of ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Judge temporarily halts efforts to revoke Canton school’s charter",
-"link": "https://mississippitoday.org/2026/11/05/judge-temporarily-halts-efforts-to-revoke-canton-schools-charter/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-05",
-"summary": "A Canton school is appealing the Mississippi Charter School Authorizer Board's October vote to revoke its charter.",
-"bucket": "gen",
-"ms": true
-},
-{
-"title": "I research play – and here’s why recess is much more important than just a fun break",
-"link": "https://theconversation.com/i-research-play-and-heres-why-recess-is-much-more-important-than-just-a-fun-break-294764",
-"source": "The Conversation — Education",
-"date": "2026-11-05",
-"summary": "Offering daily recess to young children and teenagers alike can help strengthen students’ executive functioning skills, focus and creativity, among other benefits.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Here’s how school district tax measures fared in Colorado this year",
-"link": "https://www.chalkbeat.org/colorado/2026/11/05/school-district-tax-measures-bond-mlo-approvals-and-rejections/",
-"source": "Chalkbeat",
-"date": "2026-11-05",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Voters approved about 60% of 33 school district property tax measures around Colorado on Nov. 3, unofficial election re",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Detroit school board’s new elected members bring history, criticism, and fresh ideas",
-"link": "https://www.chalkbeat.org/detroit/2026/11/05/new-dpscd-board-members-share-priorities-thoughts-on-vitti/",
-"source": "Chalkbeat",
-"date": "2026-11-05",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Detroit school board’s new majority, according to unofficial results, brings a mix of history, institutional knowle",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Chicago voted for its first fully elected school board. What’s next?",
-"link": "https://www.chalkbeat.org/chicago/2026/11/05/three-takeaways-about-chicagos-first-fully-elected-school-board/",
-"source": "Chalkbeat",
-"date": "2026-11-05",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. If all leads hold from Tuesday night’s election, Chicago’s first fully elected school board will bring together members",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "An ADHD diagnosis can be a map to guide a person through challenging territory – not to avoid it altogether",
-"link": "https://theconversation.com/an-adhd-diagnosis-can-be-a-map-to-guide-a-person-through-challenging-territory-not-to-avoid-it-altogether-293507",
-"source": "The Conversation — Education",
-"date": "2026-11-05",
-"summary": "Using an ADHD diagnosis to avoid hard tasks, rather than to plan around them, is linked to more anxiety and lower quality of life.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "A new campus health building at Aims Community College seeks to address a gap in student needs",
-"link": "https://www.chalkbeat.org/colorado/2026/11/05/aims-community-college-health-clinic-seeks-to-address-student-need/",
-"source": "Chalkbeat",
-"date": "2026-11-05",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. About half of Aims Community College’s students report they don’t have insurance, are underinsured, or on Medicaid. Hal",
 "bucket": "gen",
 "ms": false
 }
