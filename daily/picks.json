@@ -1,39 +1,37 @@
 {
-  "updated": "2026-12-05T11:26:13Z",
+  "updated": "2026-12-06T11:46:31Z",
   "picks": [
     {
-      "title": "Teacher Collaboration Helps English Learners. But It Rarely Happens",
-      "url": "https://www.edweek.org/teaching-learning/teacher-collaboration-helps-english-learners-but-it-rarely-happens/2026/11",
-      "source": "Education Week",
-      "date": "2026-11-30",
-      "take": "An EdWeek Research Center survey of 1,122 educators found that EL and content teachers plan together daily in only 13% of cases, and that more than half of high school respondents say it rarely or never happens. Co-planning is one of the better-supported levers for language growth, and high school is where it is weakest.",
-      "try": "Book one 20-minute slot this week with the EL specialist to go through next unit's vocabulary and one assessment before you teach it.",
+      "title": "Acero is changing its approach to bilingual education. Teachers say kids have lost support.",
+      "url": "https://www.chalkbeat.org/chicago/2026/12/04/cps-charter-bilingual-layoffs-raise-compliance-concerns/",
+      "source": "Chalkbeat",
+      "date": "2026-12-04",
+      "take": "Chalkbeat reports that Chicago's Acero charter network laid off 11 bilingual resource teachers to shift toward bilingual-certified classroom teachers, before those teachers were hired. Content teachers now lean on translation apps and newcomers at one high school get little support. The lesson for Mississippi: a sound model rolled out all at once can leave ELs with nobody.",
+      "try": "Ask your EL specialist which of your ELs currently receive no direct language service, and plan one scaffold for them this week.",
       "lanes": [
-        "Emerging",
-        "Progressing",
+        "Newcomer",
         "Admin"
       ]
     },
     {
-      "title": "Millions of kids are doing less homework. What if the skeptics got it wrong?",
-      "url": "https://www.chalkbeat.org/2026/12/03/why-homework-is-disappearing-from-american-schools/",
-      "source": "Chalkbeat",
-      "date": "2026-12-03",
-      "take": "Matt Barnum tracks the drop in homework since 2008 and finds the research still points to a positive effect, especially from the better studies. The fairness argument against it is real for ELs whose parents cannot help, but the schools that improved completion did it with daytime help, tracking and clear explanations of why the work matters.",
-      "try": "Give one short, predictable practice task per week with a model answer attached, and set aside ten minutes of class time for students who cannot do it at home.",
+      "title": "An English-Learning Tool That Parents Can Use With Their Kids Is My Latest AI Interactive For Beginning ELLs",
+      "url": "https://larryferlazzo.edublogs.org/2026/12/05/an-english-learning-tool-that-parents-can-use-with-their-kids-is-my-latest-ai-interactive-for-beginning-ells/",
+      "source": "Larry Ferlazzo",
+      "date": "2026-12-05",
+      "take": "Ferlazzo released Family English, a free no-login site where a parent and child learn school-related phrases side by side, with translations in 11 home languages and slow audio. Topics include talking with teachers and the school nurse. It gives newcomer families a shared, low-pressure way to practice the English they need at your school.",
+      "try": "Send the link to one newcomer family through TalkingPoints or ParentSquare with the home language preset and the Talking with Teachers topic.",
       "lanes": [
-        "Emerging",
-        "Progressing",
-        "Challenge"
+        "Newcomer",
+        "Emerging"
       ]
     },
     {
-      "title": "The Hard Sell of Learning Effectiveness: Emily Hanford Talks ‘Sold a Story 2’",
-      "url": "https://www.the74million.org/article/the-hard-sell-of-learning-effectiveness-emily-hanford-talks-sold-a-story-2/",
-      "source": "The 74",
-      "date": "2026-12-02",
-      "take": "In this interview Hanford explains why season two of her podcast turned to Direct Instruction: structured routines, scripted explanations and frequent call-and-response with a long research record that schools mostly ignore. Asked about later grades, she says the evidence supports its use there too. For newcomers, explicit modeling and choral response is familiar ground.",
-      "try": "Teach tomorrow's key term with a three-step script: say it, students repeat it twice, then every student uses it in one sentence on a whiteboard.",
+      "title": "An Animation “Studio” Where Beginning ELL Students Can Practice Pronunciation Is My Latest AI Tool",
+      "url": "https://larryferlazzo.edublogs.org/2026/12/06/an-animation-studio-where-beginning-ell-students-can-practice-pronunciation-is-my-latest-ai-tool/",
+      "source": "Larry Ferlazzo",
+      "date": "2026-12-06",
+      "take": "A free, no-login pronunciation tool: students watch an animated everyday scene with highlighted subtitles, record key words for a match score, then voice a character's lines. Animations instead of video means it works on filtered Chromebooks, and an Older Edition covers grades 5 to adult. Teachers can write their own four-line scene.",
+      "try": "Write a four-line dialogue using this week's key vocabulary, build a scene, and have newcomers record it during the first ten minutes of class.",
       "lanes": [
         "Newcomer",
         "Emerging"
