@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T18:51+00:00",
+"updated": "2026-12-08T00:02+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -69,10 +69,154 @@
 }
 ],
 "counts": {
-"el": 115,
-"gen": 279
+"el": 116,
+"gen": 281
 },
 "items": [
+{
+"title": "“An Educator’s Take on ‘Sold a Story 2’: ‘This Is Not What Teaching’s Actually Like'”",
+"link": "https://larryferlazzo.edublogs.org/2026/12/07/an-educators-take-on-sold-a-story-2-this-is-not-what-teachings-actually-like/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-07",
+"summary": "An Educator’s Take on ‘Sold a Story 2’: ‘This Is Not What Teaching’s Actually Like’ is the headline of one of Education Week columns. Students deserve much more than the instruction the podcast promotes, argues a veteran teacher. Here are some excerpts:",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The Best Social Emotional Learning Resources Of 2026 – Part Two",
+"link": "https://larryferlazzo.edublogs.org/2026/12/07/the-best-social-emotional-learning-resources-of-2026-part-two/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-07",
+"summary": "My end-of-year “Best” list posts continue… I publish a regular series called SEL Weekly Update, and I thought it would useful to readers and to me to review them and highlight the ones I think are the best of the year. You might also be interested in “Best” Lists Of The Week: Social Emotional Learning Resources. All […",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Some parents want IPS to reconsider its school closure plan. But the district is short on time.",
+"link": "https://www.chalkbeat.org/indiana/2026/12/07/indianapolis-parents-present-alternative-to-ips-school-closure-plan/",
+"source": "Chalkbeat",
+"date": "2026-12-07",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Indianapolis Public Schools parents want officials to rethink a sweeping school closure plan. But the district — facing",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Schools give extra time and frequent breaks to children with ADHD. More and more research casts doubt on whether accommodations work",
+"link": "https://hechingerreport.org/proof-points-adhd-accommodations/",
+"source": "The Hechinger Report",
+"date": "2026-12-07",
+"summary": "Schools routinely offer extra time on tests, frequent breaks and other accommodations to children with attention deficit hyperactivity disorder, or ADHD. But do these adjustments actually help them succeed in school? A growing body of research says no. Some have been found ineffective; others have barely been tested. A",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Reading Requires Instruction AND Practice",
+"link": "https://languagemagazine.com/2026/12/07/reading-requires-instruction-and-practice/?utm_source=rss&utm_medium=rss&utm_campaign=reading-requires-instruction-and-practice",
+"source": "Language Magazine",
+"date": "2026-12-07",
+"summary": "Michael Haggen argues that students need more time to read Over the past two decades, we have learned an extraordinary amount about how children learn to read. Schools have strengthened foundational skills instruction. Educators have embraced evidence-based practices grounded in the Science of Reading. Districts have i",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Opinion: For Gen Z, Money Doesn’t Feel Real. Financial Literacy Can Change That",
+"link": "https://www.the74million.org/for-gen-z-money-doesnt-feel-real-financial-literacy-can-change-that/",
+"source": "The 74",
+"date": "2026-12-07",
+"summary": "For my generation, money has rarely looked like “real” money. Instead of taking cash out of a wallet and counting bills when buying groceries, Generation Z just taps a phone or credit card, and a number somewhere on our phone changes as a result. Because transactions have shifted into the digital, our physical connecti",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "OPINION: College cost-of-living estimates can be confusing and unrealistic. Colleges must explain them better",
+"link": "https://hechingerreport.org/opinion-college-cost-of-living-estimates-confusing-colleges-must-do-better/",
+"source": "The Hechinger Report",
+"date": "2026-12-07",
+"summary": "Imagine two colleges in similar towns where living costs are comparable. One college tells students to budget roughly $20,000 a year for housing, food, transportation and other living costs, and the other says $15,000. Most students would reasonably conclude that the second school is cheaper, but maybe it just assumed ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "NYC charter schools receive less public funding than district schools. The gap is growing.",
+"link": "https://www.chalkbeat.org/newyork/2026/12/07/nyc-charter-school-funding-gap-grows-ibo-report-finds/",
+"source": "Chalkbeat",
+"date": "2026-12-07",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. New York City’s charter schools receive thousands of dollars less in public funding per student than their district-run",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Mississippi teachers say rising costs and higher insurance premiums are eating up their $2k raise",
+"link": "https://mississippitoday.org/2026/12/07/mississippi-teachers-health-premiums/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-07",
+"summary": "Next year, it will cost around $1,000, or $12,000 a year for teachers to insure themselves and their families. That’s about a fifth of a Mississippi teacher’s average salary, which is about $55,000.",
+"bucket": "gen",
+"ms": true
+},
+{
+"title": "Indiana Rolls Out Banking, Healthcare Apprenticeships for High Schoolers",
+"link": "https://www.the74million.org/article/indiana-rolls-out-banking-healthcare-apprenticeships-for-high-schoolers/",
+"source": "The 74",
+"date": "2026-12-07",
+"summary": "More than a dozen Indiana high school students gathered behind the ambulance to gawk as EMTs circled the “patient” lying on the ground, some grimacing and covering their eyes as a gaping wound in his abdomen was uncovered. “I need a volunteer,” lead EMT Jeff Onken told the students. “Who wants to come over? This […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "In California, Performing Arts Education Is Preparing Kids for the Workforce",
+"link": "https://www.the74million.org/article/in-california-performing-arts-education-is-preparing-kids-for-the-workforce/",
+"source": "The 74",
+"date": "2026-12-07",
+"summary": "Debora Wondercheck has taught music for many years in California, but one of her most rewarding experiences was watching a student with dyslexia blossom while learning to read music and play trumpet. “He was with us from fourth grade and in middle school he didn’t go into the beginning band, he went straight to the […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "How Can KY Look Into More Child Maltreatment Reports and Save Lives?",
+"link": "https://www.the74million.org/article/how-can-ky-look-into-more-child-maltreatment-reports-advocates-have-ideas/",
+"source": "The 74",
+"date": "2026-12-07",
+"summary": "Around 3 a.m. on April 16, 2024, a Louisville toddler drank from a cup of “bong water” containing methamphetamine and nearly died. The child, who was 2 years old at the time, came into her mother’s bedroom thirsty and asking for water, records show. Her mother handed her “a cup of what she thought was […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Extra Time and Frequent Breaks for Students with ADHD? More Research Casts Doubt on Effectiveness of Accommodations",
+"link": "https://ww2.kqed.org/mindshift/2026/12/07/extra-time-and-frequent-breaks-for-students-with-adhd-more-research-casts-doubt-on-effectiveness-of-accommodations/",
+"source": "KQED MindShift",
+"date": "2026-12-07",
+"summary": "Researchers argue for more intensive behavioral approaches that are harder for schools to enact.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Beyond the Panel: Why Your Interactive Display’s Processing Power Matters More Than You Think",
+"link": "https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think",
+"source": "EdSurge",
+"date": "2026-12-07",
+"summary": "How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Balancing Precision Learning and Agency in Schools in the Age of AI",
+"link": "https://www.the74million.org/article/balancing-precision-learning-and-agency-in-schools-in-the-age-of-ai/",
+"source": "The 74",
+"date": "2026-12-07",
+"summary": "Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school leaders, students and other members of school communities as they investigate the challenges facing the education system in the aftermath of the pandemic — and where we should go from ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "A “Picture Dictionary & Survival Vocabulary” Is My Latest AI Tool For Beginning ELLs",
+"link": "https://larryferlazzo.edublogs.org/2026/12/07/a-picture-dictionary-survival-vocabulary-is-my-latest-ai-tool-for-beginning-ells/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-07",
+"summary": "I’m continuing this week with using AI to create the kinds of tools I’ve always wanted to have for my Beginning ELL students. These are the ones I’ve done so far: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners Here’s A […]",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "Video: A Great Introductory Poetry Lesson & More!",
 "link": "https://larryferlazzo.edublogs.org/2026/12/05/video-a-great-introductory-poetry-lesson-more/",
@@ -414,6 +558,15 @@
 "summary": "A temporary restraining to stop the Mississippi Charter School Authorizer Board from shutting down SR1 College Preparatory and STEM Academy has expired.",
 "bucket": "gen",
 "ms": true
+},
+{
+"title": "Screen-free tweens try their hand at Dungeons & Dragons",
+"link": "https://www.npr.org/2026/12/03/nx-s1-6042445-e1/screen-free-tweens-try-their-hand-at-dungeons-dragons",
+"source": "NPR Education",
+"date": "2026-12-03",
+"summary": "In its early days, some parents complained that the role-playing game Dungeons and Dragons meant kids were holed up inside for hours at a time. Now some parents fed up with screens are embracing D&D.",
+"bucket": "gen",
+"ms": false
 },
 {
 "title": "Recount confirms Jeffco Public Schools Ballot Issue 5A passes by 322 votes",
@@ -1115,6 +1268,15 @@
 "date": "2026-11-29",
 "summary": "I regularly highlight my picks for the most useful posts for each month — not including “The Best…” lists. I also use some of them in a more extensive monthly newsletter I send-out. You can see older Best Posts of the Month at Websites Of The Month (more recent lists can be found here). […]",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "LAUSD becomes the largest school district to join the fight against Google AI",
+"link": "https://www.npr.org/2026/11/29/nx-s1-6055693/lausd-becomes-the-largest-school-district-to-join-the-fight-against-google-ai",
+"source": "NPR Education",
+"date": "2026-11-29",
+"summary": "School districts using Google are pushing back against AI features that come with Google products, saying they hurt student learning. Los Angeles Unified is now the largest district to turn off AI.",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -3481,141 +3643,6 @@
 "source": "Cult of Pedagogy",
 "date": "2026-11-08",
 "summary": "Somewhere along the way, we stopped reading books in a lot of schools. Let's get them back. The post Bringing Whole Books Back to the Classroom first appeared on Cult of Pedagogy .",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Election results: Colorado’s Prop 134 passes",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/colorado-prop-134-voting-results-elections-2026/",
-"source": "Chalkbeat",
-"date": "2026-11-07",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Colorado voters passed a ballot measure this week to bar transgender students from joining school sports teams that mat",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Young people turned out in near-record numbers for the 2026 midterms, with the economy top of their minds",
-"link": "https://theconversation.com/young-people-turned-out-in-near-record-numbers-for-the-2026-midterms-with-the-economy-top-of-their-minds-295947",
-"source": "The Conversation — Education",
-"date": "2026-11-06",
-"summary": "Whether they went to college or not, young voters heavily favored Democrats.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Why Public Schools Nationwide Are Facing a Massive Drop in Student Enrollment",
-"link": "https://ww2.kqed.org/mindshift/2026/11/06/why-public-schools-nationwide-are-facing-a-massive-drop-in-student-enrollment/",
-"source": "KQED MindShift",
-"date": "2026-11-06",
-"summary": "School enrollment was already expected to plunge by 2 million kids by 2030. Education experts say deporting immigrant families, many with school-age children, is making the crisis worse.",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Texas Dems vowed seismic education change. Here’s how schools could change for millions of students.",
-"link": "https://www.chalkbeat.org/2026/11/06/texas-dems-vowed-seismic-education-change-heres-how-schools-could-change-for-millions-of-students/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. This story first appeared in the Texas Tribune and is republished with permission. From state takeovers to religion in ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "School districts that lost Indiana tax referendums confront a tough question: What should we cut?",
-"link": "https://www.chalkbeat.org/indiana/2026/11/06/most-school-district-tax-measures-pass-on-election-day/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. This story was co-reported with WFYI. In Gas City, the cuts start now. The small Mississinewa Community School district",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Remembering Mónica Rhor: storyteller, mentor, mother, friend",
-"link": "https://www.chalkbeat.org/2026/11/06/remembering-monica-rhor-for-her-storytelling-kindness-and-mentoring/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "On a hot June day in 2010, a fresh-out-of-college Jason Gonzales worked up the nerve to approach the person seated alone at a desk in a hotel conference room in Denver. This was the popup student newsroom at the annual convening of the National Association of Hispanic Journalists, where experienced pros mentor journali",
-"bucket": "el",
-"ms": true
-},
-{
-"title": "Mississippi GEAR UP programs help students navigate paths to college",
-"link": "https://mississippitoday.org/2026/11/06/mississippi-gear-up-programs-help-students-navigate-paths-to-college/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-06",
-"summary": "Two Mississippi universities and Jackson Public Schools offer grant-funded programs to help students consider college as a viable option after high school.",
-"bucket": "gen",
-"ms": true
-},
-{
-"title": "Michigan voters return Democrat incumbents to the State Board of Education",
-"link": "https://www.chalkbeat.org/detroit/2026/11/06/michigan-state-board-education-election-results/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Michigan reelected Democrats to two seats on the State Board of Education, maintaining the party’s control on the body ",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Jeffco Public Schools Ballot Issue 5A failing by just 3 votes, preliminary election results show",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/election-results-jeffco-schools-ballot-issue-5a-5b-mill-levy-override/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A $73 million tax increase to benefit Jeffco Public Schools was failing by just three votes as of Friday, a razor-thin ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Former Indiana Virtual School director found guilty of fraud in enrollment inflation scheme",
-"link": "https://www.chalkbeat.org/indiana/2026/11/06/former-virtual-school-director-guilty-of-fraud-enrollment-scheme/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The former director of the Indiana Virtual School was found guilty of fraud on Thursday over his role in a scheme to in",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Election results: Colorado voters approve Amendment 87, strike down Proposition 136",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/colorado-amendment-87-tax-rate-change-2026-election-results/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Colorado voters this week approved an overhaul of the state’s tax code that will boost funding for K-12 and early child",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Did the Tennessee midterms complicate Marsha Blackburn’s voucher expansion plans?",
-"link": "https://www.chalkbeat.org/tennessee/2026/11/06/tennessee-election-could-affect-voucher-expansion/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. In April, 95 Tennessee lawmakers voted in the House of Representatives on a bill to expand the state’s fledgling privat",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Detroit needs more special education teachers. MSU partnership aims to help.",
-"link": "https://www.chalkbeat.org/detroit/2026/11/06/dpscd-michigan-state-university-partner-for-teachers-special-education-certification/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Detroit school district has launched a new partnership with Michigan State University to meet the growing demand fo",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "A new coalition of student creators hopes content can stem violence among their peers",
-"link": "https://www.chalkbeat.org/philadelphia/2026/11/06/content-creators-seek-gun-violence-narrative-change/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Sign up for Chalkbeat Philadelphia’s free newsletter to keep up with the city’s public school system. Zyla Smack just t",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "12 applicants for Denver school board vacancy talk about school closures, rebuilding trust",
-"link": "https://www.chalkbeat.org/colorado/2026/11/06/12-applicants-for-district-3-denver-school-board-vacancy-forum/",
-"source": "Chalkbeat",
-"date": "2026-11-06",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. “Independent” yet “collaborative” was a common way the 12 applicants to fill a vacancy on the Denver school board descr",
 "bucket": "gen",
 "ms": false
 }
