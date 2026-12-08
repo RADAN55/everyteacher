@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T00:02+00:00",
+"updated": "2026-12-08T22:04+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -20,12 +20,12 @@
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 7
+"items": 8
 },
 {
 "source": "Cult of Pedagogy",
 "ok": true,
-"items": 2
+"items": 1
 },
 {
 "source": "The Hechinger Report",
@@ -69,10 +69,172 @@
 }
 ],
 "counts": {
-"el": 116,
-"gen": 281
+"el": 120,
+"gen": 297
 },
 "items": [
+{
+"title": "Why a few lines of AI-generated text have schools at odds with Google",
+"link": "https://www.chalkbeat.org/2026/12/08/google-ai-overviews-spark-fierce-school-debate-over-learning-and-tech/",
+"source": "Chalkbeat",
+"date": "2026-12-08",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Google the word “mitochondria” and the first thing you’ll see is an AI overview. It provides a diagram of the powerhous",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "What the Education Scorecard Reveals About Student Gains and Struggles",
+"link": "https://www.the74million.org/article/what-the-education-scorecard-reveals-about-student-gains-and-struggles/",
+"source": "The 74",
+"date": "2026-12-08",
+"summary": "What is leading to or impeding student gains in math and reading? Now in its fourth year, the latest Education Scorecard paints a mixed picture of where American education stands. It shows a post-pandemic rebound in math, along with early signs that comprehensive literacy reforms are beginning to pay off. Yet it also f",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Vitti says he wants to remain in Detroit public schools beyond end of 2028 contract despite criticism",
+"link": "https://www.chalkbeat.org/detroit/2026/12/08/dpscd-nikolai-vitti-committed-to-superintendent-job/",
+"source": "Chalkbeat",
+"date": "2026-12-08",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Detroit Superintendent Nikolai Vitti remains committed to his job at the helm of the state’s largest school district as",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Trial in Colorado library book removal case begins with differing opinions on the motive",
+"link": "https://www.chalkbeat.org/colorado/2026/12/08/elizabeth-school-library-book-removal-trial-starts/",
+"source": "Chalkbeat",
+"date": "2026-12-08",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. At the start of a federal trial Monday, a recent high school graduate described being shaken when she learned in summer",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "This Week’s Free & Useful Artificial Intelligence Tools For The Classroom",
+"link": "https://larryferlazzo.edublogs.org/2026/12/08/this-weeks-free-useful-artificial-intelligence-tools-for-the-classroom-175/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-08",
+"summary": "At least, for now, I’m going to make this a weekly feature which will highlight additions to THE BEST NEW – & FREE – ARTIFICIAL INTELLIGENCE TOOLS THAT COULD BE USED IN THE CLASSROOM: Second Past is an impressive historical role play game, with choices of different eras from history. We need to always […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The Great Homework Retreat: How a Staple of American Childhood Fell Out of Favor",
+"link": "https://www.the74million.org/article/the-great-homework-retreat-how-a-staple-of-american-childhood-fell-out-of-favor/",
+"source": "The 74",
+"date": "2026-12-08",
+"summary": "Alexandria Speller first noticed it as a teacher, then as a parent: Homework was disappearing. When her third grader came home from school a few years ago, she’d tell him to get started on his homework. He didn’t have any, he’d reply. If he did, the work took just a few minutes. “I started to […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Some Detroit teachers could earn $5,000 to complete science of reading professional training",
+"link": "https://www.chalkbeat.org/detroit/2026/12/08/new-state-grant-to-pay-detroit-teachers-5000-to-finish-letrs-training/",
+"source": "Chalkbeat",
+"date": "2026-12-08",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Gov. Gretchen Whitmer announced a philanthropic investment on Monday that will provide $5,000 to Detroit teachers who r",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Student Voice Is the Missing Piece in School Improvement",
+"link": "https://www.the74million.org/article/student-voice-is-the-missing-piece-in-school-improvement/",
+"source": "The 74",
+"date": "2026-12-08",
+"summary": "To assess progress, educational institutions routinely evaluate exam results, attendance records, behavioral reports and completion rates. However, students themselves are a source of information that is all too frequently lacking from these conversations. Students deal with instructional decisions and regulations dail",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: How Grand Theft Auto VI Can Show Students the Road to Future STEM Careers",
+"link": "https://www.the74million.org/article/how-grand-theft-auto-vi-can-show-students-the-road-to-future-stem-careers/",
+"source": "The 74",
+"date": "2026-12-08",
+"summary": "When the much-anticipated Grand Theft Auto VI arrived in November, it wasn’t just the gaming community that paid attention. Some schools even prepared for mass absences. But beneath the hype (and the hysteria) of this global phenomenon lies an interesting question: As teens spend hours immersed in this virtual world, h",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "OPINION: Here’s what Warren Buffett’s patience can teach us about investing in young children and families",
+"link": "https://hechingerreport.org/opinion-heres-what-warren-buffetts-patience-can-teach-us-about-investing-in-young-children-and-families/",
+"source": "The Hechinger Report",
+"date": "2026-12-08",
+"summary": "The example that Warren Buffett set illustrates how our country can be wiser and bolder when it comes to investing in people. Research shows that we can have significant impact by investing in early childhood. The post OPINION: Here’s what Warren Buffett’s patience can teach us about investing in young children and fam",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Missouri Schools Help Struggling Readers Find Success",
+"link": "https://www.the74million.org/article/missouri-schools-help-struggling-readers-find-success/",
+"source": "The 74",
+"date": "2026-12-08",
+"summary": "",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Judge Blocks WA Rule Requiring Sex Verification in Girls’ School Sports",
+"link": "https://www.the74million.org/article/judge-blocks-wa-rule-requiring-sex-verification-in-girls-school-sports/",
+"source": "The 74",
+"date": "2026-12-08",
+"summary": "A Washington state superior court judge on Thursday temporarily stopped a new state law barring transgender girls from girls’ school sports teams from taking effect. The first-of-its-kind law would have required every student in the state to verify their sex assigned at birth — through either genetic or hormone tests o",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Historic cemeteries show more than names – they reveal hidden and forgotten histories of people across the US",
+"link": "https://theconversation.com/historic-cemeteries-show-more-than-names-they-reveal-hidden-and-forgotten-histories-of-people-across-the-us-292085",
+"source": "The Conversation — Education",
+"date": "2026-12-08",
+"summary": "A walk through historic cemeteries offers a different way to understand the state’s Native American roots, class conflicts, racial divides and tragic events.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Classroom Instruction Resources Of The Week",
+"link": "https://larryferlazzo.edublogs.org/2026/12/08/classroom-instruction-resources-of-the-week-564/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-08",
+"summary": "Each week, I publish a post or two containing three or four particularly useful resources on classroom instruction, and you can see them all here. You can also see all my “Best” lists on instructional strategies here. Here are this week’s picks: They can learn the lyrics… is a pretty interesting blog post from […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "As NYC restricts AI in schools, a charter network gets $15 million to expand its use",
+"link": "https://www.chalkbeat.org/newyork/2026/12/08/bronx-charter-network-gets-15-million-to-expand-ai/",
+"source": "Chalkbeat",
+"date": "2026-12-08",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. As New York City restricts students’ use of artificial intelligence in classrooms, one charter school network is making",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "As Google Ties Search to AI, Districts Search for Ways to Escape",
+"link": "https://www.the74million.org/article/as-google-ties-search-to-ai-districts-search-for-ways-to-escape/",
+"source": "The 74",
+"date": "2026-12-08",
+"summary": "In the month since the tech giant Google said it would inextricably link its ubiquitous Search tool to its web browser’s AI functions, educators have been scrambling to figure out whether to forsake Google Search altogether in order to keep tools like AI Overview and AI Mode out of students’ hands. Now district officia",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Academic goals in Denver’s new strategic plan are less ambitious, grounded in ‘hard reality’",
+"link": "https://www.chalkbeat.org/colorado/2026/12/08/denver-public-schools-strategic-plan-2030-goals-less-ambitious/",
+"source": "Chalkbeat",
+"date": "2026-12-08",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. After a prolonged back-and-forth that seemingly frustrated both the superintendent and several school board members, De",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "A “Sentence Builder & Grammar Frames Lab” Is My Latest AI Tool For ELL Beginners",
+"link": "https://larryferlazzo.edublogs.org/2026/12/08/a-sentence-builder-grammar-frames-lab-is-my-latest-ai-tool-for-ell-beginners/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-08",
+"summary": "I’m continuing this week with using AI to create the kinds of tools I’ve always wanted to have for my Beginning ELL students. These are the ones I’ve done so far: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners Here’s A […]",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "“An Educator’s Take on ‘Sold a Story 2’: ‘This Is Not What Teaching’s Actually Like'”",
 "link": "https://larryferlazzo.edublogs.org/2026/12/07/an-educators-take-on-sold-a-story-2-this-is-not-what-teachings-actually-like/",
@@ -137,6 +299,15 @@
 "ms": false
 },
 {
+"title": "No progression, no regression: More than 80% of third graders pass state reading assessment",
+"link": "https://mississippitoday.org/2026/12/07/third-grade-reading-gate-scores/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-07",
+"summary": "The Mississippi Department of Education on Monday announced the 83.8% pass rate — slightly lower than last year’s 84.6%.",
+"bucket": "gen",
+"ms": true
+},
+{
 "title": "NYC charter schools receive less public funding than district schools. The gap is growing.",
 "link": "https://www.chalkbeat.org/newyork/2026/12/07/nyc-charter-school-funding-gap-grows-ibo-report-finds/",
 "source": "Chalkbeat",
@@ -187,6 +358,15 @@
 "source": "KQED MindShift",
 "date": "2026-12-07",
 "summary": "Researchers argue for more intensive behavioral approaches that are harder for schools to enact.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Canton charter school back in limbo because of appeal",
+"link": "https://mississippitoday.org/2026/12/07/canton-charter-school-back-in-limbo-because-of-appeal/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-07",
+"summary": "A temporary restraining order that put a hold attempts by the charter school authorizer's board to close SR1 College Preparatory and STEM Academy in Canton has expired.",
 "bucket": "gen",
 "ms": false
 },
