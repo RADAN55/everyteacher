@@ -1,41 +1,40 @@
 {
-  "updated": "2026-12-08T11:36:25Z",
+  "updated": "2026-12-09T11:30:03Z",
   "picks": [
     {
-      "title": "Social Studies Demands Lots of Reading. Can Teachers Help Teens Who Struggle?",
-      "url": "https://www.edweek.org/teaching-learning/social-studies-demands-lots-of-reading-can-teachers-help-teens-who-struggle/2026/12",
-      "source": "Education Week",
-      "date": "2026-12-07",
-      "take": "Two Pennsylvania educators told the national social studies conference that most secondary teachers see students who cannot handle the reading, and that what looks like disengagement is usually missing vocabulary or background knowledge. Their fixes are plain content-class moves: explicit vocabulary work, anticipation guides, reciprocal teaching with roles. Each is an EL support that costs nothing.",
-      "try": "Before tomorrow's reading, give students five true/false anticipation statements about the text and have them argue each one in pairs first.",
+      "title": "A “Sentence Builder & Grammar Frames Lab” Is My Latest AI Tool For ELL Beginners",
+      "url": "https://larryferlazzo.edublogs.org/2026/12/08/a-sentence-builder-grammar-frames-lab-is-my-latest-ai-tool-for-ell-beginners/",
+      "source": "Larry Ferlazzo",
+      "date": "2026-12-08",
+      "take": "Ferlazzo's newest free, no-login tool has students expand a bare sentence in four steps, adding describing words and where, when and why, with audio at slow speed and support in eleven home languages including Spanish, Arabic, Vietnamese and Dari. An Older level covers academic SVO, polite questions and cause-and-effect, and a teacher can load custom sentences and share a class link.",
+      "try": "Load four sentences from tomorrow's lesson into the teacher customize screen and give newcomers the class link as a ten-minute warm-up.",
       "lanes": [
-        "Emerging",
-        "Progressing",
-        "Challenge"
+        "Newcomer",
+        "Emerging"
       ]
     },
     {
-      "title": "These Curricula Aim to Build Knowledge. Teachers Find Them Hard to Use",
-      "url": "https://www.edweek.org/teaching-learning/these-curricula-aim-to-build-knowledge-teachers-find-them-hard-to-use/2026/12",
-      "source": "Education Week",
-      "date": "2026-12-04",
-      "take": "A new SRI study of four districts using knowledge-building ELA curricula found most lessons stayed at factual recall, only a third of teachers felt confident with the content, and few pushed students to explain or cite text evidence. For ELs that is a double loss: dense content without the talk and evidence work that builds academic language.",
-      "try": "Pick one recall question from tomorrow's lesson and turn it into a sentence-frame prompt that requires a text quote as evidence.",
+      "title": "No progression, no regression: More than 80% of third graders pass state reading assessment",
+      "url": "https://mississippitoday.org/2026/12/07/third-grade-reading-gate-scores/",
+      "source": "Mississippi Today",
+      "date": "2026-12-07",
+      "take": "MDE reports 83.8 percent of third graders passed the reading gate this year, flat for five years and still under the 2019 mark. The story gives no EL breakdown, but it notes ELs remain eligible for a good-cause exemption and that the new Adolescent Literacy Initiative targets grades 4 to 8, the pipeline feeding every Mississippi high school.",
+      "try": "Pull your ninth-grade ELs' last ELPT reading scores and flag anyone below level 3 for a push-in reading check this week.",
       "lanes": [
         "Progressing",
-        "Challenge",
         "Admin"
       ]
     },
     {
-      "title": "Harrison County schools partner with MDE to improve English learner instruction",
-      "url": "https://rhcjcnews.com/10121/news/harrison-county/harrison-county-schools-partner-with-mde-to-improve-english-learner-instruction/",
-      "source": "RHCJC News",
-      "date": "2026-10-06",
-      "take": "Harrison County is starting a multiyear EL improvement effort with MDE and the Gulf Coast Comprehensive Center: 16 EL staff for 750-plus students across 21 schools, a district self-assessment first, then classroom observations. The stated goal, connecting EL instruction to students' content classes, is the same problem every Mississippi secondary school with a thin EL staff is working on.",
-      "try": "Ask your EL specialist for the list of newcomers in your classes and their most recent proficiency level before Friday.",
+      "title": "Why a few lines of AI-generated text have schools at odds with Google",
+      "url": "https://www.chalkbeat.org/2026/12/08/google-ai-overviews-spark-fierce-school-debate-over-learning-and-tech/",
+      "source": "Chalkbeat",
+      "date": "2026-12-08",
+      "take": "Chicago, Los Angeles, NYC and others are blocking Google's AI Overviews on student devices, and about 45 percent of districts on Securly now filter them. The article does not discuss ELs, but the concern applies squarely: a student who reads the summary box never meets the source text, and ELs need that reading practice most.",
+      "try": "On the next research task, require two facts copied from a source page with the page name, and accept nothing from the summary box.",
       "lanes": [
-        "Newcomer",
+        "Progressing",
+        "Challenge",
         "Admin"
       ]
     }
