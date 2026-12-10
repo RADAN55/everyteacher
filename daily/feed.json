@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T22:04+00:00",
+"updated": "2026-12-10T01:06+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -20,7 +20,7 @@
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 8
+"items": 11
 },
 {
 "source": "Cult of Pedagogy",
@@ -40,7 +40,7 @@
 {
 "source": "KQED MindShift",
 "ok": true,
-"items": 9
+"items": 7
 },
 {
 "source": "NPR Education",
@@ -65,14 +65,212 @@
 {
 "source": "Immigrant Learning Center",
 "ok": true,
-"items": 1
+"items": 2
 }
 ],
 "counts": {
-"el": 120,
-"gen": 297
+"el": 127,
+"gen": 307
 },
 "items": [
+{
+"title": "Justice Department legal opinion sets stage for more aggressive parental rights enforcement",
+"link": "https://www.chalkbeat.org/2026/12/10/justice-department-sets-up-aggressive-parent-rights-enforcement-in-schools/",
+"source": "Chalkbeat",
+"date": "2026-12-10",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Trump administration is laying the groundwork to use federal control of billions of dollars in school funding to mo",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Why NYC home schooling remains near record highs as some parents seek alternatives",
+"link": "https://www.chalkbeat.org/newyork/2026/12/09/nyc-schools-home-schooling-remains-near-record-highs/",
+"source": "Chalkbeat",
+"date": "2026-12-09",
+"summary": "The story originally appeared in the NYCity News Service , run by the Craig Newmark Graduate School of Journalism at CUNY . A Queens mom removed her kindergartner from school after he seemed overwhelmed, reasoning he’d benefit from her one-on-one help. Another has turned her Queens living room into a school where she u",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "What Happens When Teachers Stop Trying to Look the Part?",
+"link": "https://www.edsurge.com/news/what-happens-when-teachers-stop-trying-to-look-the-part",
+"source": "EdSurge",
+"date": "2026-12-09",
+"summary": "Two teachers, a decade apart in their careers, on dropping the polished version of themselves in the classroom — and what their students gain when they do.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Whala",
+"link": "https://www.ilctr.org/whala/",
+"source": "Immigrant Learning Center",
+"date": "2026-12-09",
+"summary": "The post Whala appeared first on The Immigrant Learning Center .",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "This Week’s “Round-Up” Of Useful Posts & Articles On Ed Policy Issues",
+"link": "https://larryferlazzo.edublogs.org/2026/12/09/this-weeks-round-up-of-useful-posts-articles-on-ed-policy-issues-534/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-09",
+"summary": "Here are some recent useful posts and articles on educational policy issues (You might also be interested in seeing all my “Best” lists related to education policy here): Here’s why some Democratic governors aren’t signing on to the Education Freedom Tax Credit https://t.co/L0UcK3Q3sL — TIME (@TIME) December 4, 2026 I’",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Sentences Of The Week",
+"link": "https://larryferlazzo.edublogs.org/2026/12/09/sentences-of-the-week-48/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-09",
+"summary": "I thought readers might, or might not, find this new regular post useful. Each week, I highlight several sentences, with links to their sources, that I find interesting/concerning/useful. And they may, or may not, be directly connected to education. I may also include my own comments or related links. This regular post",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "See your school’s A-F letter grade under Indiana’s new accountability system",
+"link": "https://www.chalkbeat.org/indiana/2026/12/09/see-your-schools-2026-letter-grade/",
+"source": "Chalkbeat",
+"date": "2026-12-09",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Indiana has given all its schools a letter grade for the first time since 2019 under a brand new accountability system ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Under AI Bans, Students with Disabilities Could Suffer",
+"link": "https://www.the74million.org/article/under-ai-bans-students-with-disabilities-could-suffer/",
+"source": "The 74",
+"date": "2026-12-09",
+"summary": "This fall, my high school government students researched left- and right-wing extremism, and I asked them to summarize their ideology. This is a routine civics assignment in most classrooms. In mine, it might not have been possible a few years ago. I teach self-contained special education classes at Maryvale High Schoo",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "No AI, no search: Google’s announcement gives school districts a tough choice",
+"link": "https://theconversation.com/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice-297990",
+"source": "The Conversation — Education",
+"date": "2026-12-09",
+"summary": "Some large public school districts are pushing back against Google’s recent announcement on Search and AI by finding work-arounds to block Google’s AI search features.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "NEA: Governors Should Reject Federal Scholarship Tax Credit Program",
+"link": "https://www.the74million.org/article/nea-governors-should-reject-federal-scholarship-tax-credit-program/",
+"source": "The 74",
+"date": "2026-12-09",
+"summary": "The nation’s largest teachers union is calling for governors to reject participation in the Trump administration’s Federal Scholarship Tax Credit program, citing what it calls murky regulations and a lack of accountability. Princess Moss, president of the National Education Association, was joined by union policy analy",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Missing School Delivers ‘a Punch’ for Both Absent and Non-Absent Students",
+"link": "https://www.the74million.org/article/missing-school-delivers-a-punch-for-both-absent-and-non-absent-students/",
+"source": "The 74",
+"date": "2026-12-09",
+"summary": "Missing a lot of school not only hurts the academic performance of students who are frequently absent; it also drags down the test scores of their classmates, new data shows. K-8 students who were chronically absent made roughly 12% less progress in reading and math during the 2024-25 school year than peers who attende",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Indiana has graded its schools for the first time since 2018. Most earned an A or B.",
+"link": "https://www.chalkbeat.org/indiana/2026/12/09/a-f-grades-return-for-schools/",
+"source": "Chalkbeat",
+"date": "2026-12-09",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Data analysis by Thomas Wilburn Report cards are in. Indiana released letter grades for schools on Wednesday for the fi",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "IPS board votes to close 6 schools",
+"link": "https://www.chalkbeat.org/indiana/2026/12/09/ips-will-close-six-schools-next-year/",
+"source": "Chalkbeat",
+"date": "2026-12-09",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Indianapolis Public Schools will close six schools later this year, a decision that will relocate 2,000 students and hu",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "How AI Can Help Students Improve Their Own Thinking",
+"link": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
+"source": "EdSurge",
+"date": "2026-12-09",
+"summary": "As AI use grows, it will be increasingly important that students stop believing AI knows best and learn to question the answers in front of them.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Houston ISD Board to Consider Superintendent Mike Miles’ Resignation",
+"link": "https://www.the74million.org/article/houston-isd-board-to-consider-superintendent-mike-miles-resignation/",
+"source": "The 74",
+"date": "2026-12-09",
+"summary": "Houston ISD’s board of managers will consider the resignation of state-appointed Superintendent Mike Miles during its regular Thursday meeting. Miles confirmed to The Texas Tribune in a text message that he plans to resign. The decision comes more than three years after the Texas Education Agency appointed him in June ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Embattled Canton charter school will be able to finish school year amid appeal",
+"link": "https://mississippitoday.org/2026/12/09/canton-charter-school-finish-school-year-appeal/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-09",
+"summary": "SR1 College Preparatory and STEM Academy in Canton can remain open through June 30 as the school appeals a decision by regulators to revoke its charter.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Commonwealth University’s Mansfield campus faces closure – Pennsylvania needs a plan for rural students",
+"link": "https://theconversation.com/commonwealth-universitys-mansfield-campus-faces-closure-pennsylvania-needs-a-plan-for-rural-students-297369",
+"source": "The Conversation — Education",
+"date": "2026-12-09",
+"summary": "The potential Mansfield closure is due to declining enrollment and mounting financial pressures. So where will future generations of rural students in north-central Pennsylvania go to college?",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Best “Year In Review” Resources For 2026",
+"link": "https://larryferlazzo.edublogs.org/2026/12/09/best-year-in-review-resources-for-2026/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-09",
+"summary": "As I continue with my year-end “Best” lists, here is a beginning one focusing on “the year in review” resources. I’ll add to it as new resources become available: 2026 in Reuters Pictures Top 25 News Photos of 2026 is from The Atlantic. Top 100 Photos of the Year is from The Associated Press. […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "After Colorado Passed NICU Leave, Other States — and Congress — May Follow",
+"link": "https://www.the74million.org/zero2eight/after-colorado-passed-nicu-leave-other-states-and-congress-may-follow/",
+"source": "The 74",
+"date": "2026-12-09",
+"summary": "Jeff Bridges became a father a bit sooner than he’d expected — 11 weeks sooner, to be exact. His son Kit was born at 29 weeks gestation in January 2024, after his wife experienced a life-threatening pregnancy complication. Born at just over 2 pounds, Kit spent the first 65 days of his life in the […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "AI plushies: Naughty and unnecessary or a nice way of encouraging language use? A comics journalist explores the research",
+"link": "https://theconversation.com/ai-plushies-naughty-and-unnecessary-or-a-nice-way-of-encouraging-language-use-a-comics-journalist-explores-the-research-297575",
+"source": "The Conversation — Education",
+"date": "2026-12-09",
+"summary": "A comics journalist teams up with an education scholar to explain research showing risks and benefits of AI-enabled chatbot toys.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "A “Conversation Simulator” Is My Newest AI Tool For Beginning ELLs",
+"link": "https://larryferlazzo.edublogs.org/2026/12/09/a-conversation-simulator-is-my-newest-ai-tool-for-beginning-ells/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-09",
+"summary": "After this tool, I have about five more I’ll be sharing, along with one site that will have links to all of them. After the next one, which will be on time, calendar, money and numbers (it encompasses much of what I included in a unit I teach called “Data), there will be a […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "A Welcoming Strategy for Success",
+"link": "https://languagemagazine.com/2026/12/09/a-welcoming-strategy-for-success/?utm_source=rss&utm_medium=rss&utm_campaign=a-welcoming-strategy-for-success",
+"source": "Language Magazine",
+"date": "2026-12-09",
+"summary": "Abel Guzman Domenech and Katia Dunkel describe how Be GLAD’s partnership with Oakland’s schools builds educator capacity to support newcomers Recognizing and Addressing Barriers to Language DevelopmentAt Oakland Unified School District (OUSD) in 2022, we faced some difficult questions: How could we create a learning en",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "Why a few lines of AI-generated text have schools at odds with Google",
 "link": "https://www.chalkbeat.org/2026/12/08/google-ai-overviews-spark-fierce-school-debate-over-learning-and-tech/",
@@ -133,6 +331,15 @@
 "source": "Chalkbeat",
 "date": "2026-12-08",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Gov. Gretchen Whitmer announced a philanthropic investment on Monday that will provide $5,000 to Detroit teachers who r",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Philadelphia City Council clashes with school leaders over closures, budget cuts, and delayed test scores",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/08/city-council-grills-school-leaders-over-closures-budget-cuts/",
+"source": "Chalkbeat",
+"date": "2026-12-08",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Philadelphia City Council members interrogated school leaders during a biannual schools hearing Tuesday over school clo",
 "bucket": "gen",
 "ms": false
 },
@@ -224,6 +431,15 @@
 "date": "2026-12-08",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. After a prolonged back-and-forth that seemingly frustrated both the superintendent and several school board members, De",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "AI Toys Are Entering Early Childhood. Where Is the Evidence That They Help Children Learn?",
+"link": "https://www.edsurge.com/news/ai-toys-are-entering-early-childhood-where-is-the-evidence-that-they-help-children-learn",
+"source": "EdSurge",
+"date": "2026-12-08",
+"summary": "Research raises questions about what young children learn when their stuffed animals start talking back.",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -1055,11 +1271,11 @@
 "ms": false
 },
 {
-"title": "Beyond the Game: How Two Early Childhood Teachers Made Classroom Tech Creative",
+"title": "Beyond the Game: How Two Early Childhood Teachers Made Classrooms Tech Creative",
 "link": "https://www.edsurge.com/news/beyond-the-game-how-two-early-childhood-teachers-made-classroom-tech-creative",
 "source": "EdSurge",
 "date": "2026-12-02",
-"summary": "Two early childhood teachers in ISTE’s innovation cohort traded passive apps for active projects — and found their own confidence growing along the way.",
+"summary": "Instead of treating classroom tech as a digital worksheet, these educators used robots, AI, and design tools to get first and third graders thinking ...",
 "bucket": "gen",
 "ms": false
 },
@@ -3760,69 +3976,6 @@
 "source": "Chalkbeat",
 "date": "2026-11-10",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. One in eight New York City public school students experienced homelessness last school year, according to a report rele",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Read, Think, Debate: How Schools Are Trying To Outsmart AI and Bring Back Learning",
-"link": "https://ww2.kqed.org/mindshift/2026/11/09/read-think-debate-how-schools-are-trying-to-outsmart-ai-and-bring-back-learning/",
-"source": "KQED MindShift",
-"date": "2026-11-09",
-"summary": "Through civic participation and liberal education, South Korean educators hope to \"quietly stitch the fabric of our democracy…before it unravels beyond repair.\"",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "NY lawmaker introduces bill to strip Hochul of power over federal tax credit program",
-"link": "https://www.chalkbeat.org/newyork/2026/11/09/john-liu-hochul-trump-school-choice-tax-credit-bill/",
-"source": "Chalkbeat",
-"date": "2026-11-09",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. State Sen. John Liu plans to introduce a bill Monday that would strip Gov. Kathy Hochul and future New York governors o",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Johnny Moore shares his vision for Rust College’s next 100 years",
-"link": "https://mississippitoday.org/2026/11/09/johnny-moore-shares-his-vision-for-rust-colleges-next-100-years/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-09",
-"summary": "Mississippi's oldest, private historically Black college is celebrating its 160th year. On Friday, the Rust community inaugurated Johnny Moore as the college’s 13th president.",
-"bucket": "gen",
-"ms": true
-},
-{
-"title": "Denver Public Schools Ballot Issue 4A passes, election results show",
-"link": "https://www.chalkbeat.org/colorado/2026/11/03/election-results-denver-public-schools-4a-mill-levy-override-2026/",
-"source": "Chalkbeat",
-"date": "2026-11-09",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A $44 million tax increase to benefit Denver Public Schools passed by a comfortable margin, continuing a yearslong tren",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Can AI Tell How Well Teachers Notice? Researchers Are Testing It.",
-"link": "https://www.edsurge.com/news/can-ai-tell-how-well-teachers-notice-researchers-are-testing-it",
-"source": "EdSurge",
-"date": "2026-11-09",
-"summary": "The team will study whether AI can measure a key teaching skill and provide useful feedback faster than humans.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "5 Reports, 5 Different Conclusions About Fairness in School Funding",
-"link": "https://ww2.kqed.org/mindshift/2026/11/09/5-reports-5-different-conclusions-about-fairness-in-school-funding/",
-"source": "KQED MindShift",
-"date": "2026-11-09",
-"summary": "How researchers count education dollars changes the answers to who gets less.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Bringing Whole Books Back to the Classroom",
-"link": "https://www.cultofpedagogy.com/whole-books/",
-"source": "Cult of Pedagogy",
-"date": "2026-11-08",
-"summary": "Somewhere along the way, we stopped reading books in a lot of schools. Let's get them back. The post Bringing Whole Books Back to the Classroom first appeared on Cult of Pedagogy .",
 "bucket": "gen",
 "ms": false
 }
