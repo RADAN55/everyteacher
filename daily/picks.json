@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-09T11:30:03Z",
+  "updated": "2026-12-10T11:20:00Z",
   "picks": [
     {
-      "title": "A “Sentence Builder & Grammar Frames Lab” Is My Latest AI Tool For ELL Beginners",
-      "url": "https://larryferlazzo.edublogs.org/2026/12/08/a-sentence-builder-grammar-frames-lab-is-my-latest-ai-tool-for-ell-beginners/",
+      "title": "A “Conversation Simulator” Is My Newest AI Tool For Beginning ELLs",
+      "url": "https://larryferlazzo.edublogs.org/2026/12/09/a-conversation-simulator-is-my-newest-ai-tool-for-beginning-ells/",
       "source": "Larry Ferlazzo",
-      "date": "2026-12-08",
-      "take": "Ferlazzo's new no-login tool has students expand a bare sentence in four steps, adding describing words and where, when and why, with audio at slow speed and support in eleven home languages including Spanish, Arabic, Vietnamese and Dari. An Older level covers academic SVO, polite questions and cause-and-effect, and a teacher can load custom sentences and share a class link.",
-      "try": "Load four sentences from tomorrow's lesson into the teacher customize screen and give newcomers the class link as a ten-minute warm-up.",
+      "date": "2026-12-09",
+      "take": "Ferlazzo's free, no-login roleplay tool gives beginners 16 simulations, eight of them for grade 5 and up, in three difficulty tiers from first-day greetings to multi-turn tasks like ordering from a lunch menu or reading a bus schedule. Students tap, build or speak a reply, get a pronunciation score, and can print a transcript. Home-language support in eleven languages.",
+      "try": "Use the builder to write a four-turn roleplay for your own class routine, such as asking for a hall pass, and share the link with newcomers.",
       "lanes": [
         "Newcomer",
         "Emerging"
       ]
     },
     {
-      "title": "No progression, no regression: More than 80% of third graders pass state reading assessment",
-      "url": "https://mississippitoday.org/2026/12/07/third-grade-reading-gate-scores/",
-      "source": "Mississippi Today",
-      "date": "2026-12-07",
-      "take": "MDE reports 83.8 percent of third graders passed the reading gate this year, flat for five years and still under the 2019 mark. The story gives no EL breakdown, but it notes ELs remain eligible for a good-cause exemption and that the new Adolescent Literacy Initiative targets grades 4 to 8, the pipeline feeding every Mississippi high school.",
-      "try": "Pull your ninth-grade ELs' last ELPT reading scores and flag anyone below level 3 for a push-in reading check this week.",
+      "title": "Missing School Delivers ‘a Punch’ for Both Absent and Non-Absent Students",
+      "url": "https://www.the74million.org/article/missing-school-delivers-a-punch-for-both-absent-and-non-absent-students/",
+      "source": "The 74",
+      "date": "2026-12-09",
+      "take": "Curriculum Associates data from 14 districts shows chronically absent K-8 students made about 11 percent less progress in reading and math, and their regularly attending classmates scored about five points lower in reading. ELs are not mentioned, but the fix named, acting by mid-November and asking families for three more days, fits EL families well.",
+      "try": "Pull attendance for your EL roster this week and make one short home-language call to any family whose student has missed five or more days.",
       "lanes": [
         "Progressing",
         "Admin"
       ]
     },
     {
-      "title": "Why a few lines of AI-generated text have schools at odds with Google",
-      "url": "https://www.chalkbeat.org/2026/12/08/google-ai-overviews-spark-fierce-school-debate-over-learning-and-tech/",
-      "source": "Chalkbeat",
-      "date": "2026-12-08",
-      "take": "Chicago, Los Angeles, NYC and others are blocking Google's AI Overviews on student devices, and about 45 percent of districts on Securly now filter them. The article does not discuss ELs, but the concern applies squarely: a student who reads the summary box never meets the source text, and ELs need that reading practice most.",
-      "try": "On the next research task, require two facts copied from a source page with the page name, and accept nothing from the summary box.",
+      "title": "Learning English by taking a bite of the pie",
+      "url": "https://www.schoolnewsnetwork.org/2026/12/07/learning-english-by-taking-a-bite-of-the-pie/",
+      "source": "School News Network",
+      "date": "2026-12-07",
+      "take": "A Michigan middle school EL teacher built a kitchen unit around apple and pumpkin pie: students shaped utensils from clay to learn their names, drilled verbs like stir and pour, then read a recipe, baked, and wrote about ingredients and a favorite new word. Plain vocabulary tied to a task and a holiday students had not experienced.",
+      "try": "Before your next lab or hands-on activity, have ELs label the tools and list the action verbs they will need, then reuse that list in the write-up.",
       "lanes": [
-        "Progressing",
-        "Challenge",
-        "Admin"
+        "Newcomer",
+        "Emerging",
+        "Progressing"
       ]
     }
   ]
