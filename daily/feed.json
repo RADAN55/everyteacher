@@ -1,11 +1,11 @@
 {
-"updated": "2026-12-10T01:06+00:00",
+"updated": "2026-12-11T03:49+00:00",
 "keep_days": 30,
 "sources": [
 {
 "source": "Colorín Colorado",
 "ok": true,
-"items": 4
+"items": 5
 },
 {
 "source": "Larry Ferlazzo",
@@ -15,12 +15,12 @@
 {
 "source": "Language Magazine",
 "ok": true,
-"items": 10
+"items": 9
 },
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 11
+"items": 10
 },
 {
 "source": "Cult of Pedagogy",
@@ -40,7 +40,7 @@
 {
 "source": "KQED MindShift",
 "ok": true,
-"items": 7
+"items": 6
 },
 {
 "source": "NPR Education",
@@ -69,10 +69,109 @@
 }
 ],
 "counts": {
-"el": 127,
-"gen": 307
+"el": 130,
+"gen": 315
 },
 "items": [
+{
+"title": "My Post On ELLs & The Science Of Reading Was The Most Popular Ed Week Article Of The Year",
+"link": "https://larryferlazzo.edublogs.org/2026/12/10/my-post-on-ells-the-science-of-reading-was-the-most-popular-ed-week-article-of-the-year/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-11",
+"summary": "My Ed Week post, What the ‘Science of Reading’ Movement Has Meant for English Learners, was the most popular article appearing on Education Week’s site this year. Thanks to Altagracia (Grace) Delgado, Angel Martinez Sanchez, and Emelia Ahmed for contributing to it! To learn even more about the topic, you might want to ",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "“Everyday Numbers” Is The Topic Of My Latest AI Tool For Beginning ELLs",
+"link": "https://larryferlazzo.edublogs.org/2026/12/10/everyday-numbers-is-the-topic-of-my-latest-ai-tool-for-beginning-ells/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-10",
+"summary": "After this tool, I’ll be publishing a series of ones applying Inductive Learning. Then, I’ll share a dashboard linking all of them, and then I’ll take a break! Here are the ones I’ve shared previously: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "‘Quit hiding the data’: Frustration mounts over Pennsylvania’s prolonged state test score delay",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/10/pennsylvania-test-score-delay-scrambles-philadelphia-magnet-school-admissions/",
+"source": "Chalkbeat",
+"date": "2026-12-10",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Celia Flores-Rivera was hopeful that her daughter’s state test scores, which have improved in recent years, would rise ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "‘Never do anything easy’: Meet Pennsylvania’s 2027 Teacher of the Year",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/10/danina-garcia-wins-pennsylvania-teacher-of-the-year/",
+"source": "Chalkbeat",
+"date": "2026-12-10",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. At age 8, Danina Garcia knew she was going to be a teacher. Her mother taught at John B. Kelly School in Germantown, an",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "What is Mike Morath’s legacy? Texas’ outgoing education commissioner defends a decade of controversial policies",
+"link": "https://www.chalkbeat.org/2026/12/10/texas-education-commissioner-mike-morath-exit-interview/",
+"source": "Chalkbeat",
+"date": "2026-12-10",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. In a hotel conference room in Washington, D.C., Texas Education Commissioner Mike Morath made the case for preserving h",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Trump administration strips ABA's authority to accredit law schools",
+"link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+"source": "NPR Education",
+"date": "2026-12-10",
+"summary": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Teaching AI With Empathy — and an Eye on the Future",
+"link": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
+"source": "EdSurge",
+"date": "2026-12-10",
+"summary": "Two educators explain how they help students replace fear of AI with collaboration, critical thinking and workplace readiness.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Students with disabilities are supposed to get support after the school day ends. That doesn’t always happen",
+"link": "https://hechingerreport.org/students-with-disabilities-are-supposed-to-get-support-after-the-school-day-ends-that-doesnt-always-happen/",
+"source": "The Hechinger Report",
+"date": "2026-12-10",
+"summary": "Elizabeth Weill-Greenberg never has to worry about her son when he’s in school. The school nurse monitors his blood sugar levels via an app — and acts quickly if she notices a spike or a drop. “I trust her as much as myself to manage his diabetes,” said Weill-Greenberg, who lives in Highland Park, New […] The post Stud",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Stuck Scores, Grade Inflation, and AI: 12 Charts that Defined Education in 2026",
+"link": "https://www.the74million.org/article/crashing-enrollment-ai-tutors-and-grade-inflation-12-charts-that-defined-education-in-2026/",
+"source": "The 74",
+"date": "2026-12-10",
+"summary": "Looking back on the past twelve months, it’s unlikely that many will remember them for big leaps in education. It was a year of massive electoral swings, military conflict abroad, and economic tumult at home — and just as it draws to a close, the United States appears to be reaching an inflection point on […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Screen time, school cell phone bans, and mental health: Students take on ‘The Anxious Generation’",
+"link": "https://www.chalkbeat.org/2026/12/10/anxious-generation-debates-social-media-cell-phone-bans-and-mental-health/",
+"source": "Chalkbeat",
+"date": "2026-12-10",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The pages are highlighted and flagged with sticky notes, the desks arranged in a circle. And the students get right int",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Worried About Plummeting Enrollment? Consider Offering More Bilingual Classes",
+"link": "https://www.the74million.org/article/worried-about-plummeting-enrollment-consider-offering-more-bilingual-classes/",
+"source": "The 74",
+"date": "2026-12-10",
+"summary": "In 2024, I was chatting with the principal of a dual language immersion charter school in Southern California. His campus stood out because it had generally congenial relations with the local school district, which opened the Spanish-English campus itself after California voters banned bilingual education in a 1998 ref",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "Justice Department legal opinion sets stage for more aggressive parental rights enforcement",
 "link": "https://www.chalkbeat.org/2026/12/10/justice-department-sets-up-aggressive-parent-rights-enforcement-in-schools/",
@@ -80,6 +179,123 @@
 "date": "2026-12-10",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Trump administration is laying the groundwork to use federal control of billions of dollars in school funding to mo",
 "bucket": "gen",
+"ms": false
+},
+{
+"title": "Judge temporarily blocks Colorado from enforcing voter-approved transgender student athlete ban",
+"link": "https://www.chalkbeat.org/colorado/2026/12/10/judge-temporarily-blocks-colorado-transgender-student-athlete-ban-prop-134/",
+"source": "Chalkbeat",
+"date": "2026-12-10",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A judge has temporarily blocked Colorado from enforcing a voter-approved transgender student athlete ban that was set t",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "He Fled Ukraine. Now He’s Working to Make Algebra Fun",
+"link": "https://www.the74million.org/article/he-fled-ukraine-now-hes-working-to-make-algebra-fun/",
+"source": "The 74",
+"date": "2026-12-10",
+"summary": "",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Former Teacher Jahana Hayes Wins Race to Chair House Education Committee",
+"link": "https://www.the74million.org/article/former-teacher-jahana-hayes-wins-race-to-chair-house-education-committee/",
+"source": "The 74",
+"date": "2026-12-10",
+"summary": "The first national Teacher of the Year to win a seat in Congress will now lead the House education committee. Rep. Jahana Hayes, a Democrat from Connecticut and a former high school social studies teacher, beat out Oregon Rep. Suzanne Bonamici for the post after Rep. Bobby Scott of Virginia, who has been the top-ranked",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Education groups call on Google to let schools disable AI overviews and use Search",
+"link": "https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/",
+"source": "Chalkbeat",
+"date": "2026-12-10",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A coalition of education groups is calling on Google to allow school districts to disable AI overviews in Search and pa",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Dr. Seuss and the 50-Word Challenge That Unlocked Creativity",
+"link": "https://www.the74million.org/article/dr-seuss-and-the-50-word-challenge-that-unlocked-creativity/",
+"source": "The 74",
+"date": "2026-12-10",
+"summary": "",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Colorado’s new rules for state-funded homeschool programs bar outsourcing to private groups",
+"link": "https://www.chalkbeat.org/colorado/2026/12/10/state-homeschool-enrichment-rules-bar-outsourcing/",
+"source": "Chalkbeat",
+"date": "2026-12-10",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. State-funded programs for Colorado homeschoolers will soon have to be directly operated by school districts or charter ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Collaborating Around Structured Literacy for English Learners",
+"link": "https://www.colorincolorado.org/slide/collaborating-around-structured-literacy-english-learners",
+"source": "Colorín Colorado",
+"date": "2026-12-10",
+"summary": "Link https://www.colorincolorado.org/article/team-effort-collaborating-around-structu… Image",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "California Is Offering a New Grade for Its Youngest Learners. Who’s Teaching It?",
+"link": "https://www.the74million.org/zero2eight/california-is-offering-a-new-grade-for-its-youngest-learners-whos-teaching-it/",
+"source": "The 74",
+"date": "2026-12-10",
+"summary": "As California expands transitional kindergarten to all 4-year-olds, the state is training and certifying educators to teach the state’s youngest learners. The state in 2024 launched the new credential for teachers who specialize in teaching kids in preschool through third grade. It’s intended to strengthen the early ed",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "California Childcare Providers Are Taking On More as Families Fear ICE",
+"link": "https://www.the74million.org/zero2eight/california-childcare-providers-are-taking-on-more-as-families-fear-ice/",
+"source": "The 74",
+"date": "2026-12-10",
+"summary": "As the Trump administration continues its immigration crackdown, early childhood educators in California have noticed the way fear is changing the lives of the children and families in their care. Some early educators in the state work with children whose parents have been deported or left the country out of fear for t",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "All Of The “Best” Lists From 2026 In One Place",
+"link": "https://larryferlazzo.edublogs.org/2026/12/10/all-of-the-best-lists-from-2026-in-one-place/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-10",
+"summary": "I’ve posted a lot of “Best” lists during the past twelve months. Of course, you can find all of the nearly 3,000 of them I’ve posted over they years at Three Accessible Ways To Search For & Find My “Best” Lists. But here are just the lists published in 2026: The Best Ways For […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "After 20 years of decline, Murry Bergtraum, NYC’s smallest high school, faces merger with Maker Academy",
+"link": "https://www.chalkbeat.org/newyork/2026/12/10/nyc-murry-bergtraum-high-school-proposed-merger-maker-academy/",
+"source": "Chalkbeat",
+"date": "2026-12-10",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. New York City officials are considering a plan to merge Murry Bergtraum High School for Business Careers, a storied and",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "A Look Back: No Sh_T Sherlock, Another Study Finds That Just Because Your Students Do Well At Advantaged School Doesn’t Mean You’ll Have The Same Success At A Low-Income One",
+"link": "https://larryferlazzo.edublogs.org/2026/12/10/a-look-back-no-sh_t-sherlock-another-study-finds-that-just-because-your-students-do-well-at-advantaged-school-doesnt-mean-youll-have-the-same-success-at-a-low-income-one/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-10",
+"summary": "For the next several months, each week I’ll be republishing posts from the past that I think readers might still find useful. This post first appeared in the first half of 2026. Ah, this recent study brought back memories of a Sacramento Bee editorial that suggested that since the one district high school […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "15-Year-Old Ukrainian Refugee Creates Online Algebra I Course, Gains Followers",
+"link": "https://www.the74million.org/article/15-year-old-ukrainian-refugee-creates-online-algebra-i-course-gains-followers/",
+"source": "The 74",
+"date": "2026-12-10",
+"summary": "Ivan Dubovyi, a 15-year-old Delaware high school freshman and a Ukrainian refugee, reached out to me by email after reading a story I wrote in October reporting that nearly 25% of students who qualify for eighth-grade algebra don’t take it. Algebra I is an important gateway course and Ivan wanted me to know that he […]",
+"bucket": "el",
 "ms": false
 },
 {
@@ -267,7 +483,7 @@
 "link": "https://languagemagazine.com/2026/12/09/a-welcoming-strategy-for-success/?utm_source=rss&utm_medium=rss&utm_campaign=a-welcoming-strategy-for-success",
 "source": "Language Magazine",
 "date": "2026-12-09",
-"summary": "Abel Guzman Domenech and Katia Dunkel describe how Be GLAD’s partnership with Oakland’s schools builds educator capacity to support newcomers Recognizing and Addressing Barriers to Language DevelopmentAt Oakland Unified School District (OUSD) in 2022, we faced some difficult questions: How could we create a learning en",
+"summary": "Abel Guzman Domenech and Katia Dunkel describe how Be GLAD's partnership with Oakland's schools builds educator capacity to support newcomers The post A Welcoming Strategy for Success appeared first on Language Magazine .",
 "bucket": "el",
 "ms": false
 },
@@ -3861,123 +4077,6 @@
 "summary": "Mississippi ranks last on overall child well-being, despite outperforming most of the nation in education, according to the Annie E. Casey Foundation's latest KIDS Count Data Book.",
 "bucket": "gen",
 "ms": true
-},
-{
-"title": "Why grade retention may improve learning before anyone is held back",
-"link": "https://www.chalkbeat.org/2026/11/10/grade-retention-policy-reading-achievement-in-ohio-and-indiana/",
-"source": "Chalkbeat",
-"date": "2026-11-10",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Making a struggling student repeat a grade is one of the most fraught and debated practices in American education. Some",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Voters adopted transgender sports restrictions in blue states. Officials are pushing back.",
-"link": "https://www.chalkbeat.org/2026/11/10/transgender-sports-restrictions-in-blue-states-meet-official-resistance/",
-"source": "Chalkbeat",
-"date": "2026-11-10",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Activists who want to keep transgender athletes out of girls’ sports think they now have a playbook that works in Democ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Temporary pause on Memphis schools state takeover continues until December",
-"link": "https://www.chalkbeat.org/tennessee/2026/11/10/state-takeover-of-memphis-schools-remains-paused-until-december/",
-"source": "Chalkbeat",
-"date": "2026-11-10",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The state takeover of Memphis-Shelby County Schools will remain paused until at least December as a local lawsuit plays",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Students creating documentaries with scientists deepens STEM belonging and public trust in science",
-"link": "https://theconversation.com/students-creating-documentaries-with-scientists-deepens-stem-belonging-and-public-trust-in-science-293506",
-"source": "The Conversation — Education",
-"date": "2026-11-10",
-"summary": "In a Rutgers University lab, students and scientists collaborate to tell the story behind scientific research.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Sherrill’s school choice dilemma: Funding windfall or private school vouchers?",
-"link": "https://www.chalkbeat.org/newark/2026/11/10/mikie-sherrill-weighs-trump-school-choice-tax-credit/",
-"source": "Chalkbeat",
-"date": "2026-11-10",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. This story was originally published by NJ Spotlight News through the NJ News Wire. Gov. Mikie Sherrill faces a tough ch",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Ole Miss students and parents call for accountability after viral racist incident",
-"link": "https://mississippitoday.org/2026/11/10/ole-miss-students-and-parents-call-for-accountability-after-viral-racist-incident/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-10",
-"summary": "On Tuesday, a student appearing to make ape-like sounds and gestures outside other University of Mississippi students' apartment apologized.",
-"bucket": "gen",
-"ms": true
-},
-{
-"title": "Memphis parents complained of a school laptop shortage. Now MSCS wants to buy 25,000 more.",
-"link": "https://www.chalkbeat.org/tennessee/2026/11/10/memphis-school-leaders-propose-buying-laptops-after-parent-complaints/",
-"source": "Chalkbeat",
-"date": "2026-11-10",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Memphis-Shelby County Schools leaders on Tuesday proposed a mid-year purchase of 25,000 laptops for high schoolers afte",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "In Memoriam: Dolores Huerta",
-"link": "https://languagemagazine.com/2026/11/09/in-memoriam-dolores-huerta/?utm_source=rss&utm_medium=rss&utm_campaign=in-memoriam-dolores-huerta",
-"source": "Language Magazine",
-"date": "2026-11-10",
-"summary": "Dolores Huerta inspired generations with three words: “Sí, se puede”—“Yes, we can.” In her hands, those words became a rallying cry for workers, women, immigrants, and people fighting for justice around the world. She gave people the courage to recognize their own power—and showed them how to use it. Through historic l",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "How Can Early-Career Teachers Engage Students? Try Improv.",
-"link": "https://www.edsurge.com/news/how-can-early-career-teachers-engage-students-try-improv",
-"source": "EdSurge",
-"date": "2026-11-10",
-"summary": "Adding elements of theatrical improvisation to his science classes changed how one young teacher saw students — and himself.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Fostering Authentic Belonging",
-"link": "https://languagemagazine.com/2026/11/10/fostering-authentic-belonging/?utm_source=rss&utm_medium=rss&utm_campaign=fostering-authentic-belonging",
-"source": "Language Magazine",
-"date": "2026-11-10",
-"summary": "Becki Cohn-Vargas offers strategies to help Multilingual Learners in unprecedented times Children deeply want to belong. However, if they feel emotionally or physically unsafe, or when they must hide parts of their identity to feel included, they cannot experience a sense of authentic belonging. Identity safety emerges",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Flag Football is Growing in Popularity, Especially Among Girls",
-"link": "https://ww2.kqed.org/mindshift/2026/11/10/flag-football-is-growing-in-popularity-especially-among-girls/",
-"source": "KQED MindShift",
-"date": "2026-11-10",
-"summary": "Flag football has seen a recent rise in participation, and the girls at Oakland Technical High School are enjoying the experience.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Bilingualism is Driven by a Single ‘Grammar Engine’",
-"link": "https://languagemagazine.com/2026/11/10/bilingualism-is-driven-by-a-single-grammar-engine/?utm_source=rss&utm_medium=rss&utm_campaign=bilingualism-is-driven-by-a-single-grammar-engine",
-"source": "Language Magazine",
-"date": "2026-11-10",
-"summary": "A study by a team of New York University scientists finds that bilingualism is not powered by separate grammar engines in the brain, but by a common neural system that works across languages. “Our research suggests that brains have a single grammatical engine that fuels all of the languages we speak—rather than separat",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "1 in 8 NYC students were homeless last year, advocates find",
-"link": "https://www.chalkbeat.org/newyork/2026/11/10/nyc-student-homelessness-advocates-for-children-report-2026/",
-"source": "Chalkbeat",
-"date": "2026-11-10",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. One in eight New York City public school students experienced homelessness last school year, according to a report rele",
-"bucket": "gen",
-"ms": false
 }
 ]
 }
