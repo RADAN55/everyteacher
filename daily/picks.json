@@ -1,41 +1,39 @@
 {
-  "updated": "2026-12-10T11:20:00Z",
+  "updated": "2026-12-11T11:25:17Z",
   "picks": [
     {
-      "title": "A “Conversation Simulator” Is My Newest AI Tool For Beginning ELLs",
-      "url": "https://larryferlazzo.edublogs.org/2026/12/09/a-conversation-simulator-is-my-newest-ai-tool-for-beginning-ells/",
-      "source": "Larry Ferlazzo",
-      "date": "2026-12-09",
-      "take": "Ferlazzo's free, no-login roleplay tool gives beginners 16 simulations, eight of them for grade 5 and up, in three difficulty tiers from first-day greetings to multi-turn tasks like ordering from a lunch menu or reading a bus schedule. Students tap, build or speak a reply, get a pronunciation score, and can print a transcript. Home-language support in eleven languages.",
-      "try": "Use the builder to write a four-turn roleplay for your own class routine, such as asking for a hall pass, and share the link with newcomers.",
+      "title": "15-Year-Old Ukrainian Refugee Creates Online Algebra I Course, Gains Followers",
+      "url": "https://www.the74million.org/article/15-year-old-ukrainian-refugee-creates-online-algebra-i-course-gains-followers/",
+      "source": "The 74",
+      "date": "2026-12-10",
+      "take": "A Delaware ninth grader who spent two and a half years in EL programs built AlgeBridge, a free Algebra I site with 15 units and 52 skills, short videos and regenerating practice. Wrong answers get the error named, not the answer. It is a ready supplement for ELs stuck on textbook wording, and a story worth telling your own students.",
+      "try": "Assign one AlgeBridge skill that matches this week's lesson to your Algebra I ELs and ask them to bring their first-try score.",
       "lanes": [
-        "Newcomer",
-        "Emerging"
+        "Progressing",
+        "Challenge"
       ]
     },
     {
-      "title": "Missing School Delivers ‘a Punch’ for Both Absent and Non-Absent Students",
-      "url": "https://www.the74million.org/article/missing-school-delivers-a-punch-for-both-absent-and-non-absent-students/",
-      "source": "The 74",
-      "date": "2026-12-09",
-      "take": "Curriculum Associates data from 14 districts shows chronically absent K-8 students made about 11 percent less progress in reading and math, and their regularly attending classmates scored about five points lower in reading. ELs are not mentioned, but the fix named, acting by mid-November and asking families for three more days, fits EL families well.",
-      "try": "Pull attendance for your EL roster this week and make one short home-language call to any family whose student has missed five or more days.",
+      "title": "Worried About Plummeting Enrollment? Consider Offering More Bilingual Classes",
+      "url": "https://www.the74million.org/article/worried-about-plummeting-enrollment-consider-offering-more-bilingual-classes/",
+      "source": "The 74 (opinion)",
+      "date": "2026-12-10",
+      "take": "Conor Williams argues districts losing students to falling birth rates and private options should add dual language programs, which keep waitlists while districts shrink. Oakland's dual language schools grew as the district lost students, and a 2018 study put the added cost at 2 to 4 percent per pupil. Useful ammunition for a Mississippi principal weighing bilingual sections.",
+      "try": "Bring your campus EL headcount and home-language list to your next leadership meeting and ask whether one bilingual section is feasible.",
       "lanes": [
-        "Progressing",
         "Admin"
       ]
     },
     {
-      "title": "Learning English by taking a bite of the pie",
-      "url": "https://www.schoolnewsnetwork.org/2026/12/07/learning-english-by-taking-a-bite-of-the-pie/",
-      "source": "School News Network",
-      "date": "2026-12-07",
-      "take": "A Michigan middle school EL teacher built a kitchen unit around apple and pumpkin pie: students shaped utensils from clay to learn their names, drilled verbs like stir and pour, then read a recipe, baked, and wrote about ingredients and a favorite new word. Plain vocabulary tied to a task and a holiday students had not experienced.",
-      "try": "Before your next lab or hands-on activity, have ELs label the tools and list the action verbs they will need, then reuse that list in the write-up.",
+      "title": "What the 'Science of Reading' Movement Has Meant for English Learners",
+      "url": "https://www.edweek.org/teaching-learning/opinion-what-the-science-of-reading-movement-has-meant-for-english-learners/2026/04",
+      "source": "Education Week (via Larry Ferlazzo)",
+      "date": "2026-04-09",
+      "take": "Ferlazzo's most-read Ed Week piece of the year, flagged on his blog this morning. Three EL educators welcome explicit phonics but warn that decoding-heavy scripts crowd out oral language and vocabulary. Ahmed's transfer list is the practical core: some sounds carry from Spanish, some clash, and English long vowels do not transfer at all.",
+      "try": "In your next phonics or vocabulary block, name one sound that transfers from a student's home language and one that does not, and teach the second explicitly.",
       "lanes": [
         "Newcomer",
-        "Emerging",
-        "Progressing"
+        "Emerging"
       ]
     }
   ]
