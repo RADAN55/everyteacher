@@ -1,39 +1,40 @@
 {
-  "updated": "2026-12-11T11:25:17Z",
+  "updated": "2026-12-12T11:32:08Z",
   "picks": [
     {
-      "title": "15-Year-Old Ukrainian Refugee Creates Online Algebra I Course, Gains Followers",
-      "url": "https://www.the74million.org/article/15-year-old-ukrainian-refugee-creates-online-algebra-i-course-gains-followers/",
-      "source": "The 74",
-      "date": "2026-12-10",
-      "take": "A Delaware ninth grader who spent two and a half years in EL programs built AlgeBridge, a free Algebra I site with 15 units and 52 skills, short videos and regenerating practice. Wrong answers get the error named, not the answer. It is a ready supplement for ELs stuck on textbook wording, and a story worth telling your own students.",
-      "try": "Assign one AlgeBridge skill that matches this week's lesson to your Algebra I ELs and ask them to bring their first-try score.",
-      "lanes": [
-        "Progressing",
-        "Challenge"
-      ]
-    },
-    {
-      "title": "Worried About Plummeting Enrollment? Consider Offering More Bilingual Classes",
-      "url": "https://www.the74million.org/article/worried-about-plummeting-enrollment-consider-offering-more-bilingual-classes/",
-      "source": "The 74 (opinion)",
-      "date": "2026-12-10",
-      "take": "Conor Williams argues districts losing students to falling birth rates and private options should add dual language programs, which keep waitlists while districts shrink. Oakland's dual language schools grew as the district lost students, and a 2018 study put the added cost at 2 to 4 percent per pupil. Useful ammunition for a Mississippi principal weighing bilingual sections.",
-      "try": "Bring your campus EL headcount and home-language list to your next leadership meeting and ask whether one bilingual section is feasible.",
+      "title": "Trump administration turns to AI to screen civil rights complaints",
+      "url": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/",
+      "source": "The Hechinger Report",
+      "date": "2026-12-11",
+      "take": "Hechinger reports the Education Department's Office for Civil Rights has hired two contractors, one to use AI to sort and score complaints, with staff down to 291 and roughly 25,000 cases unresolved. OCR is the office families turn to when an EL is denied language access, so slower, thinner enforcement lands on our students first.",
+      "try": "Review how your school documents EL services and parent communication in home languages, so a complaint never has to be the fix.",
       "lanes": [
         "Admin"
       ]
     },
     {
-      "title": "What the 'Science of Reading' Movement Has Meant for English Learners",
-      "url": "https://www.edweek.org/teaching-learning/opinion-what-the-science-of-reading-movement-has-meant-for-english-learners/2026/04",
-      "source": "Education Week (via Larry Ferlazzo)",
-      "date": "2026-04-09",
-      "take": "Ferlazzo's most-read Ed Week piece of the year, flagged on his blog this morning. Three EL educators welcome explicit phonics but warn that decoding-heavy scripts crowd out oral language and vocabulary. Ahmed's transfer list is the practical core: some sounds carry from Spanish, some clash, and English long vowels do not transfer at all.",
-      "try": "In your next phonics or vocabulary block, name one sound that transfers from a student's home language and one that does not, and teach the second explicitly.",
+      "title": "Maine DOE Announces Statewide Co-Learning Community: Supporting Multilingual Learners Through Integrated Language and Literacy Instruction",
+      "url": "https://mainedoenews.net/2026/12/10/maine-doe-announces-statewide-co-learning-community-supporting-multilingual-learners-through-integrated-language-and-literacy-instruction/",
+      "source": "Maine Department of Education",
+      "date": "2026-12-10",
+      "take": "Maine is putting general-ed, ESOL and special-ed teachers in one cohort to bridge second-language acquisition with structured literacy inside Tier 1, built on Elsa Cardenas-Hagan's course. It is a state answer to the gap Mississippi shares: science-of-reading training that never mentions multilingual students.",
+      "try": "Sit with your ESL teacher for 20 minutes and mark one upcoming lesson for its language demands before you teach it.",
       "lanes": [
         "Newcomer",
-        "Emerging"
+        "Emerging",
+        "Admin"
+      ]
+    },
+    {
+      "title": "How AI Can Help Students to Improve Their Own Thinking",
+      "url": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
+      "source": "EdSurge",
+      "date": "2026-12-09",
+      "take": "A middle-school innovation director argues AI feedback is useful only if students keep the job of noticing their own gaps. His routine: self-evaluate first, then compare with the AI and investigate the disagreements. For ELs the self-check in English is the language practice.",
+      "try": "Before any AI feedback, have students write two sentences on what their draft does well and what it is missing.",
+      "lanes": [
+        "Progressing",
+        "Challenge"
       ]
     }
   ]
