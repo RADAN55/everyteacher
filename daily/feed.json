@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T03:49+00:00",
+"updated": "2026-12-12T03:42+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -15,7 +15,7 @@
 {
 "source": "Language Magazine",
 "ok": true,
-"items": 9
+"items": 10
 },
 {
 "source": "The Conversation — Education",
@@ -69,10 +69,109 @@
 }
 ],
 "counts": {
-"el": 130,
-"gen": 315
+"el": 136,
+"gen": 318
 },
 "items": [
+{
+"title": "Who’s shaping NYC’s AI and screen time policies for schools next year? Here’s the list.",
+"link": "https://www.chalkbeat.org/newyork/2026/12/11/nyc-schools-ai-screen-time-policy-coalition/",
+"source": "Chalkbeat",
+"date": "2026-12-11",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Who will shape New York City’s artificial intelligence and screen time policy for schools next year? Mayor Zohran Mamda",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "What’s in a name: Should Memphis school intervention be called takeover or oversight?",
+"link": "https://www.chalkbeat.org/tennessee/2026/12/11/memphis-schools-oversight-board-fights-state-takeover-claims/",
+"source": "Chalkbeat",
+"date": "2026-12-11",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Is Tennessee’s pending effort to exert power over Memphis schools a “state takeover”? Chalkbeat has been following this",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Trump administration turns to AI to screen civil rights complaints",
+"link": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/",
+"source": "The Hechinger Report",
+"date": "2026-12-11",
+"summary": "Antisemitism. Race-based bullying. Harassment because of a disability. Families who suspected their children had experienced discrimination in school because of their sex, race or disability, for decades could trust that if they filed a complaint with the U.S. Department of Education’s Office for Civil Rights, it would",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "This Video From Last Night’s Daily Show is Great! – “The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail”",
+"link": "https://larryferlazzo.edublogs.org/2026/12/11/this-video-from-last-nights-daily-show-is-great-the-michael-jordan-of-math-terence-tao-on-ai-encryption-letting-kids-fail/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-11",
+"summary": "It includes some slightly classroom inappropriate language, but it’s great!",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The district where every kindergartner gets free books",
+"link": "https://hechingerreport.org/helping-parents-read-to-children/",
+"source": "The Hechinger Report",
+"date": "2026-12-11",
+"summary": "Reading to children, even when they are infants, helps build language skills, teaches empathy and emotional awareness, and contributes to a stronger bond between children and their caregivers. Yet fewer parents today appear to be reading to their kids: Between 2019 and 2024 the percentage of preschoolers who were read ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "The Power Of A “Reset Word”",
+"link": "https://larryferlazzo.edublogs.org/2026/12/11/the-power-of-a-reset-word/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-11",
+"summary": "I worked with the USMNT. This is the biggest mental challenge of the World Cup was the headline of an article in The NY Times awhile back. It talked about how some athletes use a “reset word” to get them refocused if they feel distracted. It reminded me of a technique that I periodically […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The Hidden Language Challenges Behind Mathematical Learning in Children",
+"link": "https://languagemagazine.com/2026/12/11/the-hidden-language-challenges-behind-mathematical-learning-in-children/?utm_source=rss&utm_medium=rss&utm_campaign=the-hidden-language-challenges-behind-mathematical-learning-in-children",
+"source": "Language Magazine",
+"date": "2026-12-11",
+"summary": "Math is not seen as a “strength” for all learners. Parents assume it is difficult, and teachers don’t always evaluate the true cause of poor performance. Frequently, children who seem to struggle with mathematics are actually dealing with language problems. This often escapes parents’ and educators’ radars because they",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The Best “Education In Review” Posts For 2026",
+"link": "https://larryferlazzo.edublogs.org/2026/12/10/the-best-education-in-review-posts-for-2026/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-11",
+"summary": "There have been a variety of “ed in review” posts over the past week, and they’ll be more during the rest of the month. Here are my choices for the best so far, and I’ll be adding more: The Best and Worst of 2026’s Education News is my annual Ed Week post. The Education […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Research Studies Of The Week",
+"link": "https://larryferlazzo.edublogs.org/2026/12/11/research-studies-of-the-week-216/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-11",
+"summary": "I often write about research studies from various fields and how they can be applied to the classroom. I write individual posts about ones that I think are especially significant, and will continue to do so. However, so many studies are published that it’s hard to keep up. So I’ve started writing a “round-up” […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Opinion: Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes",
+"link": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes/",
+"source": "The 74",
+"date": "2026-12-11",
+"summary": "Can an AI app teach a child to read? After spending time at an expensive private school in Texas called Alpha School, my tentative answer is a qualified yes. I first wrote about Alpha for The 74 in January. Despite its high price tag of $40,000 to $75,000 per year, I found it a promising […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "NYC Charter Schools Receive Less Funding Than District Schools",
+"link": "https://www.the74million.org/article/nyc-charter-schools-receive-less-funding-than-district-schools/",
+"source": "The 74",
+"date": "2026-12-11",
+"summary": "New York City’s charter schools receive thousands of dollars less in public funding per student than their district-run counterparts, a gap that has widened substantially over the past decade, according to a report released Monday by the city’s Independent Budget Office. The city’s traditional public schools received a",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "My Post On ELLs & The Science Of Reading Was The Most Popular Ed Week Article Of The Year",
 "link": "https://larryferlazzo.edublogs.org/2026/12/10/my-post-on-ells-the-science-of-reading-was-the-most-popular-ed-week-article-of-the-year/",
@@ -80,6 +179,78 @@
 "date": "2026-12-11",
 "summary": "My Ed Week post, What the ‘Science of Reading’ Movement Has Meant for English Learners, was the most popular article appearing on Education Week’s site this year. Thanks to Altagracia (Grace) Delgado, Angel Martinez Sanchez, and Emelia Ahmed for contributing to it! To learn even more about the topic, you might want to ",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "My Latest AI Tool Helps ELL Beginners Learn Phonics Inductively",
+"link": "https://larryferlazzo.edublogs.org/2026/12/11/my-latest-ai-tool-helps-ell-beginners-learn-phonics-inductively/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-11",
+"summary": "Another day, another AI tool for ELL Beginners to use for home practice… Here are my previous ones: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners Here’s A New AI-Powered Interactive To Help ELLs Write – This Time For Very Young […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Head Start’s New Rulebook: What HHS Kept, What It Cut and What Comes Next",
+"link": "https://www.the74million.org/zero2eight/head-starts-new-rulebook-what-hhs-kept-what-it-cut-and-what-comes-next/",
+"source": "The 74",
+"date": "2026-12-11",
+"summary": "The Trump administration on Friday released a long-awaited Head Start rule change, softening some of the worst outcomes advocates feared would devastate the program’s quality, yet still gutting a number of key regulations they say will harm the nation’s most vulnerable kids. Removed were a mandate that the program coul",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work",
+"link": "https://www.the74million.org/article/dual-enrollment-isnt-going-anywhere-colleges-are-focused-on-making-it-work/",
+"source": "The 74",
+"date": "2026-12-11",
+"summary": "Molly Legeza knew she should take college classes while she was a junior two years ago at Avon High School west of Cleveland, Ohio. They are free for all Ohio students, after all. But Legeza had no idea what classes were right for her. She was considering a few careers but her parents had not […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Assembly panel backs free breakfast for all New Jersey public school students",
+"link": "https://www.chalkbeat.org/newark/2026/12/11/new-jersey-universal-free-school-breakfast-bill-advances/",
+"source": "Chalkbeat",
+"date": "2026-12-11",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. This story was originally published by the New Jersey Monitor. Vicky Montalvo recalled waking at 5 a.m. so she had time",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "As AI’s ‘Mathocalypse’ Bears Down, Young Math Whizzes Eye a Changed Future",
+"link": "https://www.the74million.org/article/as-ais-mathocalypse-bears-down-young-math-whizzes-eye-a-changed-future/",
+"source": "The 74",
+"date": "2026-12-11",
+"summary": "As AI transforms mathematics, young math enthusiasts — and their parents — are wondering about their place in a rapidly changing field. Those who work in education say many are asking the same question: What’s left to do now that AI is solving the most elusive mathematical problems in just days or weeks, a phenomenon [",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Are Language Teachers Monsters?",
+"link": "https://languagemagazine.com/2026/12/11/are-language-teachers-monsters/?utm_source=rss&utm_medium=rss&utm_campaign=are-language-teachers-monsters",
+"source": "Language Magazine",
+"date": "2026-12-11",
+"summary": "Evgueniya Lyu encourages teachers to be compassionate, supportive, and inspiring humans The post Are Language Teachers Monsters? appeared first on Language Magazine .",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "After cutting staff, Ed Department will use AI to screen civil rights cases",
+"link": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+"source": "NPR Education",
+"date": "2026-12-11",
+"summary": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
+"link": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
+"source": "EdSurge",
+"date": "2026-12-11",
+"summary": "Artificial intelligence should raise the bar for professional development, not replace it.",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -3987,96 +4158,6 @@
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Pushback on the use of artificial intelligence in the classroom is seeing renewed fervor after tensions flared this mon",
 "bucket": "gen",
 "ms": false
-},
-{
-"title": "The Day the Take-Home Essay Died: How I Stopped Grading AI and Started Designing Real Learning",
-"link": "https://www.edsurge.com/news/the-day-the-take-home-essay-died-how-i-stopped-grading-ai-and-started-designing-real-learning",
-"source": "EdSurge",
-"date": "2026-11-11",
-"summary": "When generative AI exposed the flaws in my traditional assignments, I redesigned student learning experiences — turning AI from a cheating tool to a ...",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Philadelphia teachers union pitches plan to repair school buildings not close them",
-"link": "https://www.chalkbeat.org/philadelphia/2026/11/11/teachers-union-proposes-alternative-to-philly-school-closures/",
-"source": "Chalkbeat",
-"date": "2026-11-11",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Months before Philadelphia is set to begin closing 17 schools , the teacher’s union has a proposal they say could keep ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Newark scores on state tests could increase scrutiny of tutoring and literacy initiatives",
-"link": "https://www.chalkbeat.org/newark/2026/11/11/newark-gets-2026-njsla-state-test-scores-in-english-math/",
-"source": "Chalkbeat",
-"date": "2026-11-11",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The share of Newark students meeting state English language arts standards dropped last school year, while the share me",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Newark parents push for independent interpreters after superintendent summarizes Spanish testimony",
-"link": "https://www.chalkbeat.org/newark/2026/11/11/spanish-speaking-families-demand-professional-translators-at-board-meetings/",
-"source": "Chalkbeat",
-"date": "2026-11-11",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Newark Latino families and labor organizers are asking the school district to require professional interpreters at ever",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "NYC’s $26 million Teenspace mental health contract in limbo as officials stay quiet",
-"link": "https://www.chalkbeat.org/newyork/2026/11/11/nyc-teenspace-teletherapy-contract-limbo-privacy-concerns/",
-"source": "Chalkbeat",
-"date": "2026-11-11",
-"summary": "This story was initially published in Healthbeat, public health, explained. Sign up to receive Healthbeat’s free New York City newsletter here . One of New York City’s more high-profile efforts to tackle the youth mental health crisis after the pandemic appears to be in limbo, and Health Department officials refuse to ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Mississippi’s top general: Veterans Day time to remember sacrifices of America’s military members",
-"link": "https://mississippitoday.org/2026/11/11/veterans-day-sacrifice-mississippi-ceremony/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-11",
-"summary": "The sacrifices made by America’s military members were highlighted during a Veterans Day ceremony at the Two Mississippi Museums",
-"bucket": "gen",
-"ms": true
-},
-{
-"title": "In Denver, a 3-school effort to take advantage of the federal tax credit scholarship program",
-"link": "https://www.chalkbeat.org/colorado/2026/11/11/three-denver-schools-go-in-on-federal-tax-credit-scholarship-program/",
-"source": "Chalkbeat",
-"date": "2026-11-11",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Most of the efforts for public schools to get in on a new federal tax credit have been macro: Public education boosters",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Can The Mind Trust succeed outside of Indiana? This state’s charter school sector will find out.",
-"link": "https://www.chalkbeat.org/indiana/2026/11/11/mind-trust-indiana-charter-school-model-expands-in-new-england/",
-"source": "Chalkbeat",
-"date": "2026-11-11",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. An influential Indianapolis nonprofit that has incubated charter schools while advocating for school choice will soon t",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Can Schools Prepare Students to Vote Without Telling Them What to Think?",
-"link": "https://www.edsurge.com/news/can-schools-prepare-students-to-vote-without-telling-them-what-to-think",
-"source": "EdSurge",
-"date": "2026-11-11",
-"summary": "Two conversations examine how schools help young people weigh the facts and make up their own minds.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Advocates explore ways to boost health affordability and food security in Mississippi",
-"link": "https://mississippitoday.org/2026/11/11/advocates-explore-ways-to-boost-health-affordability-and-food-security-in-mississippi/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-11",
-"summary": "Mississippi ranks last on overall child well-being, despite outperforming most of the nation in education, according to the Annie E. Casey Foundation's latest KIDS Count Data Book.",
-"bucket": "gen",
-"ms": true
 }
 ]
 }
