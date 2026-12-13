@@ -1,11 +1,11 @@
 {
-"updated": "2026-12-12T03:42+00:00",
+"updated": "2026-12-13T02:17+00:00",
 "keep_days": 30,
 "sources": [
 {
 "source": "Colorín Colorado",
 "ok": true,
-"items": 5
+"items": 4
 },
 {
 "source": "Larry Ferlazzo",
@@ -20,7 +20,7 @@
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 10
+"items": 9
 },
 {
 "source": "Cult of Pedagogy",
@@ -69,10 +69,55 @@
 }
 ],
 "counts": {
-"el": 136,
-"gen": 318
+"el": 137,
+"gen": 312
 },
 "items": [
+{
+"title": "You Can Now Pre-Order The Third Edition Of “The ESL/ELL Teacher’s Survival Guide”",
+"link": "https://larryferlazzo.edublogs.org/2026/12/12/you-can-now-pre-order-the-third-edition-of-the-esl-ell-teachers-survival-guide/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-12",
+"summary": "You can now pre-order our next book, The ESL/ELL Teacher’s Survival Guide, third edition. It includes several new chapters, and most of the “older” ones have been substantially revised. It should be out next June!",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "My Newest AI Tool For ELL Beginners Teaches Grammar Through Concept Attainment",
+"link": "https://larryferlazzo.edublogs.org/2026/12/12/my-newest-ai-tool-for-ell-beginners-teaches-grammar-through-concept-attainment/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-12",
+"summary": "I think this one might be my last AI tool for awhile. You see my previous ones here: I’ve Created A New & Better Version Of An AI-Powered Writing Tool That Researchers Say Can Help Beginning English Language Learners Here’s A New AI-Powered Interactive To Help ELLs Write – This Time For Very Young […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "More Than 80% of Third Graders in Mississippi Pass State Reading Assessment",
+"link": "https://www.the74million.org/article/more-than-80-of-third-graders-in-mississippi-pass-state-reading-assessment/",
+"source": "The 74",
+"date": "2026-12-12",
+"summary": "For another year, Mississippi third graders didn’t get much worse or much better at reading. About four out of five third graders ultimately passed the state reading assessment for the 2025-26 school year. The Mississippi Department of Education on Monday announced the 83.8% pass rate — slightly lower than last year’s ",
+"bucket": "gen",
+"ms": true
+},
+{
+"title": "Indiana Eliminates Childcare Voucher Waitlist",
+"link": "https://www.the74million.org/zero2eight/indiana-eliminates-childcare-voucher-waitlist/",
+"source": "The 74",
+"date": "2026-12-12",
+"summary": "There are no more families on the waitlist for a childcare voucher in Indiana — a stunning reversal from the 41,000 children waitlisted for a voucher just seven months ago. The change follows an infusion of state funding toward Child Care and Development Fund and On My Way Pre-K vouchers, and removal of children who […",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Dec. 15th Is Bill Of Rights Day – Here Are Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/12/dec-15th-is-bill-of-rights-day-here-are-teaching-learning-resources-5/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-12",
+"summary": "In 1941, President Franklin D. Roosevelt declared December 15th to be Bill of Rights Day, and it continues to be recognized. You might be interested in The Best Resources For “Bill Of Rights Day”",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "Who’s shaping NYC’s AI and screen time policies for schools next year? Here’s the list.",
 "link": "https://www.chalkbeat.org/newyork/2026/12/11/nyc-schools-ai-screen-time-policy-coalition/",
@@ -191,11 +236,38 @@
 "ms": false
 },
 {
+"title": "Mississippi lawmakers propose sending federal tax-credit scholarship money to private and public schools",
+"link": "https://mississippitoday.org/2026/12/11/tax-credit-scholarship-public-schools/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-11",
+"summary": "Some legislators want to use federal tax-credit scholarship money to help public schools, but they don't know how it might work.",
+"bucket": "gen",
+"ms": true
+},
+{
+"title": "Mississippi college board approves new funding formula for public universities",
+"link": "https://mississippitoday.org/2026/12/11/mississippi-college-board-approves-funding-formula/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-11",
+"summary": "A new funding formula for Mississippi's public universities will tie state money to graduation rates, student retention and workforce outcomes.",
+"bucket": "gen",
+"ms": true
+},
+{
 "title": "Head Start’s New Rulebook: What HHS Kept, What It Cut and What Comes Next",
 "link": "https://www.the74million.org/zero2eight/head-starts-new-rulebook-what-hhs-kept-what-it-cut-and-what-comes-next/",
 "source": "The 74",
 "date": "2026-12-11",
 "summary": "The Trump administration on Friday released a long-awaited Head Start rule change, softening some of the worst outcomes advocates feared would devastate the program’s quality, yet still gutting a number of key regulations they say will harm the nation’s most vulnerable kids. Removed were a mandate that the program coul",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Education Department change means AI will filter families' civil rights complaints",
+"link": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+"source": "NPR Education",
+"date": "2026-12-11",
+"summary": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.",
 "bucket": "gen",
 "ms": false
 },
@@ -233,15 +305,6 @@
 "date": "2026-12-11",
 "summary": "Evgueniya Lyu encourages teachers to be compassionate, supportive, and inspiring humans The post Are Language Teachers Monsters? appeared first on Language Magazine .",
 "bucket": "el",
-"ms": false
-},
-{
-"title": "After cutting staff, Ed Department will use AI to screen civil rights cases",
-"link": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
-"source": "NPR Education",
-"date": "2026-12-11",
-"summary": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.",
-"bucket": "gen",
 "ms": false
 },
 {
@@ -4048,114 +4111,6 @@
 "source": "Chalkbeat",
 "date": "2026-11-13",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Most AI tools don’t help students learn. Education-specific AI tools aren’t necessarily better than general purpose cha",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Philadelphia school district delays school selection deadline as wait for state test scores drags on",
-"link": "https://www.chalkbeat.org/philadelphia/2026/11/12/district-pushes-school-selection-deadline-to-december-16/",
-"source": "Chalkbeat",
-"date": "2026-11-12",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Philadelphia families will have an extra three weeks to decide which Philadelphia schools they want to apply to, Superi",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Memphis graduation rate climbs nearly 8 points since 2020, but test scores still trail the state",
-"link": "https://www.chalkbeat.org/tennessee/2026/11/12/memphis-graduation-rates-up-while-test-scores-lag/",
-"source": "Chalkbeat",
-"date": "2026-11-12",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. More Memphis students are graduating high school than six years ago, according to the state’s most recent data. More th",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Listen, Wonder, Ask: An Interview with Elly Berke and Luciana Navarro Powell",
-"link": "https://www.colorincolorado.org/slide/listen-wonder-ask-interview-elly-berke-and-luciana-navarro-powell",
-"source": "Colorín Colorado",
-"date": "2026-11-12",
-"summary": "Link https://www.colorincolorado.org/article/listen-wonder-ask-interview-elly-berke-a… Image",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Did education help power the blue wave? Here’s what the polls say",
-"link": "https://www.chalkbeat.org/2026/11/12/did-education-help-democrats-2026-midterms/",
-"source": "Chalkbeat",
-"date": "2026-11-12",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Following last week’s far-reaching Democratic victories , commentators have been debating what, if any, role education ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Detroit school district opens office to handle parent complaints and mediate school conflicts",
-"link": "https://www.chalkbeat.org/detroit/2026/11/12/dpscd-fair-office-opened-to-de-escalate-parent-conflicts/",
-"source": "Chalkbeat",
-"date": "2026-11-12",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Detroit school district saw an increase in parent complaints about issues with their children’s schools and conflic",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Cops for a first grader?: Why NYC schools are still calling 911 on 6-year-olds",
-"link": "https://www.chalkbeat.org/newyork/2026/11/12/nyc-schools-call-911-on-students-in-mental-health-crisis/",
-"source": "Chalkbeat",
-"date": "2026-11-12",
-"summary": "This is part two of a three-part series. Here’s the first story. And be sure to sign up for Chalkbeat New York’s free email newsletter to be the first to know when our next stories publish. Crystal Roach felt her hands shake as she ordered an Uber. Her thoughts were racing, imagining her 6-year-old son, Zai, confused a",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Christian school wins Tennessee court case challenging religious charter ban",
-"link": "https://www.chalkbeat.org/tennessee/2026/11/12/court-ruling-challenges-religious-charter-school-ban/",
-"source": "Chalkbeat",
-"date": "2026-11-12",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Knox County Schools cannot block a Christian charter school application on religious grounds despite a Tennessee law ba",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Children are not colorblind: Why early conversations about race are essential",
-"link": "https://theconversation.com/children-are-not-colorblind-why-early-conversations-about-race-are-essential-293500",
-"source": "The Conversation — Education",
-"date": "2026-11-12",
-"summary": "Without explicit conversations and learning about race and racial inequality, children might believe stereotypes and draw other false assumptions about others.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Chicago’s Black Student Achievement Committee is meeting for the first time",
-"link": "https://www.chalkbeat.org/chicago/2026/11/12/chicago-public-schools-black-student-achievement-committee-meets/",
-"source": "Chalkbeat",
-"date": "2026-11-12",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Almost three years after Illinois lawmakers required a committee to drive academic progress for Chicago’s Black student",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "CTU-backed candidates win three Chicago school board races that were too close to call",
-"link": "https://www.chalkbeat.org/chicago/2026/11/12/ctu-candidates-win-three-more-school-board-races/",
-"source": "Chalkbeat",
-"date": "2026-11-12",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. More than a week after Election Day, Chicago voters in three electoral districts have clarity about who will represent ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Black University of Mississippi students wrestle with forgiveness in wake of racist gestures",
-"link": "https://mississippitoday.org/2026/11/12/black-university-of-mississippi-students-wrestle-with-forgiveness-in-wake-of-racist-gestures/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-12",
-"summary": "One woman accused of making racist gestures outside Ole Miss students' apartment has publicly apologized. The other woman is the subject of an online fundraiser that claims the incident was a “juvenile stunt.” It has already raised thousands of dollars.",
-"bucket": "gen",
-"ms": true
-},
-{
-"title": "After Google warns schools about disabling AI feature, Chicago protesters say ‘we don’t want your Gemini’",
-"link": "https://www.chalkbeat.org/chicago/2026/11/12/chicago-ai-protest-against-google-removal-in-school-classrooms/",
-"source": "Chalkbeat",
-"date": "2026-11-12",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Pushback on the use of artificial intelligence in the classroom is seeing renewed fervor after tensions flared this mon",
 "bucket": "gen",
 "ms": false
 }
