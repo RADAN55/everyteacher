@@ -1,40 +1,41 @@
 {
-  "updated": "2026-12-12T11:32:08Z",
+  "updated": "2026-12-13T11:21:54Z",
   "picks": [
     {
-      "title": "Trump administration turns to AI to screen civil rights complaints",
-      "url": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/",
-      "source": "The Hechinger Report",
+      "title": "Mississippi lawmakers propose sending federal tax-credit scholarship money to private and public schools",
+      "url": "https://mississippitoday.org/2026/12/11/tax-credit-scholarship-public-schools/",
+      "source": "Mississippi Today",
       "date": "2026-12-11",
-      "take": "Hechinger reports the Education Department's Office for Civil Rights has hired two contractors, one to use AI to sort and score complaints, with staff down to 291 and roughly 25,000 cases unresolved. OCR is the office families turn to when an EL is denied language access, so slower, thinner enforcement lands on our students first.",
-      "try": "Review how your school documents EL services and parent communication in home languages, so a complaint never has to be the fix.",
+      "take": "Legislators at a joint education committee meeting floated steering the new federal tax-credit scholarship program toward public schools, but nobody could say how. Donations to scholarship organizations start next year, with no income priority and no set amount. Ideas on the table include tutoring mini-scholarships, which could reach EL students if districts and families know to ask.",
+      "try": "Ask your principal whether the district plans to register with a scholarship-granting organization so EL tutoring could qualify.",
       "lanes": [
         "Admin"
       ]
     },
     {
-      "title": "Maine DOE Announces Statewide Co-Learning Community: Supporting Multilingual Learners Through Integrated Language and Literacy Instruction",
-      "url": "https://mainedoenews.net/2026/12/10/maine-doe-announces-statewide-co-learning-community-supporting-multilingual-learners-through-integrated-language-and-literacy-instruction/",
-      "source": "Maine Department of Education",
-      "date": "2026-12-10",
-      "take": "Maine is putting general-ed, ESOL and special-ed teachers in one cohort to bridge second-language acquisition with structured literacy inside Tier 1, built on Elsa Cardenas-Hagan's course. It is a state answer to the gap Mississippi shares: science-of-reading training that never mentions multilingual students.",
-      "try": "Sit with your ESL teacher for 20 minutes and mark one upcoming lesson for its language demands before you teach it.",
-      "lanes": [
-        "Newcomer",
-        "Emerging",
-        "Admin"
-      ]
-    },
-    {
-      "title": "How AI Can Help Students to Improve Their Own Thinking",
-      "url": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
-      "source": "EdSurge",
-      "date": "2026-12-09",
-      "take": "A middle-school innovation director argues AI feedback is useful only if students keep the job of noticing their own gaps. His routine: self-evaluate first, then compare with the AI and investigate the disagreements. For ELs the self-check in English is the language practice.",
-      "try": "Before any AI feedback, have students write two sentences on what their draft does well and what it is missing.",
+      "title": "Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work",
+      "url": "https://www.the74million.org/article/dual-enrollment-isnt-going-anywhere-colleges-are-focused-on-making-it-work/",
+      "source": "The 74",
+      "date": "2026-12-11",
+      "take": "About 3.1 million high schoolers now take college classes, and colleges are moving from scattered credits toward sequenced course plans with required advising. The piece never mentions English learners, which is the point: students whose parents did not attend college get lost without an advisor, and progressing ELs are often steered away from these courses by default.",
+      "try": "Hand your counselor the names of two Progressing or Challenge students who could handle a dual-enrollment course next semester.",
       "lanes": [
         "Progressing",
-        "Challenge"
+        "Challenge",
+        "Admin"
+      ]
+    },
+    {
+      "title": "Crashing Enrollment, AI Tutors and Grade Inflation: 12 Charts That Defined Education in 2026",
+      "url": "https://www.the74million.org/article/crashing-enrollment-ai-tutors-and-grade-inflation-12-charts-that-defined-education-in-2026/",
+      "source": "The 74",
+      "date": "2026-12-10",
+      "take": "A year-end research roundup: phone bans cut use but barely moved learning, AI tutors helped only in the moment, and parents increasingly trust grades over test scores. Mississippi is one of three states projected to close over 4% of district schools by 2028. For EL teams, the grade-inflation chart matters most when report cards and ELPT scores disagree.",
+      "try": "Compare one EL student’s current grades with their last ELPT score and classroom language evidence, and note where they diverge.",
+      "lanes": [
+        "Progressing",
+        "Challenge",
+        "Admin"
       ]
     }
   ]
