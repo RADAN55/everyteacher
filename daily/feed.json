@@ -1,11 +1,11 @@
 {
-"updated": "2026-12-13T02:17+00:00",
+"updated": "2026-12-14T02:11+00:00",
 "keep_days": 30,
 "sources": [
 {
 "source": "Colorín Colorado",
 "ok": true,
-"items": 4
+"items": 3
 },
 {
 "source": "Larry Ferlazzo",
@@ -69,10 +69,55 @@
 }
 ],
 "counts": {
-"el": 137,
-"gen": 312
+"el": 138,
+"gen": 305
 },
 "items": [
+{
+"title": "‘Oscar of Teaching’: NE Educator Surprised by National Award and $25,000 Prize",
+"link": "https://www.the74million.org/article/oscar-of-teaching-ne-educator-surprised-by-national-award-and-25000-prize/",
+"source": "The 74",
+"date": "2026-12-13",
+"summary": "RALSTON, Neb. — For a moment, students at Meadows Elementary School fell silent — a feat itself for roughly 350 kids who initially thought they were assembled for an exemplary attendance award. Then came the surprise announcement that had been kept under wraps to all but a select few. Nebraska’s 2026-27 recipient of th",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Virginia Education Board Weighs Four-Year Plan for Career and Technical Education",
+"link": "https://www.the74million.org/article/virginia-education-board-weighs-four-year-plan-for-career-and-technical-education/",
+"source": "The 74",
+"date": "2026-12-13",
+"summary": "Virginia could move from a series of one-year extensions to a four-year plan for career and technical education as the state looks to better match what students learn with the skills employers need. The Virginia Board of Education discussed the federally required plan at its meeting last week. Virginia receives $32.4 m",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "SEL Weekly Update",
+"link": "https://larryferlazzo.edublogs.org/2026/12/13/sel-weekly-update-310/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-13",
+"summary": "I’ve begun this weekly post where I’ll be sharing resources I’m adding to The Best Social Emotional Learning (SEL) Resources or other related “Best” lists. Also, check out “Best” Lists Of The Week: Social Emotional Learning Resources. Here are this week’s picks: How do you develop a Growth Mindset? is from Inner Drive.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "I’ve Created One Site Where You & Your ELL Students Can Access All Of My AI Tools!",
+"link": "https://larryferlazzo.edublogs.org/2026/12/13/ive-created-one-site-where-you-your-ell-students-can-access-all-of-my-ai-tools/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-13",
+"summary": "I’ll probably create more but, for now, I’m done creating AI tools for Beginning English Language Learners. If I feel ambitious, and if teachers tell me they’ll use them, I’ll consider creating a similar suite for Intermediate ELLs. But I have created a bunch of them and, below, you’ll find links to blog posts […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Civil Rights Organizer Ella Baker Was Born On This Day In 1903 – Here Are Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/13/civil-rights-organizer-ella-baker-was-born-on-this-day-in-1903-here-are-teaching-learning-resources-5/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-13",
+"summary": "Check out JOE BIDEN BEGAN HIS ACCEPTANCE SPEECH QUOTING ELLA BAKER – HERE ARE RESOURCES FOR LEARNING ABOUT HER. Happy birthday, Ella Baker! There would not have been a SNCC without Ella Baker. pic.twitter.com/spUObrgwY0 — The SNCC Legacy Project (@SNCCLegacy) December 13, 2022",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "You Can Now Pre-Order The Third Edition Of “The ESL/ELL Teacher’s Survival Guide”",
 "link": "https://larryferlazzo.edublogs.org/2026/12/12/you-can-now-pre-order-the-third-edition-of-the-esl-ell-teachers-survival-guide/",
@@ -4013,105 +4058,6 @@
 "date": "2026-11-14",
 "summary": "For the next several months, each week I’ll be republishing posts from the past that I think readers might still find useful. This post first appeared in 2018. As I previously shared, ELL teachers from around the world today shared short professional development video presentations as part of the second VirtuEL. You ca",
 "bucket": "el",
-"ms": false
-},
-{
-"title": "With free-tuition promises, some colleges try to untangle confusion over what they cost",
-"link": "https://hechingerreport.org/with-free-tuition-promises-some-colleges-try-to-untangle-confusion-over-what-they-cost/",
-"source": "The Hechinger Report",
-"date": "2026-11-13",
-"summary": "MIDDLEBURY, Vt. — Stately buildings of Vermont limestone surround meticulously tended lawns at the edge of a New England village that looks like it’s the setting for a Hallmark Christmas movie. There’s a golf course on this campus. The student-faculty ratio is an exclusive 9-to-1. And an undergraduate tour guide is tel",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Why is Google cutting off Search from AI-free schools? Here are some theories",
-"link": "https://www.npr.org/2026/11/13/nx-s1-6029408/google-ai-search-schools",
-"source": "NPR Education",
-"date": "2026-11-13",
-"summary": "The forthcoming move has left some parents and educators frustrated and wondering about the company's motivations.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "The cost of college is confusing. Some schools are trying to change that",
-"link": "https://www.npr.org/2026/11/13/nx-s1-6023392/real-college-costs-confusing",
-"source": "NPR Education",
-"date": "2026-11-13",
-"summary": "Many Americans have soured on higher education because of how frustratingly hard it is to figure out what they will pay to attend.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Proposition NN and Amendment 87 reverse years of K-12 funding failure at the ballot box",
-"link": "https://www.chalkbeat.org/colorado/2026/11/13/why-proposition-nn-and-amendment-87-succeeded/",
-"source": "Chalkbeat",
-"date": "2026-11-13",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. For years, Colorado education advocates have tried and failed to persuade voters to approve more tax revenue for school",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "NYC meets class size target, but only after state lowers the bar and city changes its math",
-"link": "https://www.chalkbeat.org/newyork/2026/11/13/mamdani-class-size-law-compliance-2026/",
-"source": "Chalkbeat",
-"date": "2026-11-13",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. New York City public schools not only met the state-mandated targets to shrink classes, they surpassed the goal, Mayor ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Jeffco Public Schools Ballot Issue 5A passing by 327 votes and headed for a recount",
-"link": "https://www.chalkbeat.org/colorado/2026/11/13/jeffco-public-schools-ballot-issue-5a-headed-for-recount-election-results/",
-"source": "Chalkbeat",
-"date": "2026-11-13",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Election officials will recount all of the ballots cast for and against a $73 million tax increase to benefit Jeffco Pu",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "In split vote, Denver school board approves closure of Robert F. Smith STEAM Academy",
-"link": "https://www.chalkbeat.org/colorado/2026/11/13/denver-school-board-votes-to-close-hbcu-style-robert-f-smith-steam-academy/",
-"source": "Chalkbeat",
-"date": "2026-11-13",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Robert F. Smith STEAM Academy will close at the end of the school year after the Denver school board voted 4-2 Thursday",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Here’s how the Denver school board will narrow applicants for a vacant seat from 12 to 3 to 1",
-"link": "https://www.chalkbeat.org/colorado/2026/11/13/how-denver-school-board-will-narrow-applicants-district-3-seat-vacancy/",
-"source": "Chalkbeat",
-"date": "2026-11-13",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Denver school board has decided how it will fill a vacant board seat — a process that until recently was the subjec",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Ed Tech Digest",
-"link": "https://larryferlazzo.edublogs.org/2026/11/13/ed-tech-digest-446/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-13",
-"summary": "Ten years ago, in another somewhat futile attempt to reduce the backlog of resources I want to share, I began this occasional “Ed Tech Digest” post where I share three or four links I think are particularly useful and related to…ed tech, including some Web 2.0 apps. You might also be interested in checking out all my [",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Dr. Elsa Cárdenas-Hagan: Literacy Instruction for ELLs",
-"link": "https://www.colorincolorado.org/slide/dr-elsa-c%C3%A1rdenas-hagan-literacy-instruction-ells",
-"source": "Colorín Colorado",
-"date": "2026-11-13",
-"summary": "Link https://www.colorincolorado.org/dr-elsa-cardenas-hagan-literacy-instruction-ells Image",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "AI tools might help teachers. Students? Not so much, research review finds",
-"link": "https://www.chalkbeat.org/2026/11/13/ai-research-review-shows-tools-help-teachers-more-than-students/",
-"source": "Chalkbeat",
-"date": "2026-11-13",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Most AI tools don’t help students learn. Education-specific AI tools aren’t necessarily better than general purpose cha",
-"bucket": "gen",
 "ms": false
 }
 ]
