@@ -1,41 +1,40 @@
 {
-  "updated": "2026-12-13T11:21:54Z",
+  "updated": "2026-12-14T11:25:38Z",
   "picks": [
     {
-      "title": "Mississippi lawmakers propose sending federal tax-credit scholarship money to private and public schools",
-      "url": "https://mississippitoday.org/2026/12/11/tax-credit-scholarship-public-schools/",
-      "source": "Mississippi Today",
+      "title": "The Hidden Language Challenges Behind Mathematical Learning in Children",
+      "url": "https://languagemagazine.com/2026/12/11/the-hidden-language-challenges-behind-mathematical-learning-in-children/",
+      "source": "Language Magazine",
       "date": "2026-12-11",
-      "take": "Legislators at a joint education committee meeting floated steering the new federal tax-credit scholarship program toward public schools, but nobody could say how. Donations to scholarship organizations start next year, with no income priority and no set amount. Ideas on the table include tutoring mini-scholarships, which could reach EL students if districts and families know to ask.",
-      "try": "Ask your principal whether the district plans to register with a scholarship-granting organization so EL tutoring could qualify.",
+      "take": "Students who look weak in math are often tripped up by language: words like difference that mean something else in math, word problems padded with extra numbers, and the demand to explain an answer aloud. For Mississippi math teachers, an EL who can compute but freezes on word problems is a language case, not a math case.",
+      "try": "Give one word problem with the numbers stripped out and ask students to say what is happening before they calculate anything.",
       "lanes": [
+        "Emerging",
+        "Progressing"
+      ]
+    },
+    {
+      "title": "Head Start’s New Rulebook: What HHS Kept, What It Cut and What Comes Next",
+      "url": "https://www.the74million.org/zero2eight/head-starts-new-rulebook-what-hhs-kept-what-it-cut-and-what-comes-next/",
+      "source": "The 74",
+      "date": "2026-12-11",
+      "take": "The final Head Start rule released Friday drops the English-only instruction mandate but also drops federal class-size limits and the requirement to screen and communicate with families in their home language. A separate proposal would bar children whose parents cannot document legal status. Mississippi’s newcomer families with younger siblings in Head Start will feel both.",
+      "try": "Tell your family liaison and counselor that Head Start home-language screening is no longer required, so ask families directly what they received.",
+      "lanes": [
+        "Newcomer",
         "Admin"
       ]
     },
     {
-      "title": "Dual Enrollment Isn’t Going Anywhere. Colleges Are Focused on Making It Work",
-      "url": "https://www.the74million.org/article/dual-enrollment-isnt-going-anywhere-colleges-are-focused-on-making-it-work/",
-      "source": "The 74",
-      "date": "2026-12-11",
-      "take": "About 3.1 million high schoolers now take college classes, and colleges are moving from scattered credits toward sequenced course plans with required advising. The piece never mentions English learners, which is the point: students whose parents did not attend college get lost without an advisor, and progressing ELs are often steered away from these courses by default.",
-      "try": "Hand your counselor the names of two Progressing or Challenge students who could handle a dual-enrollment course next semester.",
+      "title": "A Welcoming Strategy for Success",
+      "url": "https://languagemagazine.com/2026/12/09/a-welcoming-strategy-for-success/",
+      "source": "Language Magazine",
+      "date": "2026-12-09",
+      "take": "Two Oakland teachers describe a five-week summer academy for newcomers built around one full science unit, daily speaking through chants, songs and group work, and two teachers per room. Participants lost less reading ground over the summer than other newcomers. The model is elementary, but content plus constant oral output is what secondary newcomer classes usually lack.",
+      "try": "Pick one unit vocabulary set and open class with a two-minute choral chant or call-and-response using those words.",
       "lanes": [
-        "Progressing",
-        "Challenge",
-        "Admin"
-      ]
-    },
-    {
-      "title": "Crashing Enrollment, AI Tutors and Grade Inflation: 12 Charts That Defined Education in 2026",
-      "url": "https://www.the74million.org/article/crashing-enrollment-ai-tutors-and-grade-inflation-12-charts-that-defined-education-in-2026/",
-      "source": "The 74",
-      "date": "2026-12-10",
-      "take": "A year-end research roundup: phone bans cut use but barely moved learning, AI tutors helped only in the moment, and parents increasingly trust grades over test scores. Mississippi is one of three states projected to close over 4% of district schools by 2028. For EL teams, the grade-inflation chart matters most when report cards and ELPT scores disagree.",
-      "try": "Compare one EL student’s current grades with their last ELPT score and classroom language evidence, and note where they diverge.",
-      "lanes": [
-        "Progressing",
-        "Challenge",
-        "Admin"
+        "Newcomer",
+        "Emerging"
       ]
     }
   ]
