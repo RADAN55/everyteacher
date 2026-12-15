@@ -1,40 +1,41 @@
 {
-  "updated": "2026-12-14T11:25:38Z",
+  "updated": "2026-12-15T11:26:22Z",
   "picks": [
     {
-      "title": "The Hidden Language Challenges Behind Mathematical Learning in Children",
-      "url": "https://languagemagazine.com/2026/12/11/the-hidden-language-challenges-behind-mathematical-learning-in-children/",
-      "source": "Language Magazine",
-      "date": "2026-12-11",
-      "take": "Students who look weak in math are often tripped up by language: words like difference that mean something else in math, word problems padded with extra numbers, and the demand to explain an answer aloud. For Mississippi math teachers, an EL who can compute but freezes on word problems is a language case, not a math case.",
-      "try": "Give one word problem with the numbers stripped out and ask students to say what is happening before they calculate anything.",
+      "title": "AI for Differentiation? Districts That Purchased Chatbots for Teachers Show Increase in Test Scores, According to Study",
+      "url": "https://www.kqed.org/mindshift/66818/ai-for-differentiation-districts-that-purchased-chatbots-for-teachers-show-increase-in-test-scores-according-to-study",
+      "source": "KQED MindShift (The Hechinger Report)",
+      "date": "2026-12-14",
+      "take": "An NBER working paper tracked 350-plus districts that bought teacher-facing AI tools like MagicSchool, Diffit and Brisk. Two years in, grade 3-8 math and reading scores rose a modest 0.07 standard deviations, most in middle school math. Over half of logged teacher chats were about adapting materials for different levels, the work Mississippi EL teachers mostly still do by hand.",
+      "try": "Paste tomorrow's reading into Diffit or MagicSchool, set it to two lower reading levels, then check the output against your lane's language targets before printing.",
       "lanes": [
         "Emerging",
-        "Progressing"
-      ]
-    },
-    {
-      "title": "Head Start’s New Rulebook: What HHS Kept, What It Cut and What Comes Next",
-      "url": "https://www.the74million.org/zero2eight/head-starts-new-rulebook-what-hhs-kept-what-it-cut-and-what-comes-next/",
-      "source": "The 74",
-      "date": "2026-12-11",
-      "take": "The final Head Start rule released Friday drops the English-only instruction mandate but also drops federal class-size limits and the requirement to screen and communicate with families in their home language. A separate proposal would bar children whose parents cannot document legal status. Mississippi’s newcomer families with younger siblings in Head Start will feel both.",
-      "try": "Tell your family liaison and counselor that Head Start home-language screening is no longer required, so ask families directly what they received.",
-      "lanes": [
-        "Newcomer",
+        "Progressing",
         "Admin"
       ]
     },
     {
-      "title": "A Welcoming Strategy for Success",
-      "url": "https://languagemagazine.com/2026/12/09/a-welcoming-strategy-for-success/",
-      "source": "Language Magazine",
-      "date": "2026-12-09",
-      "take": "Two Oakland teachers describe a five-week summer academy for newcomers built around one full science unit, daily speaking through chants, songs and group work, and two teachers per room. Participants lost less reading ground over the summer than other newcomers. The model is elementary, but content plus constant oral output is what secondary newcomer classes usually lack.",
-      "try": "Pick one unit vocabulary set and open class with a two-minute choral chant or call-and-response using those words.",
+      "title": "As Michigan Gov. Gretchen Whitmer leaves office, she urges patience with reading reforms",
+      "url": "https://www.chalkbeat.org/detroit/2026/12/14/michigan-governor-gretchen-whitmer-says-stay-course-reading-reforms/",
+      "source": "Chalkbeat Detroit",
+      "date": "2026-12-14",
+      "take": "Michigan's outgoing governor wants the state to stop switching literacy strategies and stay with dyslexia screening, science-of-reading training and vetted curricula, the playbook Mississippi built a decade ago. Third-grade ELA proficiency there is 38 percent. The piece never mentions English learners, a reminder that states copying Mississippi's reading laws tend to leave EL language development out of the plan.",
+      "try": "Ask your literacy coach which screener results your ELs have on file and whether anyone has separated decoding gaps from vocabulary gaps.",
       "lanes": [
-        "Newcomer",
-        "Emerging"
+        "Emerging",
+        "Admin"
+      ]
+    },
+    {
+      "title": "Racial Segregation Has Worsened in 20 States Over 30+ Years",
+      "url": "https://www.the74million.org/article/racial-segregation-has-worsened-in-20-states-over-30-years/",
+      "source": "The 74",
+      "date": "2026-12-14",
+      "take": "Stanford and UCLA researchers find racial segregation in schools rose in 20 states since 1991 and racial-economic segregation in 17. For Latino students the picture is worse: the high-poverty gap grew in 28 states. Segregated, high-poverty schools see more teacher turnover and lower expectations, conditions Mississippi's growing EL population often lands in.",
+      "try": "Pull your school's EL enrollment by feeder zone and check whether newcomers are clustered in the sections with the newest teachers.",
+      "lanes": [
+        "Admin",
+        "Challenge"
       ]
     }
   ]
