@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T02:11+00:00",
+"updated": "2026-12-15T07:56+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -14,13 +14,13 @@
 },
 {
 "source": "Language Magazine",
-"ok": true,
-"items": 10
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 9
+"items": 11
 },
 {
 "source": "Cult of Pedagogy",
@@ -40,7 +40,7 @@
 {
 "source": "KQED MindShift",
 "ok": true,
-"items": 6
+"items": 7
 },
 {
 "source": "NPR Education",
@@ -69,10 +69,244 @@
 }
 ],
 "counts": {
-"el": 138,
-"gen": 305
+"el": 142,
+"gen": 323
 },
 "items": [
+{
+"title": "Whitmer urges patience with Michigan’s reading reforms",
+"link": "https://www.chalkbeat.org/detroit/2026/12/14/michigan-governor-gretchen-whitmer-says-stay-course-reading-reforms/",
+"source": "Chalkbeat",
+"date": "2026-12-15",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Gov. Gretchen Whitmer is urging Michigan to stay the course on literacy as she leaves office. She said getting the stat",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "These Are My Three (& More) “Must-Follow” Recommendations For Educators",
+"link": "https://larryferlazzo.edublogs.org/2026/12/15/these-are-my-three-more-must-follow-recommendations-for-educators/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-15",
+"summary": "There are so many sources of information about education out there, it’s difficult for educators to know who they should trust and follow. And there’s the time constraint, too! I thought readers might find it helpful if I shared my recommendations for the top three people in education to follow – either through RSS, […",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "There Are Eight Different Ways To Subscribe To This Blog – For Free!",
+"link": "https://larryferlazzo.edublogs.org/2026/12/15/there-are-eight-different-ways-to-subscribe-to-this-blog-for-free-12/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-15",
+"summary": "There are many different ways you can subscribe to this blog for free and access the average three posts each day: You can subscribe to my Flipboard. Subscribe by a RSS Reader. One popular RSS Readers is Feedly (though there are many others). You can read about Feedly in this New York Times guide. Probably about […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The Best Resources Critical Of Using The SAT In College Admissions",
+"link": "https://larryferlazzo.edublogs.org/2026/12/15/the-best-resources-critical-of-using-the-sat-in-college-admissions/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-15",
+"summary": "I am not a fan of using the SAT test for college admissions, and have shared quite a few resources over the years supporting that position. I thought it would be useful to bring them together in one post: Why the University of California should not reinstate the SAT/ACT for admissions is from Ed […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Classroom Instruction Resources Of The Week",
+"link": "https://larryferlazzo.edublogs.org/2026/12/15/classroom-instruction-resources-of-the-week-565/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-15",
+"summary": "Each week, I publish a post or two containing three or four particularly useful resources on classroom instruction, and you can see them all here. You can also see all my “Best” lists on instructional strategies here. Here are this week’s picks: A 6-Step Approach to Proactive Classroom Management is from Edutopia. I’m ",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Chalkbeat Colorado’s 2027 preview: Register now for an insider look at the upcoming legislative session",
+"link": "https://www.chalkbeat.org/colorado/2026/12/15/2027-legislative-preview-event-panel-state-lawmakers/",
+"source": "Chalkbeat",
+"date": "2026-12-15",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Join Chalkbeat for our annual discussion of key education topics likely to surface during the 2027 Colorado General Ass",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "What K-12 Education Can Learn From Childcare",
+"link": "https://www.the74million.org/article/what-k-12-education-can-learn-from-childcare/",
+"source": "The 74",
+"date": "2026-12-14",
+"summary": "",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "West Virginia’s Underfunded Special Ed Forces Mothers to Make Difficult Decisions",
+"link": "https://www.the74million.org/article/west-virginias-underfunded-special-ed-forces-mothers-to-make-difficult-decisions/",
+"source": "The 74",
+"date": "2026-12-14",
+"summary": "Sarah Bennett has become accustomed to the school calls about her son being suspended, disrupting her community college classes or the daily busyness of being a mom. It puts a pit in her stomach. It started in elementary school. Collin struggled with escalating behaviors, but resources at school fell short. Collin is d",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Trump administration’s crackdown on American Bar Association is about more than law school standards",
+"link": "https://theconversation.com/trump-administrations-crackdown-on-american-bar-association-is-about-more-than-law-school-standards-299125",
+"source": "The Conversation — Education",
+"date": "2026-12-14",
+"summary": "The Trump administration is not the first to question the American Bar Association’s accreditation practices, though it is the first to end its accreditation role.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "The Sandy Hook Massacre Took Place Fourteen Years Ago – Here Are Learning, Teaching & Reflecting Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/14/the-sandy-hook-massacre-took-place-fourteen-years-ago-here-are-learning-teaching-reflecting-resources/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-14",
+"summary": "The Sandy Hook massacre took place fourteen years ago. I have many related resources at the Not Very “Best” Lists Of The Week: Gun Violence. Here are some more recent resources: The first graders who lost 20 classmates at Sandy Hook Elementary School in 2012 in one of the deadliest school shootings in U.S. […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Texas’ Outgoing Education Commissioner Defends a Decade of Controversial Policies",
+"link": "https://www.the74million.org/article/texas-outgoing-education-commissioner-defends-a-decade-of-controversial-policies/",
+"source": "The 74",
+"date": "2026-12-14",
+"summary": "In a hotel conference room in Washington, D.C., Texas Education Commissioner Mike Morath made the case for preserving his legacy. Morath rattled off statistics from a recent study showing higher student achievement due to a teacher performance pay system that he’s championed. “It’s good for kids. It’s good for teachers",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Report: Chicago’s TIF districts reduce taxable property for CPS and drive up tax bills",
+"link": "https://www.chalkbeat.org/chicago/2026/12/14/tif-districts-are-driving-up-tax-bills/",
+"source": "Chalkbeat",
+"date": "2026-12-14",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A tool widely used in Chicago and Cook County to spur development reduces the property tax base available to public ent",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Racial Segregation Has Worsened in 20 States Over 30+ Years",
+"link": "https://www.the74million.org/article/racial-segregation-has-worsened-in-20-states-over-30-years/",
+"source": "The 74",
+"date": "2026-12-14",
+"summary": "Millions of Black, Native American and Latino children across the United States disproportionately attend segregated schools — often receiving an inferior education than white students and children in more integrated schools. Some efforts to integrate the nation’s schools appeared promising in the years following the U",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
+"link": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
+"source": "EdSurge",
+"date": "2026-12-14",
+"summary": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Pike Township moves to terminate Superintendent Larry Young’s contract",
+"link": "https://www.chalkbeat.org/indiana/2026/12/14/pike-township-school-board-moves-to-end-superintendent-contract/",
+"source": "Chalkbeat",
+"date": "2026-12-14",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. This story was originally published by WFYI. The Pike Township Schools board unanimously approved a letter Thursday to ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+"link": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+"source": "EdSurge",
+"date": "2026-12-14",
+"summary": "Vendors should have to prove their AI products improve learning, protect student data and leave teachers in charge.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Even the Boldest Policies Can Leave Family Childcare Behind",
+"link": "https://www.the74million.org/zero2eight/even-the-boldest-policies-can-leave-family-childcare-behind/",
+"source": "The 74",
+"date": "2026-12-14",
+"summary": "The 2026 midterm elections will send new lawmakers to Washington, D.C., including several candidates who campaigned on making childcare more affordable and accessible. For families struggling with rising costs and early childhood educators fighting to sustain their businesses, that commitment is welcome. But there is a",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Education Needs More Than Great Ideas. It Needs the Leadership to Make Them Work",
+"link": "https://www.the74million.org/article/education-needs-more-than-great-ideas-it-needs-the-leadership-to-make-them-work/",
+"source": "The 74",
+"date": "2026-12-14",
+"summary": "Look at the places making headlines for education improvement: Mississippi’s sustained progress across reading and math, Washington, D.C.’s post-pandemic academic recovery, or Alabama’s recent early literacy gains. When progress like this happens, the familiar tendency is to look for the single intervention that made t",
+"bucket": "gen",
+"ms": true
+},
+{
+"title": "OPINION: Education is much more than a mechanism for jobs and careers, and I worry we are forgetting about that",
+"link": "https://hechingerreport.org/opinion-education-more-than-for-jobs-and-careers-and-i-worry-we-are-forgetting-about-that/",
+"source": "The Hechinger Report",
+"date": "2026-12-14",
+"summary": "For more than a decade, higher education has been haunted by a cautionary tale: Don’t become the next Blockbuster. The story is familiar: An industry leader failed to recognize changing consumer expectations, resisted innovation and was ultimately displaced by an upstart (Netflix). The lesson has been invoked to justif",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "New federal school choice tax credit takes effect in 2027 – what parents should know",
+"link": "https://theconversation.com/new-federal-school-choice-tax-credit-takes-effect-in-2027-what-parents-should-know-298568",
+"source": "The Conversation — Education",
+"date": "2026-12-14",
+"summary": "This initiative marks the first time the federal government has created a nationwide tax credit plan to channel public tax dollars toward private and religious K–12 tuition.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "My Best 2027 Posts On Teaching English Language Learners – Part Two",
+"link": "https://larryferlazzo.edublogs.org/2026/12/14/my-best-2027-posts-on-teaching-english-language-learners-part-two/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-14",
+"summary": "I’m continuing with my end-of-year “Best” lists. This “Best” list will compile my best posts on teaching ELLs for the past six months. I’ll also be publishing a different list highlighting other educator’s posts on the same topic. I am, however, running a bit out of time, so it’s possible that some of these […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Libraries may come back to Detroit schools. Experts say certified librarians are key to their success.",
+"link": "https://www.chalkbeat.org/detroit/2026/12/14/experts-want-certified-librarians-to-lead-new-dpscd-litearcy-effort/",
+"source": "Chalkbeat",
+"date": "2026-12-14",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Detroit district is set to re-establish libraries in all of its schools . But experts say the plan’s long-term succ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
+"link": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+"source": "The Hechinger Report",
+"date": "2026-12-14",
+"summary": "Over a decade ago I tried teaching high school algebra. I wasn’t very good at it. One of my many challenges was that my students were all over the map. Some deserved more challenging work with exponents; others needed to learn how to add fractions. I couldn’t figure out how to reach them all. The […] The post First maj",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Ed Tech Digest",
+"link": "https://larryferlazzo.edublogs.org/2026/12/14/ed-tech-digest-448/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-14",
+"summary": "Ten years ago, in another somewhat futile attempt to reduce the backlog of resources I want to share, I began this occasional “Ed Tech Digest” post where I share three or four links I think are particularly useful and related to…ed tech, including some Web 2.0 apps. You might also be interested in checking out all my [",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "College students are heading home for winter break. 1 in 7 freshmen won’t come back",
+"link": "https://hechingerreport.org/at-colleges-the-holidays-are-dropout-time-for-hundreds-of-thousands-of-students-especially-freshmen/",
+"source": "The Hechinger Report",
+"date": "2026-12-14",
+"summary": "NASHVILLE, Tenn. — It was only the first semester of her first year at Tennessee State University when, after losing a scholarship whose rules she said she hadn’t fully understood, Treasure Smith dropped out. “College was just so unnecessarily complicated,” said Smith, who couldn’t pay her tuition without the scholarsh",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "AI for Differentiation? Districts That Purchased Chatbots for Teachers Show Increase in Test Scores, According to Study",
+"link": "https://ww2.kqed.org/mindshift/2026/12/14/ai-for-differentiation-districts-that-purchased-chatbots-for-teachers-show-increase-in-test-scores-according-to-study/",
+"source": "KQED MindShift",
+"date": "2026-12-14",
+"summary": "Analysis of more than 4,000 schools found small improvements in math and reading scores, with the largest gains in middle schools.",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "‘Oscar of Teaching’: NE Educator Surprised by National Award and $25,000 Prize",
 "link": "https://www.the74million.org/article/oscar-of-teaching-ne-educator-surprised-by-national-award-and-25000-prize/",
@@ -407,15 +641,6 @@
 "ms": false
 },
 {
-"title": "Teaching AI With Empathy — and an Eye on the Future",
-"link": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
-"source": "EdSurge",
-"date": "2026-12-10",
-"summary": "Two educators explain how they help students replace fear of AI with collaboration, critical thinking and workplace readiness.",
-"bucket": "gen",
-"ms": false
-},
-{
 "title": "Students with disabilities are supposed to get support after the school day ends. That doesn’t always happen",
 "link": "https://hechingerreport.org/students-with-disabilities-are-supposed-to-get-support-after-the-school-day-ends-that-doesnt-always-happen/",
 "source": "The Hechinger Report",
@@ -430,6 +655,15 @@
 "source": "The 74",
 "date": "2026-12-10",
 "summary": "Looking back on the past twelve months, it’s unlikely that many will remember them for big leaps in education. It was a year of massive electoral swings, military conflict abroad, and economic tumult at home — and just as it draws to a close, the United States appears to be reaching an inflection point on […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Sponsored: Teaching AI With Empathy — and an Eye on the Future",
+"link": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
+"source": "EdSurge",
+"date": "2026-12-10",
+"summary": "Sponsored by General Motors. Two educators explain how they help students replace fear of AI with collaboration, critical thinking and workplace readiness.",
 "bucket": "gen",
 "ms": false
 },
@@ -965,6 +1199,15 @@
 "ms": false
 },
 {
+"title": "Sponsored: Beyond the Panel: Why Your Interactive Display’s Processing Power Matters More Than You Think",
+"link": "https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think",
+"source": "EdSurge",
+"date": "2026-12-07",
+"summary": "Sponsored by Intel. How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Some parents want IPS to reconsider its school closure plan. But the district is short on time.",
 "link": "https://www.chalkbeat.org/indiana/2026/12/07/indianapolis-parents-present-alternative-to-ips-school-closure-plan/",
 "source": "Chalkbeat",
@@ -1078,15 +1321,6 @@
 "source": "Mississippi Today — Education",
 "date": "2026-12-07",
 "summary": "A temporary restraining order that put a hold attempts by the charter school authorizer's board to close SR1 College Preparatory and STEM Academy in Canton has expired.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Beyond the Panel: Why Your Interactive Display’s Processing Power Matters More Than You Think",
-"link": "https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think",
-"source": "EdSurge",
-"date": "2026-12-07",
-"summary": "How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
 "bucket": "gen",
 "ms": false
 },
@@ -1424,20 +1658,20 @@
 "ms": false
 },
 {
-"title": "Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It",
-"link": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it",
-"source": "EdSurge",
-"date": "2026-12-03",
-"summary": "K-12 AI approaches should be multifaceted and, most importantly, include preparing students for a world transformed by AI.",
-"bucket": "gen",
-"ms": false
-},
-{
 "title": "Teacher Morale and Prestige at an All-Time Low. What Will It Take To Fix That?",
 "link": "https://www.the74million.org/article/teacher-morale-and-prestige-at-an-all-time-low-what-will-it-take-to-fix-that/",
 "source": "The 74",
 "date": "2026-12-03",
 "summary": "Tuan Nguyen has long been fascinated by what makes the teacher workforce tick. Now an associate professor in the Education Leadership and Policy Analysis Department at the University of Missouri, he spent the first seven years of his career teaching middle and high school math in St. Louis. He realized he wanted to bec",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Sponsored: Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It",
+"link": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it",
+"source": "EdSurge",
+"date": "2026-12-03",
+"summary": "Sponsored by McGraw Hill. K-12 AI approaches should be multifaceted and, most importantly, include preparing students for a world transformed by AI.",
 "bucket": "gen",
 "ms": false
 },
@@ -1631,6 +1865,15 @@
 "ms": false
 },
 {
+"title": "Sponsored: Beyond the Game: How Two Early Childhood Teachers Made Classrooms Tech Creative",
+"link": "https://www.edsurge.com/news/beyond-the-game-how-two-early-childhood-teachers-made-classroom-tech-creative",
+"source": "EdSurge",
+"date": "2026-12-02",
+"summary": "Sponsored by General Motors. Instead of treating classroom tech as a digital worksheet, these educators used robots, AI, and design tools to get first and third graders thinking ...",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Some thought she would be a short-timer. This Ypsilanti superintendent proved them wrong.",
 "link": "https://www.chalkbeat.org/detroit/2026/12/02/ypsilanti-alena-zachery-ross-named-superintendent-of-the-year/",
 "source": "Chalkbeat",
@@ -1762,15 +2005,6 @@
 "source": "Chalkbeat",
 "date": "2026-12-02",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The fate of a network of Indianapolis schools serving thousands of students remains in limbo as a key deadline looms. L",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Beyond the Game: How Two Early Childhood Teachers Made Classrooms Tech Creative",
-"link": "https://www.edsurge.com/news/beyond-the-game-how-two-early-childhood-teachers-made-classroom-tech-creative",
-"source": "EdSurge",
-"date": "2026-12-02",
-"summary": "Instead of treating classroom tech as a digital worksheet, these educators used robots, AI, and design tools to get first and third graders thinking ...",
 "bucket": "gen",
 "ms": false
 },
@@ -4021,42 +4255,6 @@
 "source": "Larry Ferlazzo",
 "date": "2026-11-15",
 "summary": "As usual, I’m kicking-off my end-of-year “Best” lists with my choices for the best posts from this blog so far from the past several months.. There are many more “Best” lists to come over the next two months. You can see my picks for the best over the past nineteen years here, and you can […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Ruby Bridges Integrated An All-White School In Louisiana On This Day In 1960 – Here Are Teaching & Learning Resources",
-"link": "https://larryferlazzo.edublogs.org/2026/11/14/ruby-bridges-integrated-an-all-white-school-in-louisiana-on-this-day-in-1960-here-are-teaching-learning-resources-7/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-14",
-"summary": "Ruby Bridges is famous for, as a first-grader, integrating an all-white school in Louisiana on this day in 1960. You might be interested in THE BEST RESOURCES FOR LEARNING ABOUT RUBY BRIDGES.",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Pins Of The Week",
-"link": "https://larryferlazzo.edublogs.org/2026/11/14/pins-of-the-week-297/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-14",
-"summary": "I’m fairly active on Pinterest and, in fact, have curated 25,000 resources there that I haven’t shared on this blog. I thought readers might find it useful if I began sharing a handful of my most recent “pins” each week (I’m not sure if you can see them through an RSS Reader – you might have to click […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "An NPR correspondent on what she's learning following special education teachers all year",
-"link": "https://www.npr.org/2026/11/14/nx-s1-6035713/an-npr-correspondent-on-what-shes-learning-following-special-education-teachers-all-year",
-"source": "NPR Education",
-"date": "2026-11-14",
-"summary": "NPR's Jonaki Mehta talks about she learned from following special education teachers throughout a school year.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "A Look Back: Video: My Thirty Minute Presentation On Teaching English Language Learners",
-"link": "https://larryferlazzo.edublogs.org/2026/11/14/a-look-back-video-my-thirty-minute-presentation-on-teaching-english-language-learners/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-14",
-"summary": "For the next several months, each week I’ll be republishing posts from the past that I think readers might still find useful. This post first appeared in 2018. As I previously shared, ELL teachers from around the world today shared short professional development video presentations as part of the second VirtuEL. You ca",
 "bucket": "el",
 "ms": false
 }
