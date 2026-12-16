@@ -1,13 +1,25 @@
 {
-  "updated": "2026-12-15T11:26:22Z",
+  "updated": "2026-12-16T11:25:59Z",
   "picks": [
     {
-      "title": "AI for Differentiation? Districts That Purchased Chatbots for Teachers Show Increase in Test Scores, According to Study",
-      "url": "https://www.kqed.org/mindshift/66818/ai-for-differentiation-districts-that-purchased-chatbots-for-teachers-show-increase-in-test-scores-according-to-study",
-      "source": "KQED MindShift (The Hechinger Report)",
+      "title": "English-Only Head Start Proposal Dropped",
+      "url": "https://languagemagazine.com/2026/12/13/english-only-head-start-proposal-dropped/",
+      "source": "Language Magazine",
+      "date": "2026-12-13",
+      "take": "HHS's final Head Start rule drops the August plan to require English-only instruction after more than 40,000 public comments, so programs can keep supporting dual-language learners in their home language. The same rule ends federal class-size and ratio limits, and a separate proposal would add immigration-status checks for families. Mississippi's future newcomers start in these classrooms.",
+      "try": "Ask your feeder Head Start or pre-K which home languages they serve, so your newcomer intake form matches what families already told them.",
+      "lanes": [
+        "Newcomer",
+        "Admin"
+      ]
+    },
+    {
+      "title": "Should Schools Retain 3rd Graders Who Are Behind in Math? One State Is Trying It",
+      "url": "https://www.edweek.org/teaching-learning/should-schools-retain-3rd-graders-who-are-behind-in-math-one-state-is-trying-it/2026/12",
+      "source": "Education Week",
       "date": "2026-12-14",
-      "take": "An NBER working paper tracked 350-plus districts that bought teacher-facing AI tools like MagicSchool, Diffit and Brisk. Two years in, grade 3-8 math and reading scores rose a modest 0.07 standard deviations, most in middle school math. Over half of logged teacher chats were about adapting materials for different levels, the work Mississippi EL teachers mostly still do by hand.",
-      "try": "Paste tomorrow's reading into Diffit or MagicSchool, set it to two lower reading levels, then check the output against your lane's language targets before printing.",
+      "take": "West Virginia becomes the first state to hold back third graders for low math scores, starting this spring, with an exemption for ELs with under three years of instruction. Mississippi's reading gate carries the same kind of exemption, and the piece shows how retention policies lean on test scores that measure English before they measure math.",
+      "try": "Check which of your ELs sit near a promotion or course-placement cutoff and whether their scores were earned with the accommodations they are entitled to.",
       "lanes": [
         "Emerging",
         "Progressing",
@@ -15,27 +27,16 @@
       ]
     },
     {
-      "title": "As Michigan Gov. Gretchen Whitmer leaves office, she urges patience with reading reforms",
-      "url": "https://www.chalkbeat.org/detroit/2026/12/14/michigan-governor-gretchen-whitmer-says-stay-course-reading-reforms/",
-      "source": "Chalkbeat Detroit",
-      "date": "2026-12-14",
-      "take": "Michigan's outgoing governor wants the state to stop switching literacy strategies and stay with dyslexia screening, science-of-reading training and vetted curricula, the playbook Mississippi built a decade ago. Third-grade ELA proficiency there is 38 percent. The piece never mentions English learners, a reminder that states copying Mississippi's reading laws tend to leave EL language development out of the plan.",
-      "try": "Ask your literacy coach which screener results your ELs have on file and whether anyone has separated decoding gaps from vocabulary gaps.",
+      "title": "How Missouri Is Spending $74 Million to Change the Way Children Learn to Read",
+      "url": "https://www.the74million.org/article/how-missouri-is-spending-74-million-to-change-the-way-children-learn-to-read/",
+      "source": "The 74 (Missouri Independent)",
+      "date": "2026-12-15",
+      "take": "Missouri has trained nearly 15,000 teachers in evidence-based reading and is pairing LETRS and ASPIRE with in-classroom coaching across about 70 schools, pre-K through high school. The state runs its own trainers to cut costs. Secondary coaching is the part Mississippi's model rarely reaches, and the article never mentions English learners.",
+      "try": "Ask your literacy coach to watch one content lesson and name the two vocabulary words your ELs could not decode or define, then preteach them next time.",
       "lanes": [
         "Emerging",
+        "Progressing",
         "Admin"
-      ]
-    },
-    {
-      "title": "Racial Segregation Has Worsened in 20 States Over 30+ Years",
-      "url": "https://www.the74million.org/article/racial-segregation-has-worsened-in-20-states-over-30-years/",
-      "source": "The 74",
-      "date": "2026-12-14",
-      "take": "Stanford and UCLA researchers find racial segregation in schools rose in 20 states since 1991 and racial-economic segregation in 17. For Latino students the picture is worse: the high-poverty gap grew in 28 states. Segregated, high-poverty schools see more teacher turnover and lower expectations, conditions Mississippi's growing EL population often lands in.",
-      "try": "Pull your school's EL enrollment by feeder zone and check whether newcomers are clustered in the sections with the newest teachers.",
-      "lanes": [
-        "Admin",
-        "Challenge"
       ]
     }
   ]
