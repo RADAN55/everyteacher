@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T07:56+00:00",
+"updated": "2026-12-16T04:51+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -14,8 +14,8 @@
 },
 {
 "source": "Language Magazine",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
+"ok": true,
+"items": 10
 },
 {
 "source": "The Conversation — Education",
@@ -69,10 +69,46 @@
 }
 ],
 "counts": {
-"el": 142,
-"gen": 323
+"el": 140,
+"gen": 338
 },
 "items": [
+{
+"title": "More algebra, 256 specialty schools: Mamdani to unveil vision for NYC public schools",
+"link": "https://www.chalkbeat.org/newyork/2026/12/16/mamdani-nyc-schools-plan-expands-algebra-and-curriculum-mandates/",
+"source": "Chalkbeat",
+"date": "2026-12-16",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Ensuring more eighth graders take algebra. Transforming hundreds of elementary and middle schools with a special focus,",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Leaders linked to AI-powered Alpha School plan expansion using Trump-backed education tax credits",
+"link": "https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/",
+"source": "Chalkbeat",
+"date": "2026-12-16",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Individuals linked to a chain of private schools touting AI-powered learning are quietly forming a multistate network o",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Colorado’s early childhood chief to retire, setting stage for new department leadership",
+"link": "https://www.chalkbeat.org/colorado/2026/12/16/lisa-roy-early-childhood-department-chief-to-retire/",
+"source": "Chalkbeat",
+"date": "2026-12-16",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Lisa Roy, who’s led the Colorado Department of Early Childhood since it was created in 2022, will retire Jan. 12, the d",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Why this charter school network is still promoting college for all",
+"link": "https://www.chalkbeat.org/2026/12/15/uncommon-schools-college-for-all-philosophy/",
+"source": "Chalkbeat",
+"date": "2026-12-15",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. In a packed cafeteria in Newark, New Jersey, on a recent Wednesday morning, Mike Mann explained to some 200 high school",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "Whitmer urges patience with Michigan’s reading reforms",
 "link": "https://www.chalkbeat.org/detroit/2026/12/14/michigan-governor-gretchen-whitmer-says-stay-course-reading-reforms/",
@@ -110,6 +146,105 @@
 "ms": false
 },
 {
+"title": "Supreme Court Allows Laws in 2 States Requiring Ten Commandments in Public Schools",
+"link": "https://www.the74million.org/article/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools/",
+"source": "The 74",
+"date": "2026-12-15",
+"summary": "WASHINGTON (AP) — The Supreme Court on Monday left in place state laws requiring public schools to display the Ten Commandments in Texas and Louisiana, turning down appeals arguing that the laws violate the separation of church and state. Families in both states had challenged the classroom displays under the First Ame",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Shapiro embraces Trump-backed tax credit scholarship program, pledges support for public schools",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/15/shapiro-opts-pennsylvania-in-to-trump-backed-federal-tax-credit-scholarship/",
+"source": "Chalkbeat",
+"date": "2026-12-15",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Gov. Josh Shapiro announced Tuesday that Pennsylvania will opt into the federal tax credit scholarship program, adding ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Phone Bans Bring New Edtech Challenge for Administrators: What’s the Best Way to Enforce the Rules?",
+"link": "https://www.edsurge.com/news/phone-bans-bring-new-edtech-challenge-for-administrators-whats-the-best-way-to-enforce-the-rules",
+"source": "EdSurge",
+"date": "2026-12-15",
+"summary": "Geofencing apps, signal-blocking bags and smart lockers promise ease, but most schools rely on cheaper, tech-free solutions.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Philadelphia’s school funding uncertainty hangs over Mayor Cherelle Parker’s State of the City address",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/15/cherelle-parker-pledges-school-funding-fix-at-state-of-the-city-address/",
+"source": "Chalkbeat",
+"date": "2026-12-15",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name . Philadelphia Mayor Cherelle Parker said Tuesday that she is committed to solving the school district’s looming funding",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: With New Democratic Majorities, a New Chance to Defend Public Education",
+"link": "https://www.the74million.org/article/with-new-democratic-majorities-a-new-chance-to-defend-public-education/",
+"source": "The 74",
+"date": "2026-12-15",
+"summary": "Democrats will enter the 120th Congress in January with historic majorities in the House of Representatives and the Senate, offering them a new opportunity to challenge the Trump administration’s efforts to dismantle the U.S. Department of Education and weaken federal protections for public school students. Will they u",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Ohio District Tackles Evictions to Keep Students Housed and in School",
+"link": "https://www.the74million.org/article/ohio-district-tackles-evictions-to-keep-students-housed-and-in-school/",
+"source": "The 74",
+"date": "2026-12-15",
+"summary": "Stacy Worley was persistent. It took the Dayton Public Schools official at least four attempts to finally reach a mother who was facing eviction. When Worley said he worked for the school system, she thought he was calling about a problem with her child. “I explained that I was here to assist her, that Dayton […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Newark parents talk attendance, mental health, and disability services at school board roundtable",
+"link": "https://www.chalkbeat.org/newark/2026/12/15/school-board-hosts-parent-roundtable-in-north-ward/",
+"source": "Chalkbeat",
+"date": "2026-12-15",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Newark Board of Education hosted its second roundtable discussion Monday evening, giving parents the chance to lear",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Meet Chicago’s first fully elected school board: Join Chalkbeat for an in-person event on Jan. 12",
+"link": "https://www.chalkbeat.org/chicago/2026/12/15/meet-chicagos-new-school-board-event/",
+"source": "Chalkbeat",
+"date": "2026-12-15",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. After every election, the words of George Washington’s character in the musical “Hamilton” hum through my mind: “Winnin",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "IPS is closing schools to help eliminate a $20 million deficit. But how else will it cut costs?",
+"link": "https://www.chalkbeat.org/indiana/2026/12/15/ips-looks-to-charter-schools-to-trim-budget-deficit-after-school-closures/",
+"source": "Chalkbeat",
+"date": "2026-12-15",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Indianapolis Public Schools has decided which schools it will close next year . What’s less clear is what else district",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "How Missouri Is Spending $74 Million to Change the Way Children Learn to Read",
+"link": "https://www.the74million.org/article/how-missouri-is-spending-74-million-to-change-the-way-children-learn-to-read/",
+"source": "The 74",
+"date": "2026-12-15",
+"summary": "Missouri is investing nearly $74 million to change how children learn to read. The state is training thousands of teachers and expanding a classroom coaching model already in use in Phelps County schools. The effort, called Read, Lead, Exceed, draws on nearly $49 million from the federal Comprehensive Literacy State De",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Community Raises Concerns as LAUSD Prepares for School Closures, Consolidations",
+"link": "https://www.the74million.org/article/community-raises-concerns-as-lausd-prepares-for-school-closures-consolidations/",
+"source": "The 74",
+"date": "2026-12-15",
+"summary": "Rumblings of potential school closures and consolidations are spreading across the Los Angeles Unified School District — with some leaders seeking community input and parents voicing concerns about what a closure would mean for their children. One thing is becoming increasingly clear: school closures and consolidations",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Classroom Instruction Resources Of The Week",
 "link": "https://larryferlazzo.edublogs.org/2026/12/15/classroom-instruction-resources-of-the-week-565/",
 "source": "Larry Ferlazzo",
@@ -124,6 +259,24 @@
 "source": "Chalkbeat",
 "date": "2026-12-15",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Join Chalkbeat for our annual discussion of key education topics likely to surface during the 2027 Colorado General Ass",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Can San Antonio's New Schools Boss Turn Around the District By Year's End?",
+"link": "https://www.the74million.org/article/hail-mary-mission-for-texas-districts-new-boss-turn-schools-around-by-years-end/",
+"source": "The 74",
+"date": "2026-12-15",
+"summary": "Adrian Bustillos, newly appointed superintendent of the San Antonio Independent School District, was a third of the way through what he was calling a make-or-break school year when the blue tsunami swept Texas Rep. Gina Hinojosa to an unexpected victory in the governor’s election. Twelve weeks into the job, most new su",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "As Countdown to New Tax Credit Continues, Questions Remain",
+"link": "https://www.the74million.org/article/as-countdown-to-new-tax-credit-continues-questions-remain/",
+"source": "The 74",
+"date": "2026-12-15",
+"summary": "The new Federal Scholarship Tax Credit launches in just 16 days, but that didn’t stop supporters and opponents from spending the past two days urging government officials to make last-minute changes to the program. Representatives from the Treasury Department and the IRS listened quietly to roughly seven hours of testi",
 "bucket": "gen",
 "ms": false
 },
@@ -272,12 +425,30 @@
 "ms": false
 },
 {
+"title": "Jackson-Hinds libraries to maintain weekend hours after funding dispute with supervisors resolved",
+"link": "https://mississippitoday.org/2026/12/14/jackson-hinds-libraries-to-maintain-weekend-hours-after-funding-dispute-with-supervisors-resolved/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-14",
+"summary": "Jackson-Hinds Library officials say the supervisors were trying to \"intimidate and punish\" them by withholding payments. Supervisors said that was not true.",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
 "link": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
 "source": "The Hechinger Report",
 "date": "2026-12-14",
 "summary": "Over a decade ago I tried teaching high school algebra. I wasn’t very good at it. One of my many challenges was that my students were all over the map. Some deserved more challenging work with exponents; others needed to learn how to add fractions. I couldn’t figure out how to reach them all. The […] The post First maj",
 "bucket": "gen",
+"ms": false
+},
+{
+"title": "English-Only Head Start Proposal Dropped",
+"link": "https://languagemagazine.com/2026/12/13/english-only-head-start-proposal-dropped/?utm_source=rss&utm_medium=rss&utm_campaign=english-only-head-start-proposal-dropped",
+"source": "Language Magazine",
+"date": "2026-12-14",
+"summary": "Following more than 40,000 public comments, including intense criticism from early-childhood and Multilingual Learner education advocates, the U.S. Department of Health and Human Services (HHS) has abandoned its controversial August 2026 proposal that would have mandated English-only instruction across Head Start progr",
+"bucket": "el",
 "ms": false
 },
 {
@@ -4203,60 +4374,6 @@
 "summary": "The 2027 Rhodes scholars include a senior at Mississippi State University.",
 "bucket": "gen",
 "ms": true
-},
-{
-"title": "Research Studies Of The Week",
-"link": "https://larryferlazzo.edublogs.org/2026/11/15/research-studies-of-the-week-214/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-15",
-"summary": "I often write about research studies from various fields and how they can be applied to the classroom. I write individual posts about ones that I think are especially significant, and will continue to do so. However, so many studies are published that it’s hard to keep up. So I’ve started writing a “round-up” […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "New Mexico wanted free childcare for all. This is what's worked — and what hasn't",
-"link": "https://www.npr.org/2026/11/15/nx-s1-6040194/new-mexico-free-universal-childcare-families",
-"source": "NPR Education",
-"date": "2026-11-15",
-"summary": "A year ago in November, New Mexico became the first state to offer free childcare to every eligible family, regardless of income.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "How a class on climate change leaves students feeling ‘energized’",
-"link": "https://hechingerreport.org/how-a-class-on-climate-change-leaves-students-feeling-energized/",
-"source": "The Hechinger Report",
-"date": "2026-11-15",
-"summary": "Jeffrey Seidman holds a doctorate in philosophy. He spent much of his first two decades as a college professor helping students interpret texts by writers like Aristotle, Plato and Kant. And yet Seidman, of Vassar College, also teaches one of the most compelling classes on climate change I’ve come across. The course, C",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "A new generation of disability rights activists carry on Judy Heumann's legacy",
-"link": "https://www.npr.org/2026/11/15/nx-s1-6002935/being-heumann-new-generation-disability-rights",
-"source": "NPR Education",
-"date": "2026-11-15",
-"summary": "The film Being Heumann tells the lesser-known story of the mother of the disability rights movement. A new generation of activists share how they \"carry the torch\" today.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "A Look Back: Here Is How I’m TRYING to Create The Conditions Where My ELL Students Can Motivate Themselves (With A Little Encouragement)",
-"link": "https://larryferlazzo.edublogs.org/2026/11/15/a-look-back-here-is-how-im-trying-to-create-the-conditions-where-my-ell-students-can-motivate-themselves-with-a-little-encouragement-2/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-15",
-"summary": "For the next several months, each week I’ll be republishing posts from the past that I think readers might still find useful. This post first appeared in 2022. As regular readers know, I try – and write about – the many different strategies I use to try and help my students to motivate […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "2026’s Best Posts From This Blog – Part Two",
-"link": "https://larryferlazzo.edublogs.org/2026/11/15/2026s-best-posts-from-this-blog-part-two/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-15",
-"summary": "As usual, I’m kicking-off my end-of-year “Best” lists with my choices for the best posts from this blog so far from the past several months.. There are many more “Best” lists to come over the next two months. You can see my picks for the best over the past nineteen years here, and you can […]",
-"bucket": "el",
-"ms": false
 }
 ]
 }
