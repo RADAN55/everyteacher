@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T04:51+00:00",
+"updated": "2026-12-16T20:01+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -20,7 +20,7 @@
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 11
+"items": 12
 },
 {
 "source": "Cult of Pedagogy",
@@ -69,16 +69,133 @@
 }
 ],
 "counts": {
-"el": 140,
-"gen": 338
+"el": 144,
+"gen": 353
 },
 "items": [
 {
-"title": "More algebra, 256 specialty schools: Mamdani to unveil vision for NYC public schools",
+"title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+"link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+"source": "EdSurge",
+"date": "2026-12-16",
+"summary": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Turning back the clock on screens in school",
+"link": "https://hechingerreport.org/turning-back-the-clock-on-screens-in-school/",
+"source": "The Hechinger Report",
+"date": "2026-12-16",
+"summary": "EIGHTY FOUR, Penn. — For years, the educators in western Pennsylvania’s Canon-McMillan school district embraced educational technology as it rolled out in schools. They distributed Chromebooks to students across grade levels and encouraged other districts to do the same. In 2017, the district became the first in the st",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Toxic Mold, Leaking Roofs: California Voters Reject Funding for School Repairs",
+"link": "https://www.the74million.org/article/toxic-mold-leaking-roofs-california-voters-reject-funding-for-school-repairs/",
+"source": "The 74",
+"date": "2026-12-16",
+"summary": "In August, the temperature in Visalia, California, routinely tops 100 degrees, so the school district tests air conditioning before students arrive. This year one unit at Redwood High didn’t work, but it wasn’t an easy fix. The unit was so old that a replacement had to be shipped from the East Coast and then modified [",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "This Week’s “Round-Up” Of Useful Posts & Articles On Ed Policy Issues",
+"link": "https://larryferlazzo.edublogs.org/2026/12/16/this-weeks-round-up-of-useful-posts-articles-on-ed-policy-issues-535/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-16",
+"summary": "Here are some recent useful posts and articles on educational policy issues (You might also be interested in seeing all my “Best” lists related to education policy here): to aid evidence-based policymaking, when researchers put out a press release about findings, it must include a photo of them proudly holding a fish c",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The Jealousy List: 21 Education Stories We Admired Most in 2026",
+"link": "https://www.the74million.org/article/the-jealousy-list-21-stories-we-admired-most-in-2026/",
+"source": "The 74",
+"date": "2026-12-16",
+"summary": "While the media industry faced intense scrutiny and outside pressures in 2026, it did not stop our colleagues at other news outlets from producing a host of groundbreaking stories, interactives and videos. So, per our annual tradition, the team at The 74 has compiled a list of the most memorable and moving education co",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "The Best Social Studies Websites Of 2026 – Part Two",
+"link": "https://larryferlazzo.edublogs.org/2026/12/16/the-best-social-studies-websites-of-2026-part-two/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-16",
+"summary": "I’m continuing with my end-of-year “Best” list posts… You can see all previous Social Studies lists here. Here picks for the second half of the year: The Best Resources For Teaching About Elections The Best Resources For Teaching Social Studies To English Language Learners The NY Times has published an interactive call",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Supes From Colorado, Connecticut, Missouri & Ohio Are Finalists for Nat’l Award",
+"link": "https://www.the74million.org/article/supes-from-colorado-connecticut-missouri-ohio-are-finalists-for-natl-award/",
+"source": "The 74",
+"date": "2026-12-16",
+"summary": "Four district leaders, from Colorado, Connecticut, Missouri and Ohio, have been named finalists for National Superintendent of the Year. AASA-The School Superintendents Association will announce the winner in February at its conference in Atlanta. “These extraordinary leaders embody the transformative power of public e",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Spanberger Proposes $13.5M for Continuous Background Checks on Virginia School Staff",
+"link": "https://www.the74million.org/article/spanberger-proposes-13-5m-for-continuous-background-checks-on-virginia-school-staff/",
+"source": "The 74",
+"date": "2026-12-16",
+"summary": "Gov. Abigail Spanberger is proposing nearly $13.5 million in this year’s state budget to continuously monitor the criminal histories of all K-12 public school employees as part of a package to strengthen school background checks and student safety, the governor’s office announced Monday. This comes after three school d",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Sentences Of The Week",
+"link": "https://larryferlazzo.edublogs.org/2026/12/16/sentences-of-the-week-49/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-16",
+"summary": "I thought readers might, or might not, find this new regular post useful. Each week, I highlight several sentences, with links to their sources, that I find interesting/concerning/useful. And they may, or may not, be directly connected to education. I may also include my own comments or related links. This regular post",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Report: $2 billion required to meet childcare needs for Detroit kids under 5",
+"link": "https://www.chalkbeat.org/detroit/2026/12/16/detroit-early-childcare-struggles-to-meet-needs-of-kids/",
+"source": "Chalkbeat",
+"date": "2026-12-16",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. On a recent Thursday at the Beatrice Early Childhood Center it was calm and quiet. In one classroom, a teacher was read",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: The Blue Wave Election That Left the Teachers Unions Behind",
+"link": "https://www.the74million.org/article/the-blue-wave-election-that-left-the-teachers-unions-behind/",
+"source": "The 74",
+"date": "2026-12-16",
+"summary": "There’s no doubt about it: Democrats had a banner night in November. They turned Texas blue and scored impressive victories from Maine to Mississippi. They even prevailed when backing candidates aligned with the Democratic Socialists of America. And yet, one of the party’s most formidable powerbrokers had a rough night",
+"bucket": "gen",
+"ms": true
+},
+{
+"title": "New Research Reveals What It Really Takes to Reach Students and Families",
+"link": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
+"source": "EdSurge",
+"date": "2026-12-16",
+"summary": "Two conversations about the latest education research and the difference between sending something and making a real connection.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "More algebra, 256 special programs: Mamdani to unveil vision for NYC public schools",
 "link": "https://www.chalkbeat.org/newyork/2026/12/16/mamdani-nyc-schools-plan-expands-algebra-and-curriculum-mandates/",
 "source": "Chalkbeat",
 "date": "2026-12-16",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Ensuring more eighth graders take algebra. Transforming hundreds of elementary and middle schools with a special focus,",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "More Algebra, 256 Special Programs: Mamdani to Unveil Vision for NYC Schools",
+"link": "https://www.the74million.org/article/more-algebra-256-special-programs-mamdani-to-unveil-vision-for-nyc-schools/",
+"source": "The 74",
+"date": "2026-12-16",
+"summary": "Ensuring more eighth graders take algebra. Transforming hundreds of elementary and middle schools with a special focus, such as STEM or arts. Requiring more schools to use reading curriculums where students read whole books. Nearly a year into his tenure, New York City Mayor Zohran Mamdani will announce on Wednesday hi",
 "bucket": "gen",
 "ms": false
 },
@@ -88,6 +205,51 @@
 "source": "Chalkbeat",
 "date": "2026-12-16",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Individuals linked to a chain of private schools touting AI-powered learning are quietly forming a multistate network o",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Last year, xAI promised to upgrade 4 Memphis schools. Major repairs remain unfinished.",
+"link": "https://www.chalkbeat.org/tennessee/2026/12/16/elon-musks-xai-never-finished-promised-upgrades-to-memphis-schools/",
+"source": "Chalkbeat",
+"date": "2026-12-16",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Elon Musk’s technology company xAI did not follow through on all of its plans to fund major building upgrades at four s",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Jingle all the way to school? When it comes to Christmas and other holidays, schools walk a fine line",
+"link": "https://theconversation.com/jingle-all-the-way-to-school-when-it-comes-to-christmas-and-other-holidays-schools-walk-a-fine-line-299172",
+"source": "The Conversation — Education",
+"date": "2026-12-16",
+"summary": "Public schools cannot promote or discourage religious beliefs or lead religious observances. But it gets murkier when it comes to activities outside of the formal curriculum.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Invisible AI, Visible Learning",
+"link": "https://languagemagazine.com/2026/12/16/invisible-ai-visible-learning/?utm_source=rss&utm_medium=rss&utm_campaign=invisible-ai-visible-learning",
+"source": "Language Magazine",
+"date": "2026-12-16",
+"summary": "Sara Davila suggests best practices for teachers and students to make the most of embedded AI The post Invisible AI, Visible Learning appeared first on Language Magazine .",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features",
+"link": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
+"source": "Chalkbeat",
+"date": "2026-12-16",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Under pressure from the federal government, Google on Wednesday announced it will allow schools and students to use sea",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
+"link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+"source": "EdSurge",
+"date": "2026-12-16",
+"summary": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on children' ...",
 "bucket": "gen",
 "ms": false
 },
@@ -117,6 +279,15 @@
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Gov. Gretchen Whitmer is urging Michigan to stay the course on literacy as she leaves office. She said getting the stat",
 "bucket": "gen",
 "ms": false
+},
+{
+"title": "Veteran civil rights activist Jan Hillegas remembered for lifelong fight for equality",
+"link": "https://mississippitoday.org/2026/12/15/jan-hillegas-civil-rights-dies-mississippi/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-15",
+"summary": "Originally from New York, Jan Hillegas came to Mississippi in 1963 to advocate for civil rights and would come to stay, never ceasing her fight for social justice and equality.",
+"bucket": "gen",
+"ms": true
 },
 {
 "title": "These Are My Three (& More) “Must-Follow” Recommendations For Educators",
