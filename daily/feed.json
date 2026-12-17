@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T20:01+00:00",
+"updated": "2026-12-17T16:54+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -40,7 +40,7 @@
 {
 "source": "KQED MindShift",
 "ok": true,
-"items": 7
+"items": 5
 },
 {
 "source": "NPR Education",
@@ -69,10 +69,118 @@
 }
 ],
 "counts": {
-"el": 144,
-"gen": 353
+"el": 146,
+"gen": 347
 },
 "items": [
+{
+"title": "To help more students graduate, Philadelphia focuses on high school’s ‘forgotten year’",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/17/network-helping-freshman-stay-on-track-to-graduate-expands-to-10th-grade/",
+"source": "Chalkbeat",
+"date": "2026-12-17",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Over plates of ropa vieja and tres leches cake, a group of educators huddled in the West Philadelphia High School libra",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "To Tell How Good Schools Are, States Must Give Clear Targets, Not Just Rankings",
+"link": "https://www.the74million.org/article/to-tell-how-good-schools-are-states-must-give-clear-targets-not-just-rankings/",
+"source": "The 74",
+"date": "2026-12-17",
+"summary": "There’s a time and a place for competitions and rankings. In sports, there can be only one Super Bowl winner. In the business world, companies compete for customers. But education is not a competition. Society should want all young people to learn to the best of their abilities. In a 2012 study, economists Eric Hanushe",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "The next great teachers may already be in the classroom – how Colorado is cultivating future instructors",
+"link": "https://theconversation.com/the-next-great-teachers-may-already-be-in-the-classroom-how-colorado-is-cultivating-future-instructors-282220",
+"source": "The Conversation — Education",
+"date": "2026-12-17",
+"summary": "Pathways that make becoming a teacher more accessible may be part of the solution to Colorado’s teacher shortage.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "The Wright Brothers Flew Their First Plane On This Day in 1903 – Here Are Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/17/the-wright-brothers-flew-their-first-plane-on-this-day-in-1903-here-are-teaching-learning-resources-2/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-17",
+"summary": "Today’s the anniversary of the Wright brothers first successful flight. You might be interested in The Best Resources For Learning About Flight.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The Trump administration promised to fix the student loan system. Borrowers say it’s getting worse",
+"link": "https://hechingerreport.org/the-trump-administration-promised-to-fix-the-student-loan-system-borrowers-say-its-getting-worse/",
+"source": "The Hechinger Report",
+"date": "2026-12-17",
+"summary": "A teacher in Ohio said she made $3,000 in payments that her loan servicer now can’t find. A mental health advocate in Michigan said five student loan payments she made were never registered and she’s been waiting 18 months for a promised refund. A Massachusetts teacher said $5,000 was taken out of his bank account […] ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Texas Voucher Program Helped Microschools Grow. Their Future Is ‘Up in the Air’",
+"link": "https://www.the74million.org/article/texas-voucher-program-helped-microschools-grow-their-future-is-up-in-the-air/",
+"source": "The 74",
+"date": "2026-12-17",
+"summary": "On Nov. 2, Reach Capital, an investment firm that backs education ventures, posted an article from one of its partners about the opportunities ahead for microschools — small learning programs that have seen a big boost from state-funded school choice programs. The choice movement is at an “inflection point,” Jomayra He",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Over 100 Of My Videos About Instruction",
+"link": "https://larryferlazzo.edublogs.org/2026/12/17/over-100-of-my-videos-about-instruction-7/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-17",
+"summary": "I’ve made many videos over the years, including quite a few animated ones with Education Week on differentiated instruction, learning transfer, and student motivation. You can see thirty of them all here. I’ve also made about more on TikTok, which you can see here. I’ve begun uploading those TikTok videos to my YouTube",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Opinion: 4 Ways to Make Sure the New Tax Credit Scholarships Help the Neediest Students",
+"link": "https://www.the74million.org/article/4-ways-to-make-sure-the-new-tax-credit-scholarships-help-the-neediest-students/",
+"source": "The 74",
+"date": "2026-12-17",
+"summary": "The Federal Scholarship Tax Credit, allowing individuals to redirect up to $1,700 in federal taxes to scholarship-granting organizations serving K-12 students, launches Jan. 1. The Department of the Treasury projects taxpayers will contribute an annual $26 billion to the program by 2030. If correct, the program will be",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "I Really Like The “Voices Of Democracy” From The US Oratory Project – It Has Good Lessons About Great Speeches",
+"link": "https://larryferlazzo.edublogs.org/2026/12/17/i-really-like-the-voices-of-democracy-from-the-us-oratory-project-it-has-good-lessons-about-great-speeches/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-17",
+"summary": "The Voices Of Democracy site highlights great speeches from throughout U.S. History, and many of them are accompanied by lesson plans. I particularly liked the ones I saw in the Civil Rights category. I’m adding it to: The Best Websites For Teaching & Learning About U.S. History The Best Resources For Helping Teach Abo",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Corporations Support Decade of Indigenous Languages",
+"link": "https://languagemagazine.com/2026/12/17/corporations-support-decade-of-indigenous-languages/?utm_source=rss&utm_medium=rss&utm_campaign=corporations-support-decade-of-indigenous-languages",
+"source": "Language Magazine",
+"date": "2026-12-17",
+"summary": "UNESCO, Motorola, and the Lenovo Foundation have renewed their collaboration within the framework of the International Decade of Indigenous Languages (IDIL 2022–2032), reaffirming a shared commitment to the preservation, revitalization, and promotion of Indigenous languages, including in the digital ecosystem. With up ",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Big promises, lingering questions: What to know about Mamdani’s $60M NYC schools plan",
+"link": "https://www.chalkbeat.org/newyork/2026/12/17/mamdani-nyc-schools-plan-raises-3-key-questions/",
+"source": "Chalkbeat",
+"date": "2026-12-17",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Mayor Zohran Mamdani and schools Chancellor Kamar Samuels vowed the education agenda they unveiled Wednesday would lead",
+"bucket": "el",
+"ms": true
+},
+{
+"title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
+"link": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
+"source": "EdSurge",
+"date": "2026-12-17",
+"summary": "Assignments that stretch student thinking must change at the pace of technology.",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
 "link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
@@ -236,6 +344,15 @@
 "ms": false
 },
 {
+"title": "Google to Pay $1 Billion, Let Parents and Schools Turn Off AI in Search",
+"link": "https://www.the74million.org/article/google-to-pay-1-billion-let-parents-and-schools-turn-off-ai-in-search/",
+"source": "The 74",
+"date": "2026-12-16",
+"summary": "Google will pay a record $1 billion to settle charges lodged by the Federal Trade Commission that it turned on its AI-powered search services by default without clearly notifying parents — despite promises that parents could control their children’s access. The search giant also said on Wednesday that it would give sch",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features",
 "link": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
 "source": "Chalkbeat",
@@ -249,7 +366,7 @@
 "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
 "source": "EdSurge",
 "date": "2026-12-16",
-"summary": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on children' ...",
+"summary": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
 "bucket": "gen",
 "ms": false
 },
@@ -261,6 +378,33 @@
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Lisa Roy, who’s led the Colorado Department of Early Childhood since it was created in 2022, will retire Jan. 12, the d",
 "bucket": "gen",
 "ms": false
+},
+{
+"title": "Colorado plans to create a new Department of Higher Education and Workforce Development",
+"link": "https://www.chalkbeat.org/colorado/2026/12/16/colorado-plans-to-create-higher-education-workforce-development-department/",
+"source": "Chalkbeat",
+"date": "2026-12-16",
+"summary": "Colorado has received national attention for its workforce training efforts, but the system it uses to prop up these efforts is a complicated tangle. This means higher education, adult education, apprenticeship, workforce development, and other state divisions operate separately from each other with different metrics b",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Chicago doubles down on a tool to measure classroom rigor",
+"link": "https://www.chalkbeat.org/chicago/2026/12/16/chicago-public-schools-uses-rigor-walk-for-student-led-learning/",
+"source": "Chalkbeat",
+"date": "2026-12-16",
+"summary": "Data analysis by Thomas Wilburn Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Huddled around a cluttered desk in math class, Michele Adams and four classmates were g",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "AI is here. Are Mississippi teachers and students ready?",
+"link": "https://mississippitoday.org/2026/12/16/ai-mississippi-k12-teachers/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-16",
+"summary": "The use of artificial intelligence in Mississippi K-12 classrooms has raised difficult questions about privacy, academic honesty and the line between innovation and irresponsibility.",
+"bucket": "gen",
+"ms": true
 },
 {
 "title": "Why this charter school network is still promoting college for all",
@@ -4365,186 +4509,6 @@
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. School cell phone bans are overwhelmingly popular with teachers, and many school administrators say that getting kids o",
 "bucket": "gen",
 "ms": false
-},
-{
-"title": "“Reverse Pictionary” Would Be A Fun Game To Play With Intermediate ELLs",
-"link": "https://larryferlazzo.edublogs.org/2026/11/16/reverse-pictionary-would-be-a-fun-game-to-play-with-intermediate-ells/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-16",
-"summary": "Just about every ELL teacher on the planet has had their students play Pictionary at some point in class. It’s a great opportunity to practice language. I’ve borrowed several games from late night host Jimmy Fallon for the classroom, and he recently played another one with classroom potential – called “Reverse Pictiona",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "World Toilet Day Is On Nov. 19th – Here Are Teaching & Learning Resources",
-"link": "https://larryferlazzo.edublogs.org/2026/11/16/world-toilet-day-is-on-nov-19th-here-are-teaching-learning-resources-8/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-16",
-"summary": "Nov. 19th is World Toilet Day, organized by the U.N. to bring attention to the need for public sanitation in developing countries. You might be interested in The Best Resources For Learning About World Toilet Day & The Issue Of Public Sanitation In The Third World.",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Who Cares for America’s Young Children? A Massive National Survey Has Answers",
-"link": "https://www.the74million.org/zero2eight/who-cares-for-americas-young-children-a-massive-national-survey-has-answers/",
-"source": "The 74",
-"date": "2026-11-16",
-"summary": "Across the United States, a majority of babies and young children regularly participate in some form of early care and education. Just over half of children from birth to age 3 and more than two-thirds of children ages 3 to 5 — around 12.8 million children total — are cared for by someone other than […]",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Una cuidadora infantil reclama cambios en las políticas migratorias de Estados Unidos",
-"link": "https://www.the74million.org/zero2eight/una-cuidadora-infantil-reclama-cambios-en-las-politicas-migratorias-de-estados-unidos/",
-"source": "The 74",
-"date": "2026-11-16",
-"summary": "Click here to read in English. En mayo pasado, Yanet Martínez caminaba hacia la parada del autobús para recoger a dos de sus nietos en la escuela cuando vio a agentes federales de inmigración deteniendo a personas cerca de MacArthur Park, en Los Ángeles. Un autobús se convirtió en su vía de escape. “No sé […]",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Trump administration launches probe into alleged antisemitism in Philadelphia schools",
-"link": "https://www.chalkbeat.org/philadelphia/2026/11/16/trump-administration-probes-alleged-antisemitism-in-school-district/",
-"source": "Chalkbeat",
-"date": "2026-11-16",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Philadelphia’s school district is under scrutiny from the Trump administration for alleged antisemitism. But district o",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Supreme Court Rejects Funding Cuts Related to DEI",
-"link": "https://languagemagazine.com/2026/11/16/supreme-court-rejects-funding-cuts-related-to-dei/?utm_source=rss&utm_medium=rss&utm_campaign=supreme-court-rejects-funding-cuts-related-to-dei",
-"source": "Language Magazine",
-"date": "2026-11-16",
-"summary": "The US Supreme Court on November 16 declined to hear the Trump administration’s appeal of a lower court ruling that blocked it from canceling research grants to University of California scientists over diversity, equity, and inclusion (DEI) concerns. The justices issued a one-line order with no explanation, and no diss",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "States step up their role picking winners among college majors and training programs",
-"link": "https://hechingerreport.org/proof-points-states-priority-fields/",
-"source": "The Hechinger Report",
-"date": "2026-11-16",
-"summary": "For years, higher education policy has focused on getting more Americans into college and helping more of them graduate. Now the emphasis has shifted to another question: What are students and the general public getting out of these degrees? Colleges are being pressed to show that their graduates find good jobs and ear",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "States Step Up Their Role Picking Winners Among College Majors and Training Programs",
-"link": "https://ww2.kqed.org/mindshift/2026/11/16/states-step-up-their-role-picking-winners-among-college-majors-and-training-programs/",
-"source": "KQED MindShift",
-"date": "2026-11-16",
-"summary": "A new 50-state report describes how states prioritize funding for particular fields of study.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Parents of Students With Disabilities Fear Losing Texas’ “Life-Changing” School Vouchers",
-"link": "https://www.the74million.org/article/parents-of-students-with-disabilities-fear-losing-texas-life-changing-school-vouchers/",
-"source": "The 74",
-"date": "2026-11-16",
-"summary": "For about two months, Kelci Jagge tried to send her adopted son to a public school in San Antonio. But Ruslan, who has cerebral palsy and a seizure disorder, could never make it through a single full day of class in East Central ISD. “He’s profoundly disabled,” Jagge said. “He’s nonverbal, non-ambulatory and G-tube fed",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Opinion: D.C. Schools Lead the Country in Academic Recovery. Here’s How",
-"link": "https://www.the74million.org/article/d-c-schools-lead-the-country-in-academic-recovery-heres-how/",
-"source": "The 74",
-"date": "2026-11-16",
-"summary": "Washington, D.C., is considered one of the fastest improving urban school districts in the country and leads all states in post-pandemic academic recovery for both math and reading. For those of us who live and work in the nation’s capital, this is not a shock. Our city leadership and schools — which are half D.C. […]",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "New Mexico wanted free childcare for all. There's just one drawback",
-"link": "https://www.npr.org/2026/11/16/nx-s1-5819524/new-mexico-wanted-free-childcare-for-all-theres-just-one-drawback",
-"source": "NPR Education",
-"date": "2026-11-16",
-"summary": "About a year ago, New Mexico became the first state to offer free childcare to every eligible family, regardless of income. One catch: The state doesn't have the capacity to meet the demand.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "NYC public school enrollment drops by 23,000 students, raising tough questions over budgets and closures",
-"link": "https://www.chalkbeat.org/newyork/2026/11/16/nyc-2026-27-public-school-student-enrollment-drop-pressures-budget-closures/",
-"source": "Chalkbeat",
-"date": "2026-11-16",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. New York City’s public schools lost about 23,000 students, or nearly 3%, from the year before, according to preliminary",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "NPR's Student Podcast Challenge is back for 2027",
-"link": "https://www.npr.org/2026/11/16/nx-s1-6028826/student-podcast-challenge-2027-information-deadline",
-"source": "NPR Education",
-"date": "2026-11-16",
-"summary": "The annual audio competition for grades four through 12 returns in January. Now in its ninth year, the contest has involved more than 90,000 students around the country.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "It’s “Geography Awareness Week” – Here Are Tons Of Teaching & Learning Resources",
-"link": "https://larryferlazzo.edublogs.org/2026/11/16/its-geography-awareness-week-here-are-tons-of-teaching-learning-resources-7/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-16",
-"summary": "It’s Geography Awareness Week: Each year more than 100,000 Americans actively participate in Geography Awareness Week. Established by presidential proclamation more than 25 years ago, this annual public awareness program encourages citizens young and old to think and learn about the significance of place and how we aff",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "IPS board to discuss school closures on Tuesday",
-"link": "https://www.chalkbeat.org/indiana/2026/11/16/ips-board-to-discuss-school-closures-at-meeting/",
-"source": "Chalkbeat",
-"date": "2026-11-16",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Indianapolis Public Schools board will discuss “school consolidation” on Tuesday, a sign that district officials ar",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "For Special Education Teachers, “Everydayness Is the Enemy”",
-"link": "https://www.edsurge.com/news/for-special-education-teachers-everydayness-is-the-enemy",
-"source": "EdSurge",
-"date": "2026-11-16",
-"summary": "Routine provides structure, but missing the student behind it stops growth. Here’s how special educators can break the cycle.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Chicago Public Schools overtime spending surged to $150 million. Watchdog flags oversight gaps.",
-"link": "https://www.chalkbeat.org/chicago/2026/11/16/chicago-public-schools-watchdog-flags-overtime-pay/",
-"source": "Chalkbeat",
-"date": "2026-11-16",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Extra pay for Chicago Public Schools employees nearly tripled during the pandemic, reaching $150 million in 2024, accor",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Blue-State Voters Support Trans Sports Limits, but Officials Push Back",
-"link": "https://www.the74million.org/article/voters-adopted-transgender-sports-restrictions-in-blue-states-officials-are-pushing-back/",
-"source": "The 74",
-"date": "2026-11-16",
-"summary": "Activists who want to keep transgender athletes out of girls’ sports think they now have a playbook that works in Democratic states: Put the issue on the ballot. Even amid an overwhelming blue wave on Nov. 3, voters in four states chose to restrict transgender rights in youth athletics. Two of those states — Washington",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "A Childcare Provider Urges Changes to America’s Immigration Policies",
-"link": "https://www.the74million.org/zero2eight/a-childcare-provider-urges-changes-to-americas-immigration-policies/",
-"source": "The 74",
-"date": "2026-11-16",
-"summary": "This story originally appeared in palabra. Clic aquí para leer en español. This past May, Yanet Martínez was making her usual walk to the bus stop to pick up two of her grandchildren from school when she witnessed federal immigration officers detaining people near MacArthur Park in Los Angeles. That day, the bus was he",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "32 Americans named as Rhodes scholars have variety of interests, from space junk to art history",
-"link": "https://mississippitoday.org/2026/11/16/32-americans-named-as-rhodes-scholars-have-variety-of-interests-from-space-junk-to-art-history/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-16",
-"summary": "The 2027 Rhodes scholars include a senior at Mississippi State University.",
-"bucket": "gen",
-"ms": true
 }
 ]
 }
