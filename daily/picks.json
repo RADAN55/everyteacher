@@ -1,25 +1,13 @@
 {
-  "updated": "2026-12-16T11:25:59Z",
+  "updated": "2026-12-17T11:27:02Z",
   "picks": [
     {
-      "title": "English-Only Head Start Proposal Dropped",
-      "url": "https://languagemagazine.com/2026/12/13/english-only-head-start-proposal-dropped/",
-      "source": "Language Magazine",
-      "date": "2026-12-13",
-      "take": "HHS's final Head Start rule drops the August plan to require English-only instruction after more than 40,000 public comments, so programs can keep supporting dual-language learners in their home language. The same rule ends federal class-size and ratio limits, and a separate proposal would add immigration-status checks for families. Mississippi's future newcomers start in these classrooms.",
-      "try": "Ask your feeder Head Start or pre-K which home languages they serve, so your newcomer intake form matches what families already told them.",
-      "lanes": [
-        "Newcomer",
-        "Admin"
-      ]
-    },
-    {
-      "title": "Should Schools Retain 3rd Graders Who Are Behind in Math? One State Is Trying It",
-      "url": "https://www.edweek.org/teaching-learning/should-schools-retain-3rd-graders-who-are-behind-in-math-one-state-is-trying-it/2026/12",
-      "source": "Education Week",
-      "date": "2026-12-14",
-      "take": "West Virginia becomes the first state to hold back third graders for low math scores, starting this spring, with an exemption for ELs with under three years of instruction. Mississippi's reading gate carries the same kind of exemption, and the piece shows how retention policies lean on test scores that measure English before they measure math.",
-      "try": "Check which of your ELs sit near a promotion or course-placement cutoff and whether their scores were earned with the accommodations they are entitled to.",
+      "title": "Turning back the clock on screens in school",
+      "url": "https://hechingerreport.org/turning-back-the-clock-on-screens-in-school/",
+      "source": "The Hechinger Report",
+      "date": "2026-12-16",
+      "take": "A Pennsylvania district pulled Chromebooks from K-2, dropped computer-based reading and math programs, and capped screen time in upper grades. It reports far fewer students needing reading intervention, though the numbers are self-reported. For EL classrooms the point is the task, not the device: paper, talk and handwriting still carry language growth.",
+      "try": "Run one text this week on paper with a partner-talk routine instead of a screen program, and note which students speak more.",
       "lanes": [
         "Emerging",
         "Progressing",
@@ -27,15 +15,26 @@
       ]
     },
     {
-      "title": "How Missouri Is Spending $74 Million to Change the Way Children Learn to Read",
-      "url": "https://www.the74million.org/article/how-missouri-is-spending-74-million-to-change-the-way-children-learn-to-read/",
-      "source": "The 74 (Missouri Independent)",
-      "date": "2026-12-15",
-      "take": "Missouri has trained nearly 15,000 teachers in evidence-based reading and is pairing LETRS and ASPIRE with in-classroom coaching across about 70 schools, pre-K through high school. The state runs its own trainers to cut costs. Secondary coaching is the part Mississippi's model rarely reaches, and the article never mentions English learners.",
-      "try": "Ask your literacy coach to watch one content lesson and name the two vocabulary words your ELs could not decode or define, then preteach them next time.",
+      "title": "Google will let schools turn off AI search features as part of $1 billion FTC settlement",
+      "url": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
+      "source": "Chalkbeat",
+      "date": "2026-12-16",
+      "take": "Google will pay $1 billion to settle FTC claims over its Gemini chatbot and children, and will let schools run Search without AI Overviews, with controls by grade level. In Mississippi that choice now sits with district tech leads, and it shapes how ELs who lean on search and translation tools do classwork.",
+      "try": "Ask your tech director whether AI Overviews will stay on for student accounts, and plan how newcomers will look things up either way.",
+      "lanes": [
+        "Challenge",
+        "Admin"
+      ]
+    },
+    {
+      "title": "Texas A&M Researchers Expand Educator Training to Support English Learners",
+      "url": "https://education.tamu.edu/news/educator-training-for-english-learners",
+      "source": "Texas A&M College of Education and Human Development",
+      "date": "2026-12-11",
+      "take": "Texas A&M won a five-year, $5 million federal grant, Project LITE, to prepare about 1,000 in-service and 100 preservice teachers for EL certification, with virtual professional development open to roughly 4,500 educators nationwide. With most teachers reporting little EL training, free virtual modules are one route Mississippi content teachers can use.",
+      "try": "Email the Project LITE team to ask how out-of-state teachers can join the virtual modules or learning communities.",
       "lanes": [
         "Emerging",
-        "Progressing",
         "Admin"
       ]
     }
