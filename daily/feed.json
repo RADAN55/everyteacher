@@ -1,11 +1,11 @@
 {
-"updated": "2026-12-17T16:54+00:00",
+"updated": "2026-12-18T16:29+00:00",
 "keep_days": 30,
 "sources": [
 {
 "source": "Colorín Colorado",
 "ok": true,
-"items": 3
+"items": 4
 },
 {
 "source": "Larry Ferlazzo",
@@ -20,7 +20,7 @@
 {
 "source": "The Conversation — Education",
 "ok": true,
-"items": 12
+"items": 13
 },
 {
 "source": "Cult of Pedagogy",
@@ -40,7 +40,7 @@
 {
 "source": "KQED MindShift",
 "ok": true,
-"items": 5
+"items": 6
 },
 {
 "source": "NPR Education",
@@ -69,10 +69,163 @@
 }
 ],
 "counts": {
-"el": 146,
+"el": 147,
 "gen": 347
 },
 "items": [
+{
+"title": "This Week’s Free & Useful Artificial Intelligence Tools For The Classroom",
+"link": "https://larryferlazzo.edublogs.org/2026/12/18/this-weeks-free-useful-artificial-intelligence-tools-for-the-classroom-176/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-18",
+"summary": "At least, for now, I’m going to make this a weekly feature which will highlight additions to THE BEST NEW – & FREE – ARTIFICIAL INTELLIGENCE TOOLS THAT COULD BE USED IN THE CLASSROOM: Murrow is a Chatbot designed to support writing like a journalist. I learned about it in this Edutopia article. I’m […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+"link": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+"source": "EdSurge",
+"date": "2026-12-18",
+"summary": "",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Tennessee public school enrollment drops to decade low as school choice options surge",
+"link": "https://www.chalkbeat.org/tennessee/2026/12/18/tennessee-public-school-enrollment-hits-decade-low/",
+"source": "Chalkbeat",
+"date": "2026-12-18",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Tennessee public school enrollment dropped by nearly 15,000 students last school year, falling to its lowest total in m",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Reading First was called flawed, upending literacy education. Turns out, it works",
+"link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+"source": "NPR Education",
+"date": "2026-12-18",
+"summary": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Polis OK’s 35 Colorado organizations for federal education tax credit donations",
+"link": "https://www.chalkbeat.org/colorado/2026/12/18/colorado-governor-jared-polis-releases-tax-credit-scholarship-granting-list/",
+"source": "Chalkbeat",
+"date": "2026-12-18",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Gov. Jared Polis released Thursday an initial list of 35 Colorado scholarship-granting organizations he has OK’d to par",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit",
+"link": "https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/",
+"source": "The 74",
+"date": "2026-12-18",
+"summary": "Nothing gets students to start thinking differently about the importance of regular attendance quite like $100, apparently. That’s the amount Detroit Public Schools Community District awarded to high school students for each week of perfect attendance during a 10-week stretch between the months of January and March. Th",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Ohio Childcare Advocates Optimistic About Funding, Priorities in New Year",
+"link": "https://www.the74million.org/zero2eight/ohio-childcare-advocates-optimistic-about-funding-priorities-in-new-year/",
+"source": "The 74",
+"date": "2026-12-18",
+"summary": "Childcare advocates with Groundwork Ohio have laid out their plans to push for more state investment in the new year, and expressed optimism in collaborating with a new governor and other state leaders. Groundwork Ohio published a report of the biggest goals for the next two years, the term of the next General Assembly",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Mamdani to cut budgets at more than 900 NYC schools as enrollment declines",
+"link": "https://www.chalkbeat.org/newyork/2026/12/18/mamdani-cuts-nyc-school-budgets-as-enrollment-declines/",
+"source": "Chalkbeat",
+"date": "2026-12-18",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. More than 900 New York City public schools that enrolled fewer students than expected this fall will see their budgets ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Infographic: “Visualizing Global Wealth Inequality in 2025”",
+"link": "https://larryferlazzo.edublogs.org/2026/12/18/infographic-visualizing-global-wealth-inequality-in-2025/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-18",
+"summary": "I’m adding this infographic from Visual Capitalist to The Best Resources About Wealth & Income Inequality.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "How Intersession Breaks Can Make Space for Project-Based Learning",
+"link": "https://ww2.kqed.org/mindshift/2026/12/18/how-intersession-breaks-can-make-space-for-project-based-learning/",
+"source": "KQED MindShift",
+"date": "2026-12-18",
+"summary": "Pausing academics for several days during the school year creates opportunities for hands-on learning that goes deeper.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "From Teddy Bears to Basic Necessities: Letters to Santa From South Dakota School",
+"link": "https://www.the74million.org/article/from-teddy-bears-to-basic-necessities-letters-to-santa-from-south-dakota-school/",
+"source": "The 74",
+"date": "2026-12-18",
+"summary": "Teddy bears, markers and squishy toys — specifically the dumpling or butter versions — are common Christmas wish list requests among the 51 students at Rock Creek Grant School in Bullhead, South Dakota. But for a number of children attending the K-8 school on the Standing Rock Indian Reservation, big-ticket items inclu",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Denver school board takes no action after closed door session about superintendent pay",
+"link": "https://www.chalkbeat.org/colorado/2026/12/18/denver-school-board-takes-no-action-on-marrero-retirement-pay/",
+"source": "Chalkbeat",
+"date": "2026-12-18",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. After the Denver school board met behind closed doors with its outside attorney Thursday to discuss thousands in retire",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Dec. 18 is World Arabic Language Day",
+"link": "https://languagemagazine.com/2026/12/18/dec-18-is-world-arabic-language-day-2/?utm_source=rss&utm_medium=rss&utm_campaign=dec-18-is-world-arabic-language-day-2",
+"source": "Language Magazine",
+"date": "2026-12-18",
+"summary": "Every December 18 since 2012, the United Nations leads the world in celebrating World Arabic Language Day. It was on that day in 1973 that Arabic became an official and working language of the UN. The theme of this year’s celebration is “Arabic Language & Cultural Diversity: Celebrating Dialogue & Mutual Understanding.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "After years of failed sales, IPS finds a buyer for John Marshall with Hollywood connections",
+"link": "https://www.chalkbeat.org/indiana/2026/12/18/ips-agrees-to-sell-john-marshall-high-school-to-mike-epps-foundation/",
+"source": "Chalkbeat",
+"date": "2026-12-18",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Indianapolis Public Schools officials believe they finally have a willing buyer for a long-shuttered high school in Far",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "AI can help humanity – but not without the humanities",
+"link": "https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536",
+"source": "The Conversation — Education",
+"date": "2026-12-18",
+"summary": "Cicero, the Roman statesman who defined ‘the humanities,’ couldn’t have foreseen AI. But it’s made the liberal arts even more important.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "A Look Back: This Idea Of Beginning Lessons With A “Micro-Inquiry” Is A Good One, & I Like This Free AI Tool Designed To Create Them",
+"link": "https://larryferlazzo.edublogs.org/2026/12/18/a-look-back-this-idea-of-beginning-lessons-with-a-micro-inquiry-is-a-good-one-i-like-this-free-ai-tool-designed-to-create-them/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-18",
+"summary": "For the next several months, each week I’ll be republishing posts from the past that I think readers might still find useful. This post first appeared in the first half of 2026. I saw a post on LinkedIn by Olivia Odileke about the idea of beginning lessons with what she called “micro inquiries.” […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Treasury Official: Public School Kids Can Put Scholarships ‘To Good Use’",
+"link": "https://www.the74million.org/article/treasury-official-public-school-kids-can-put-scholarships-to-good-use/",
+"source": "The 74",
+"date": "2026-12-17",
+"summary": "Public school students will be able to use new scholarships, funded by taxpayer donations, for a host of educational expenses, from renting musical instruments to purchasing a monthly bus pass to get to school, a Treasury Department official said Thursday. “Can public school families put these scholarships to good use?",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "To help more students graduate, Philadelphia focuses on high school’s ‘forgotten year’",
 "link": "https://www.chalkbeat.org/philadelphia/2026/12/17/network-helping-freshman-stay-on-track-to-graduate-expands-to-10th-grade/",
@@ -119,11 +272,29 @@
 "ms": false
 },
 {
+"title": "The 74’s Bright Spots Wrapped",
+"link": "https://www.the74million.org/article/the-74s-bright-spots-wrapped/",
+"source": "The 74",
+"date": "2026-12-17",
+"summary": "",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Texas Voucher Program Helped Microschools Grow. Their Future Is ‘Up in the Air’",
 "link": "https://www.the74million.org/article/texas-voucher-program-helped-microschools-grow-their-future-is-up-in-the-air/",
 "source": "The 74",
 "date": "2026-12-17",
 "summary": "On Nov. 2, Reach Capital, an investment firm that backs education ventures, posted an article from one of its partners about the opportunities ahead for microschools — small learning programs that have seen a big boost from state-funded school choice programs. The choice movement is at an “inflection point,” Jomayra He",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Preschool Suspensions Rose 45% With Just 10 States Driving Most of the Surge",
+"link": "https://www.the74million.org/zero2eight/preschool-suspensions-rose-45-with-just-10-states-driving-most-of-the-surge/",
+"source": "The 74",
+"date": "2026-12-17",
+"summary": "Exclusionary discipline in preschools is on the rise, according to a recent analysis of newly released federal data, which showed a 45% jump in suspensions between the 2021-22 and 2023-24 school years. Experts caution that while the numbers are increasing, instances of the youngest learners being removed from school re",
 "bucket": "gen",
 "ms": false
 },
@@ -137,6 +308,15 @@
 "ms": false
 },
 {
+"title": "Opinion: We Are Waiting Too Long to Find Kids in Distress",
+"link": "https://www.the74million.org/article/we-are-waiting-too-long-to-find-kids-in-distress/",
+"source": "The 74",
+"date": "2026-12-17",
+"summary": "Every school in America has a plan for the day a student brings a gun to school: lockdown drills, armed school resource officers and behavioral threat assessment teams. Far fewer have a plan for a much more common day, when a student is quietly falling apart, before their distress becomes visible to others. Fewer still",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Opinion: 4 Ways to Make Sure the New Tax Credit Scholarships Help the Neediest Students",
 "link": "https://www.the74million.org/article/4-ways-to-make-sure-the-new-tax-credit-scholarships-help-the-neediest-students/",
 "source": "The 74",
@@ -144,6 +324,33 @@
 "summary": "The Federal Scholarship Tax Credit, allowing individuals to redirect up to $1,700 in federal taxes to scholarship-granting organizations serving K-12 students, launches Jan. 1. The Department of the Treasury projects taxpayers will contribute an annual $26 billion to the program by 2030. If correct, the program will be",
 "bucket": "gen",
 "ms": false
+},
+{
+"title": "NYC’s 2-K is expanding. Here’s what you need to know about applying.",
+"link": "https://www.chalkbeat.org/newyork/2026/12/17/mamdani-2-k-applications-open-february-expanding/",
+"source": "Chalkbeat",
+"date": "2026-12-17",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. An additional 10,000 New York City toddlers will have access to Mayor Zohran Mamdani’s free childcare program for 2-yea",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
+"link": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
+"source": "Chalkbeat",
+"date": "2026-12-17",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. New York City high schools have started rolling out the first of two required 45-minute sessions on artificial intellig",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Mississippi teacher vacancies plummet: Statewide retention and recruitment efforts pay off",
+"link": "https://mississippitoday.org/2026/12/17/mississippi-teacher-vacancies-2/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-17",
+"summary": "Mississippi is seeing fewer K-12 teacher vacancies thanks to educator retention and recruitment efforts, but some equity gaps remain.",
+"bucket": "gen",
+"ms": true
 },
 {
 "title": "I Really Like The “Voices Of Democracy” From The US Oratory Project – It Has Good Lessons About Great Speeches",
@@ -155,12 +362,39 @@
 "ms": false
 },
 {
+"title": "English Sounds That Are Challenging for Spanish Speakers",
+"link": "https://www.colorincolorado.org/slide/english-sounds-are-challenging-spanish-speakers",
+"source": "Colorín Colorado",
+"date": "2026-12-17",
+"summary": "Link See guide Image",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Education groups sue to block voucher-like federal tax credit",
+"link": "https://www.chalkbeat.org/2026/12/17/education-groups-sue-to-block-federal-scholarship-tax-credit/",
+"source": "Chalkbeat",
+"date": "2026-12-17",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A coalition of education groups that includes the National School Board Association is suing to block the rollout of th",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Corporations Support Decade of Indigenous Languages",
 "link": "https://languagemagazine.com/2026/12/17/corporations-support-decade-of-indigenous-languages/?utm_source=rss&utm_medium=rss&utm_campaign=corporations-support-decade-of-indigenous-languages",
 "source": "Language Magazine",
 "date": "2026-12-17",
 "summary": "UNESCO, Motorola, and the Lenovo Foundation have renewed their collaboration within the framework of the International Decade of Indigenous Languages (IDIL 2022–2032), reaffirming a shared commitment to the preservation, revitalization, and promotion of Indigenous languages, including in the digital ecosystem. With up ",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "CEO fired amid leadership shakeup at Denver’s Rocky Mountain Prep charter network",
+"link": "https://www.chalkbeat.org/colorado/2026/12/17/ceo-natalie-rubio-fired-from-rocky-mountain-prep-charter-network/",
+"source": "Chalkbeat",
+"date": "2026-12-17",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Less than a year after taking the helm of Denver’s second largest charter school network, Rocky Mountain Prep, CEO Nata",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -179,6 +413,15 @@
 "date": "2026-12-17",
 "summary": "Assignments that stretch student thinking must change at the pace of technology.",
 "bucket": "gen",
+"ms": false
+},
+{
+"title": "3 takeaways from Indiana’s new A-F grades for schools",
+"link": "https://www.chalkbeat.org/indiana/2026/12/17/indiana-a-f-school-grades-3-takeaways-on-test-scores-diplomas-poverty/",
+"source": "Chalkbeat",
+"date": "2026-12-17",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Data analysis by Thomas Wilburn The stakes could not have been higher for Vinton Elementary to earn an A under Indiana’",
+"bucket": "el",
 "ms": false
 },
 {
@@ -4275,240 +4518,6 @@
 "summary": "Updated November 18, 2026 In recent years, four southern states appear to be leading the way in reading growth: Mississippi, Louisiana, Tennessee and Alabama. Decades of policy and commitment to the science of reading in Mississippi has been reported and analyzed extensively, but a new report from Thomas B. Fordham Ins",
 "bucket": "gen",
 "ms": true
-},
-{
-"title": "Why Americans are losing confidence in public education",
-"link": "https://theconversation.com/why-americans-are-losing-confidence-in-public-education-293797",
-"source": "The Conversation — Education",
-"date": "2026-11-17",
-"summary": "Political polarization and declining student test scores are two factors fueling people’s mistrust of schools.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "What education issues will Indiana lawmakers consider in 2027?",
-"link": "https://www.chalkbeat.org/indiana/2026/11/17/lawmakers-to-weigh-childcare-funding-and-k-12-budgets-for-2027/",
-"source": "Chalkbeat",
-"date": "2026-11-17",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The beginning of the 2027 legislative session in Indiana looks different than many expected just a short time ago. A na",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "What Happens When AI Suggests Minecraft for a Lesson on Circles?",
-"link": "https://www.edsurge.com/news/what-happens-when-ai-suggests-minecraft-for-a-lesson-on-circles",
-"source": "EdSurge",
-"date": "2026-11-17",
-"summary": "New research on AI-powered personalized learning shows why teacher judgment is crucial when chatbots miss the mark.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "U.S. Just Lost Measles Elimination Status. What to Know Now",
-"link": "https://www.the74million.org/article/u-s-just-lost-measles-elimination-status-what-to-know-now/",
-"source": "The 74",
-"date": "2026-11-17",
-"summary": "",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "This Week’s “Round-Up” Of Useful Posts & Articles On Ed Policy Issues",
-"link": "https://larryferlazzo.edublogs.org/2026/11/17/this-weeks-round-up-of-useful-posts-articles-on-ed-policy-issues-531/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-17",
-"summary": "Here are some recent useful posts and articles on educational policy issues (You might also be interested in seeing all my “Best” lists related to education policy here): A Haitian 8-year-old was taken by ICE at routine check-in, rattling a San Diego school district www.nbcnews.com/news/us-news… [image or embed] — Larr",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "This Is “Personalized Learning” Done Right",
-"link": "https://larryferlazzo.edublogs.org/2026/11/17/this-is-personalized-learning-done-right/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-17",
-"summary": "A whole lot has been written about the idea of “personalized learning” in education (see The Best Resources For Understanding “Personalized Learning”). I recently saw two interesting tweets about it: Interesting Open Access piece on the link below too: https://t.co/IEgAgEyott — Terry Pearson (@TPLTD) June 15, 2026 Here",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Students want hands-on training in the work of democracy. Colleges are answering",
-"link": "https://hechingerreport.org/fed-up-with-national-politics-students-want-hands-on-training-on-democracy-in-action/",
-"source": "The Hechinger Report",
-"date": "2026-11-17",
-"summary": "KENOSHA, Wis. — Andrew Staff knew the data. The sophomore at the University of Wisconsin-Madison had helped create an information packet for the 26 residents of Kenosha County, each randomly selected and paid $100 to spend a Saturday confronting the local housing crunch. The key question: Could factory-built dwellings ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "She didn’t like school as a kid. Now, she’s Colorado’s 2027 Teacher of the Year.",
-"link": "https://www.chalkbeat.org/colorado/2026/11/17/2027-teacher-of-the-year-merci-ames-strasburg-high-school/",
-"source": "Chalkbeat",
-"date": "2026-11-17",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Aside from P.E., Merci Ames didn’t like school much as a kid. What was the point? How would the lessons ever be relevan",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Preschool math blasts off in Mississippi",
-"link": "https://hechingerreport.org/preschool-math-curriculum-mississippi/",
-"source": "The Hechinger Report",
-"date": "2026-11-17",
-"summary": "CORINTH, Miss. — Vaughn Dodd is using Magna-Tiles to make a rocketship, carefully selecting different shapes for the nose cone and the tail. The four-year-old pre-K student at Corinth Elementary School knows that a diamond shape is called a rhombus. She knows the sun is a circle. Proficiency with translucent plastic sh",
-"bucket": "gen",
-"ms": true
-},
-{
-"title": "Power Up Learning with an Official Pokémon Club",
-"link": "https://www.edsurge.com/news/power-up-learning-with-an-official-pokemon-club",
-"source": "EdSurge",
-"date": "2026-11-17",
-"summary": "Beyond the card battles lies a secret superpower for educators: a fun, low-stress way to boost student confidence and build community.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Phone Bans Improve Learning, Study Finds — But So Far, Only Slightly",
-"link": "https://www.the74million.org/article/phone-bans-improve-learning-study-finds-but-so-far-only-slightly/",
-"source": "The 74",
-"date": "2026-11-17",
-"summary": "Recently enacted prohibitions on phone use in schools have produced slight, though recognizable, improvements in learning, according to a new study of millions of U.S. students. The paper’s authors argue that effective bans on devices during the school day could, over time, restore a substantial portion of the academic",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Opinion: Google and Other Ed Tech Companies Ignore Pushback at Their Own Peril",
-"link": "https://www.the74million.org/article/google-and-other-ed-tech-companies-ignore-pushback-at-their-own-peril/",
-"source": "The 74",
-"date": "2026-11-17",
-"summary": "The signs of the blowback against technology — and its effects on kids — are all around. Pushback against artificial intelligence data centers was a key part of successful insurgent campaigns from Democratic governors-elect in Texas and Ohio. While Americans see some potential in certain uses of AI, concern is now far ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Opinion: Are the Public Schools in Massachusetts Districts Truly Open to the Public?",
-"link": "https://www.the74million.org/article/are-the-public-schools-in-massachusetts-districts-truly-open-to-the-public/",
-"source": "The 74",
-"date": "2026-11-17",
-"summary": "The town of Milton, Massachusetts, has been roiled by recent reporting in the Boston Globe showing that its school district has been conducting surveillance and residency checks on children who may not live within the town’s boundaries. The outrage has centered on two details of the program. First, the district hired o",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Let’s Bake & Talk Native Foods in Schools",
-"link": "https://www.the74million.org/article/lets-bake-talk-native-foods-in-schools/",
-"source": "The 74",
-"date": "2026-11-17",
-"summary": "",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Indianapolis Public Schools proposes closing 6 schools amid declining enrollment and budget shortfall",
-"link": "https://www.chalkbeat.org/indiana/2026/11/17/indianapolis-public-schools-proposes-closing-six-schools/",
-"source": "Chalkbeat",
-"date": "2026-11-17",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Indianapolis Public Schools is proposing to close six schools after this school year as student enrollment plunges and ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Hopi Corn & Chokecherry Gravy: Feeding Students’ Taste for Native Foods, Culture",
-"link": "https://www.the74million.org/article/hopi-corn-chokecherry-gravy-feeding-students-taste-for-native-foods-culture/",
-"source": "The 74",
-"date": "2026-11-17",
-"summary": "The tall, dense stalks of blue Hopi corn were a burst of green among the dry grassland of southeastern Wyoming. As the small patch of crops whipped in the wind, Lisa Ansell Frazier led the way into the rows and gently touched the leaves, tassels and budding silk. If you talk to the corn and […]",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Has American education been sold a story about how to teach? Join our conversation with Emily Hanford.",
-"link": "https://www.chalkbeat.org/2026/11/17/emily-hanford-sold-a-story-discuss-direct-instruction-at-chalkbeat-event/",
-"source": "Chalkbeat",
-"date": "2026-11-17",
-"summary": "Join Emily Hanford and Chalkbeat's Matt Barnum on Dec. 8 for a virtual conversation about Direct Instruction, education research, and what educators and school leaders should know. Chalkbeat Ideas editor Matt Barnum will talk with the journalist behind “Sold a Story” about her provocative new investigation into teachin",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Funding, consistency, and leadership: What education advocates want from Democratic-controlled legislature",
-"link": "https://www.chalkbeat.org/detroit/2026/11/17/what-democratic-control-in-michigan-could-mean-for-education/",
-"source": "Chalkbeat",
-"date": "2026-11-17",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Heather Eckner has enjoyed broad bipartisan support for the work she does advocating for students with disabilities. St",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Fewer Than Half of States Require K-12 Native American Education",
-"link": "https://www.the74million.org/article/fewer-than-half-of-states-require-k-12-native-american-education/",
-"source": "The 74",
-"date": "2026-11-17",
-"summary": "Cammie DuPuis-Pablo had reached her breaking point. For years, her two sons had been bullied at school because of their Native American heritage. They were called girls because of their long, dark braids. They were taunted with racist remarks and got into fights. The underlying reason, she felt, was a lack of knowledge",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Does locking up a student's cellphone improve test scores? A new study suggests so",
-"link": "https://www.npr.org/2026/11/17/nx-s1-6035684/school-cellphone-ban-learning-loss-yondr-research",
-"source": "NPR Education",
-"date": "2026-11-17",
-"summary": "A new study of school cellphone bans finds they may help students make up for some of the learning they've lost since 2013 – a divergence from earlier study results.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Does Locking Up a Student’s Cellphone Improve Test Scores? A New Study Suggests So",
-"link": "https://ww2.kqed.org/mindshift/2026/11/17/does-locking-up-a-students-cellphone-improve-test-scores-a-new-study-suggests-so/",
-"source": "KQED MindShift",
-"date": "2026-11-17",
-"summary": "A new study of school cellphone bans finds they may help students make up for some of the learning they've lost since 2013 – a divergence from earlier study results.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Denver school board narrows 12 applicants down to 3 finalists for District 3 vacancy",
-"link": "https://www.chalkbeat.org/colorado/2026/11/17/denver-school-board-picks-3-finalists-for-district-3-vacant-seat/",
-"source": "Chalkbeat",
-"date": "2026-11-17",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A runner-up in last year’s Denver school board election, a former Denver Public Schools parent, and a former top distri",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Chicago principals’ historic three-year contract deal would boost pay and protections against harassment",
-"link": "https://www.chalkbeat.org/chicago/2026/11/17/chicago-public-schools-reaches-contract-deal-with-principals/",
-"source": "Chalkbeat",
-"date": "2026-11-17",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Chicago Public Schools and its principals union have reached a tentative deal on a historic three-year contract that wo",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Around The Web In ESL/EFL/ELL",
-"link": "https://larryferlazzo.edublogs.org/2026/11/17/around-the-web-in-esl-efl-ell-386/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-17",
-"summary": "Ten years ago I began this regular feature where I share a few posts and resources from around the Web related to ESL/EFL or to language in general that have caught my attention. You might also be interested in all my Best lists on teaching ELLs. Also, check out A Collection Of My Best […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "An Educator May Finally Lead Texas Schools. Families Say It’s Overdue",
-"link": "https://www.the74million.org/article/texas-next-schools-chief-is-poised-to-be-an-educator-teachers-parents-say-its-past-due/",
-"source": "The 74",
-"date": "2026-11-17",
-"summary": "Gov.-elect Gina Hinojosa’s opposition to vouchers, excessive testing and state takeovers injected optimism into Texas communities longing for their students’ education to improve — but her first meaningful action toward change will likely occur when she appoints a career educator to oversee public schools for the first",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "A Yondr pouch might be as effective as an extra week of learning, new cell phone ban study finds",
-"link": "https://www.chalkbeat.org/2026/11/17/school-cell-phone-bans-could-yield-small-learning-gains-study-finds/",
-"source": "Chalkbeat",
-"date": "2026-11-17",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. School cell phone bans are overwhelmingly popular with teachers, and many school administrators say that getting kids o",
-"bucket": "gen",
-"ms": false
 }
 ]
 }
