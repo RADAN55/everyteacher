@@ -1,40 +1,42 @@
 {
-  "updated": "2026-12-17T11:27:02Z",
+  "updated": "2026-12-18T11:20:10Z",
   "picks": [
     {
-      "title": "Turning back the clock on screens in school",
-      "url": "https://hechingerreport.org/turning-back-the-clock-on-screens-in-school/",
-      "source": "The Hechinger Report",
+      "title": "AI is here. Are Mississippi teachers and students ready?",
+      "url": "https://mississippitoday.org/2026/12/16/ai-mississippi-k12-teachers/",
+      "source": "Mississippi Today",
       "date": "2026-12-16",
-      "take": "A Pennsylvania district pulled Chromebooks from K-2, dropped computer-based reading and math programs, and capped screen time in upper grades. It reports far fewer students needing reading intervention, though the numbers are self-reported. For EL classrooms the point is the task, not the device: paper, talk and handwriting still carry language growth.",
-      "try": "Run one text this week on paper with a partner-talk routine instead of a screen program, and note which students speak more.",
+      "take": "Mississippi Today finds AI rules in K-12 are set district by district: Pearl trains staff at every school and runs a private server, Pascagoula-Gautier pushes brainstorm-with-AI-then-write-yourself, and nearly half of surveyed teachers are unsure what students may use. MDE plans to update its 2024 guidance this spring. ELs who lean on translation tools need to know your room's rule.",
+      "try": "Post a one-line AI rule for your class in English and your students' home languages, and name one tool that is allowed and one that is not.",
       "lanes": [
-        "Emerging",
         "Progressing",
-        "Admin"
-      ]
-    },
-    {
-      "title": "Google will let schools turn off AI search features as part of $1 billion FTC settlement",
-      "url": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
-      "source": "Chalkbeat",
-      "date": "2026-12-16",
-      "take": "Google will pay $1 billion to settle FTC claims over its Gemini chatbot and children, and will let schools run Search without AI Overviews, with controls by grade level. In Mississippi that choice now sits with district tech leads, and it shapes how ELs who lean on search and translation tools do classwork.",
-      "try": "Ask your tech director whether AI Overviews will stay on for student accounts, and plan how newcomers will look things up either way.",
-      "lanes": [
         "Challenge",
         "Admin"
       ]
     },
     {
-      "title": "Texas A&M Researchers Expand Educator Training to Support English Learners",
-      "url": "https://education.tamu.edu/news/educator-training-for-english-learners",
-      "source": "Texas A&M College of Education and Human Development",
-      "date": "2026-12-11",
-      "take": "Texas A&M won a five-year, $5 million federal grant, Project LITE, to prepare about 1,000 in-service and 100 preservice teachers for EL certification, with virtual professional development open to roughly 4,500 educators nationwide. With most teachers reporting little EL training, free virtual modules are one route Mississippi content teachers can use.",
-      "try": "Email the Project LITE team to ask how out-of-state teachers can join the virtual modules or learning communities.",
+      "title": "Invisible AI, Visible Learning",
+      "url": "https://languagemagazine.com/2026/12/16/invisible-ai-visible-learning/",
+      "source": "Language Magazine",
+      "date": "2026-12-16",
+      "take": "Sara Davila looks at the AI already built into Docs, Word and Slides, which edits and summarizes without anyone opening a chatbot. The teacher's job is to verify each suggestion, add the home languages and local examples the tool cannot supply, and protect the step where students think first. Three student routines: think first, compare briefly, name the help.",
+      "try": "Before students accept a suggested edit or summary, have them write their own version first and then say in one sentence what the tool changed.",
       "lanes": [
         "Emerging",
+        "Progressing",
+        "Challenge"
+      ]
+    },
+    {
+      "title": "Chicago doubles down on a tool to measure classroom rigor",
+      "url": "https://www.chalkbeat.org/chicago/2026/12/16/chicago-public-schools-uses-rigor-walk-for-student-led-learning/",
+      "source": "Chalkbeat",
+      "date": "2026-12-16",
+      "take": "Chicago has spent $8.5 million on RigorWalk, a 15-question observation rubric meant to shift lessons from lecture to student-led work. Chalkbeat's analysis shows little change: precise academic vocabulary in about a third of visits, peer interaction in slightly more. For EL classrooms, student talk and academic language need planned structures and teacher training, not a rubric.",
+      "try": "Plan one timed partner task tomorrow with a sentence frame that requires the lesson's key term, and listen for who uses it.",
+      "lanes": [
+        "Emerging",
+        "Progressing",
         "Admin"
       ]
     }
