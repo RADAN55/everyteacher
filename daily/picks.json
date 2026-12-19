@@ -1,42 +1,39 @@
 {
-  "updated": "2026-12-18T11:20:10Z",
+  "updated": "2026-12-19T11:19:34Z",
   "picks": [
     {
-      "title": "AI is here. Are Mississippi teachers and students ready?",
-      "url": "https://mississippitoday.org/2026/12/16/ai-mississippi-k12-teachers/",
-      "source": "Mississippi Today",
-      "date": "2026-12-16",
-      "take": "Mississippi Today finds AI rules in K-12 are set district by district: Pearl trains staff at every school and runs a private server, Pascagoula-Gautier pushes brainstorm-with-AI-then-write-yourself, and nearly half of surveyed teachers are unsure what students may use. MDE plans to update its 2024 guidance this spring. ELs who lean on translation tools need to know your room's rule.",
-      "try": "Post a one-line AI rule for your class in English and your students' home languages, and name one tool that is allowed and one that is not.",
+      "title": "English Sounds That Are Challenging for Spanish Speakers",
+      "url": "https://www.colorincolorado.org/sites/default/files/English-Sounds-Challenging-Spanish-Speakers.pdf",
+      "source": "Colorín Colorado",
+      "date": "2026-12-17",
+      "take": "A one-page handout, reviewed by Elsa Cárdenas-Hagan and Karen Ford, listing the English sounds Spanish speakers most often miss: short a, i and u, schwa, r-controlled vowels, /v/, /z/, /j/, the th, sh, ng and zh digraphs, and s-blends like st and spr. It explains why: /v/ drifts to /b/, and st or ng split across syllables in Spanish.",
+      "try": "Pull five words from tomorrow's lesson that contain a listed sound, say them aloud with students, and mark the hard sound on the word wall.",
       "lanes": [
-        "Progressing",
-        "Challenge",
+        "Newcomer",
+        "Emerging"
+      ]
+    },
+    {
+      "title": "Mississippi teacher vacancies plummet: Statewide retention and recruitment efforts pay off",
+      "url": "https://mississippitoday.org/2026/12/17/mississippi-teacher-vacancies-2/",
+      "source": "Mississippi Today",
+      "date": "2026-12-17",
+      "take": "MDE's November survey counts 1,650 unfilled teaching jobs and 2,925 total vacancies, down from nearly 7,000 a year ago. Credit goes to the $2,000 raise, the Teacher Residency, retirees returning, and looser science-of-reading licensure rules. Special education is still a fifth of the gap, and the Delta district has the most openings. ESL is not mentioned.",
+      "try": "Ask your principal whether any ESL or bilingual position is in the district's vacancy report, and share one classroom need that posting would meet.",
+      "lanes": [
         "Admin"
       ]
     },
     {
-      "title": "Invisible AI, Visible Learning",
-      "url": "https://languagemagazine.com/2026/12/16/invisible-ai-visible-learning/",
-      "source": "Language Magazine",
-      "date": "2026-12-16",
-      "take": "Sara Davila looks at the AI already built into Docs, Word and Slides, which edits and summarizes without anyone opening a chatbot. The teacher's job is to verify each suggestion, add the home languages and local examples the tool cannot supply, and protect the step where students think first. Three student routines: think first, compare briefly, name the help.",
-      "try": "Before students accept a suggested edit or summary, have them write their own version first and then say in one sentence what the tool changed.",
+      "title": "Reading First was called flawed, upending literacy education. Turns out, it works",
+      "url": "https://www.kvpr.org/npr-news/2026-12-18/reading-first-was-called-flawed-upending-literacy-education-turns-out-it-works",
+      "source": "NPR",
+      "date": "2026-12-18",
+      "take": "A new Ohio State and Indiana University study of Texas Reading First districts finds students about four months ahead in reading, with gains lasting into eighth grade, better math word-problem scores, lower dropout rates and higher college completion. The 2008 federal evaluation that killed the program looked too early. For older ELs, explicit phonics and decoding still pay off.",
+      "try": "Give one newcomer a two-minute decoding check on a content-area passage tomorrow and note which sound patterns break down.",
       "lanes": [
+        "Newcomer",
         "Emerging",
-        "Progressing",
-        "Challenge"
-      ]
-    },
-    {
-      "title": "Chicago doubles down on a tool to measure classroom rigor",
-      "url": "https://www.chalkbeat.org/chicago/2026/12/16/chicago-public-schools-uses-rigor-walk-for-student-led-learning/",
-      "source": "Chalkbeat",
-      "date": "2026-12-16",
-      "take": "Chicago has spent $8.5 million on RigorWalk, a 15-question observation rubric meant to shift lessons from lecture to student-led work. Chalkbeat's analysis shows little change: precise academic vocabulary in about a third of visits, peer interaction in slightly more. For EL classrooms, student talk and academic language need planned structures and teacher training, not a rubric.",
-      "try": "Plan one timed partner task tomorrow with a sentence frame that requires the lesson's key term, and listen for who uses it.",
-      "lanes": [
-        "Emerging",
-        "Progressing",
         "Admin"
       ]
     }
