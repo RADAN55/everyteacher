@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-19T11:19:34Z",
+  "updated": "2026-12-20T11:19:51Z",
   "picks": [
     {
-      "title": "English Sounds That Are Challenging for Spanish Speakers",
-      "url": "https://www.colorincolorado.org/sites/default/files/English-Sounds-Challenging-Spanish-Speakers.pdf",
-      "source": "Colorín Colorado",
-      "date": "2026-12-17",
-      "take": "A one-page handout, reviewed by Elsa Cárdenas-Hagan and Karen Ford, listing the English sounds Spanish speakers most often miss: short a, i and u, schwa, r-controlled vowels, /v/, /z/, /j/, the th, sh, ng and zh digraphs, and s-blends like st and spr. It explains why: /v/ drifts to /b/, and st or ng split across syllables in Spanish.",
-      "try": "Pull five words from tomorrow's lesson that contain a listed sound, say them aloud with students, and mark the hard sound on the word wall.",
-      "lanes": [
-        "Newcomer",
-        "Emerging"
-      ]
-    },
-    {
-      "title": "Mississippi teacher vacancies plummet: Statewide retention and recruitment efforts pay off",
-      "url": "https://mississippitoday.org/2026/12/17/mississippi-teacher-vacancies-2/",
-      "source": "Mississippi Today",
-      "date": "2026-12-17",
-      "take": "MDE's November survey counts 1,650 unfilled teaching jobs and 2,925 total vacancies, down from nearly 7,000 a year ago. Credit goes to the $2,000 raise, the Teacher Residency, retirees returning, and looser science-of-reading licensure rules. Special education is still a fifth of the gap, and the Delta district has the most openings. ESL is not mentioned.",
-      "try": "Ask your principal whether any ESL or bilingual position is in the district's vacancy report, and share one classroom need that posting would meet.",
+      "title": "Colorado District Spent Federal English Learner Funds on Teachers’ Grad School",
+      "url": "https://www.the74million.org/article/colorado-district-spent-federal-english-learner-funds-on-teachers-grad-school/",
+      "source": "The 74",
+      "date": "2026-12-18",
+      "take": "Records show Cherry Creek Schools near Denver paid about $270,000 in Title III money to Adams State for teachers' CLDE endorsement courses, roughly a third of one year's EL grant. Colorado calls it allowable only if supplemental; a former federal EL office head says it isn't automatic. Mississippi districts file the same Title III plans.",
+      "try": "Ask who manages your district's Title III plan and what this year's funds buy for students, not just adults.",
       "lanes": [
         "Admin"
       ]
     },
     {
-      "title": "Reading First was called flawed, upending literacy education. Turns out, it works",
-      "url": "https://www.kvpr.org/npr-news/2026-12-18/reading-first-was-called-flawed-upending-literacy-education-turns-out-it-works",
-      "source": "NPR",
-      "date": "2026-12-18",
-      "take": "A new Ohio State and Indiana University study of Texas Reading First districts finds students about four months ahead in reading, with gains lasting into eighth grade, better math word-problem scores, lower dropout rates and higher college completion. The 2008 federal evaluation that killed the program looked too early. For older ELs, explicit phonics and decoding still pay off.",
-      "try": "Give one newcomer a two-minute decoding check on a content-area passage tomorrow and note which sound patterns break down.",
+      "title": "Big New Analysis Of What Works In Reading Instruction For Older Readers – Here’s What It Says",
+      "url": "https://larryferlazzo.edublogs.org/2026/04/17/big-new-analysis-of-what-works-in-reading-instruction-for-older-readers-heres-what-it-says/",
+      "source": "Larry Ferlazzo",
+      "date": "2026-04-17",
+      "take": "Ferlazzo re-ran this post Dec. 19. It covers an open-access meta-analysis of reading interventions for grades 4–12: vocabulary instruction had the largest effect, especially when the classroom teacher delivered it; comprehension strategies helped; fluency-only, spelling-only and phonology-only work did little. For secondary ELs, that argues for content vocabulary taught in class, not pull-out drills.",
+      "try": "Pick five words your lesson depends on, teach them before the reading with a picture and a sentence, and have students use each once.",
       "lanes": [
-        "Newcomer",
         "Emerging",
+        "Progressing",
+        "Challenge"
+      ]
+    },
+    {
+      "title": "To help more students graduate, Philadelphia focuses on high school’s ‘forgotten year’",
+      "url": "https://www.chalkbeat.org/philadelphia/2026/12/17/network-helping-freshman-stay-on-track-to-graduate-expands-to-10th-grade/",
+      "source": "Chalkbeat",
+      "date": "2026-12-17",
+      "take": "Philadelphia is extending its ninth-grade on-track network to five high schools' sophomores after finding nearly one in five on-track freshmen slip in tenth grade and few recover. Schools audit schedules so core classes aren't first period, run catch-up cafes, and check GPA and absences every two weeks. Newcomers who arrive mid-year lose credits the same quiet way.",
+      "try": "Pull the credit count for each EL sophomore on your roster and flag anyone missing a required core credit before the semester ends.",
+      "lanes": [
+        "Progressing",
         "Admin"
       ]
     }
