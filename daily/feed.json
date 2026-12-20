@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T15:35+00:00",
+"updated": "2026-12-20T15:49+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -65,14 +65,50 @@
 {
 "source": "Immigrant Learning Center",
 "ok": true,
-"items": 2
+"items": 1
 }
 ],
 "counts": {
-"el": 147,
-"gen": 338
+"el": 144,
+"gen": 320
 },
 "items": [
+{
+"title": "“Name Daisy” Will Tell You Anything You Wanted To Know About Any Name At ALL",
+"link": "https://larryferlazzo.edublogs.org/2026/12/20/name-daisy-will-tell-you-anything-you-wanted-to-know-about-any-name-at-all/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-20",
+"summary": "Type a name into Name Daisy and you’ll get more information than you’ll want about it. Researching their name could be a pretty high-interest student topic. I’m adding it to The Best Places For Students To Learn About…Their Names.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "“Culturally Responsive Teaching Involves More Than Putting Posters on the Wall”",
+"link": "https://larryferlazzo.edublogs.org/2026/12/20/culturally-responsive-teaching-involves-more-than-putting-posters-on-the-wall/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-20",
+"summary": "Culturally Responsive Teaching Involves More Than Putting Posters on the Wall is the headline of one of my recent Education Week columns. Here are some excerpts:",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Opinion: Should New York State Schools Have Mandatory Recess? NYC Parents Weigh In",
+"link": "https://www.the74million.org/article/should-new-york-state-schools-have-mandatory-recess-nyc-parents-weigh-in/",
+"source": "The 74",
+"date": "2026-12-20",
+"summary": "When the New York State Senate and Assembly reconvene Jan. 6, they’ll have the option of reintroducing a pair of bills that would mandate a minimum 30 minutes of daily elementary school recess. New York does not currently have any law requiring recess of any duration. New York City only has Department of Education guid",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Around The Web In ESL/EFL/ELL",
+"link": "https://larryferlazzo.edublogs.org/2026/12/20/around-the-web-in-esl-efl-ell-391/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-20",
+"summary": "Ten years ago I began this regular feature where I share a few posts and resources from around the Web related to ESL/EFL or to language in general that have caught my attention. You might also be interested in all my Best lists on teaching ELLs. Also, check out A Collection Of My Best […]",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "“The Best and Worst of 2026’s Education News”",
 "link": "https://larryferlazzo.edublogs.org/2026/12/19/the-best-and-worst-of-2026s-education-news/",
@@ -89,6 +125,15 @@
 "date": "2026-12-19",
 "summary": "It continues to be time for end-of-year “Best” lists. You can see all my previous Online Learning Games “Best” lists (and there are a lot since I’ve doing this since 2007) here. Note that they’re also continually revised and updated. Here are my picks from the second part of 2026: Google Unveils “Pillowfort,” An Impres",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "Holiday Travel Includes a New Nightmare for Moms: Measles",
+"link": "https://www.the74million.org/article/holiday-travel-includes-a-new-nightmare-for-moms-measles/",
+"source": "The 74",
+"date": "2026-12-19",
+"summary": "Alexa Haines was not thinking about measles when she and her husband drove their four-month-old baby from their home in Virginia to see family in Pennsylvania shortly before Thanksgiving. While Pennsylvania has been a measles epicenter this year, the couple was visiting an area with few reported cases. It was only afte",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -115,6 +160,15 @@
 "source": "Larry Ferlazzo",
 "date": "2026-12-19",
 "summary": "For the next several months, each week I’ll be republishing posts from the past that I think readers might still find useful. This post first appeared in the first half of 2026. Interventions for students with reading difficulties in Grades 4-12: A systematic review and meta-analysis is a new study that’s open access. ",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "World Arabic Language Day",
+"link": "https://languagemagazine.com/2026/12/18/dec-18-is-world-arabic-language-day-2/?utm_source=rss&utm_medium=rss&utm_campaign=dec-18-is-world-arabic-language-day-2",
+"source": "Language Magazine",
+"date": "2026-12-18",
+"summary": "Every December 18 since 2012, the United Nations leads the world in celebrating World Arabic Language Day. It was on that day in 1973 that Arabic became an official and working language of the UN. The theme of this year’s celebration is “Arabic Language & Cultural Diversity: Celebrating Dialogue & Mutual Understanding.",
 "bucket": "el",
 "ms": false
 },
@@ -277,15 +331,6 @@
 "source": "Chalkbeat",
 "date": "2026-12-18",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. There is no longer a moratorium on school closures in Denver Public Schools. The school board unanimously voted Thursda",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Dec. 18 is World Arabic Language Day",
-"link": "https://languagemagazine.com/2026/12/18/dec-18-is-world-arabic-language-day-2/?utm_source=rss&utm_medium=rss&utm_campaign=dec-18-is-world-arabic-language-day-2",
-"source": "Language Magazine",
-"date": "2026-12-18",
-"summary": "Every December 18 since 2012, the United Nations leads the world in celebrating World Arabic Language Day. It was on that day in 1973 that Arabic became an official and working language of the UN. The theme of this year’s celebration is “Arabic Language & Cultural Diversity: Celebrating Dialogue & Mutual Understanding.",
 "bucket": "el",
 "ms": false
 },
@@ -4201,240 +4246,6 @@
 "source": "Chalkbeat",
 "date": "2026-11-20",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A conservative group that led a failed bid to counteract Amendment 87 filed a lawsuit on Thursday to overturn the measu",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Trump Administration Cancels Mandatory Pay Hike for Head Start Teachers",
-"link": "https://www.the74million.org/zero2eight/trump-administration-cancels-mandatory-pay-hike-for-head-start-teachers/",
-"source": "The 74",
-"date": "2026-11-19",
-"summary": "WASHINGTON (AP) — The Trump administration on Friday said it would cancel a rule mandating pay increases for teachers in Head Start, the federally funded early education program that serves more than 700,000 of the nation’s neediest preschoolers every year. The move will undo a requirement that large Head Start program",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Top Illinois House leaders say not to expect more education funding for public schools in veto session",
-"link": "https://www.chalkbeat.org/chicago/2026/11/19/illinois-legislature-says-no-extra-money-for-chicago-schools-is-expected-in-veto-session/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Top Illinois House leaders say they don’t expect public education to get extra funds during the state legislature’s ong",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "This Week’s Free & Useful Artificial Intelligence Tools For The Classroom",
-"link": "https://larryferlazzo.edublogs.org/2026/11/19/this-weeks-free-useful-artificial-intelligence-tools-for-the-classroom-173/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-19",
-"summary": "At least, for now, I’m going to make this a weekly feature which will highlight additions to THE BEST NEW – & FREE – ARTIFICIAL INTELLIGENCE TOOLS THAT COULD BE USED IN THE CLASSROOM: Slide2Video does just that… LingoGPT is an app that will create bilingual stories. LangWire is a so-so language-teaching chatbot. Ulearn",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "The cost of college is confusing. Some schools are trying to change that",
-"link": "https://www.npr.org/2026/11/19/nx-s1-6023392-e1/the-cost-of-college-is-confusing-some-schools-are-trying-to-change-that",
-"source": "NPR Education",
-"date": "2026-11-19",
-"summary": "A growing number of colleges are trying to reduce widespread public confusion about what college actually costs.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Texas Spent Millions on a Divisive Reading Program. Will It Pay for an Overhaul?",
-"link": "https://www.the74million.org/article/texas-spent-millions-on-a-divisive-reading-program-will-it-pay-for-an-overhaul/",
-"source": "The 74",
-"date": "2026-11-19",
-"summary": "As a state representative, Texas Gov.-elect Gina Hinojosa frequently criticized Gov. Greg Abbott’s administration, including the Texas Education Agency, for using emergency powers to execute huge government contracts with little transparency. “Someone’s getting rich,” she posted in 2024 as costs to develop a state-owne",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Test scores, enrollment, demographics: What we know about the schools IPS has proposed closing",
-"link": "https://www.chalkbeat.org/indiana/2026/11/19/ips-school-closure-proposal-would-affect-10-percent-of-students/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The schools Indianapolis Public Schools is planning to close tend to be smaller and have been losing students faster th",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Teachers union fires legal shot over pension clawback",
-"link": "https://www.chalkbeat.org/newyork/2026/11/19/uft-united-federation-of-teachers-paraprofessional-pension-lawsuit/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "This story was originally published on Nov. 19 by The City Reporter. Sign up here to get the latest stories from The City Reporter delivered to you each morning. The United Federation of Teachers formally announced its intent to sue the main pension fund covering the city’s retired educators over a pension clawback imp",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Study Outlines Specific Student Motivation Strategies",
-"link": "https://larryferlazzo.edublogs.org/2026/11/19/study-outlines-specific-student-motivation-strategies/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-19",
-"summary": "Erika A. Patall is a USC education professor who co-wrote a book chapter for Oxford Press titled 26 Instructional Practices That Support Adaptive Motivation, Engagement, and Learning, and a short summary for Ed Source called Grades vs. learning: AI reveals the flaws in our education system. The chapter is behind a payw",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Specialized school being investigated for restraint has overcorrected, former staff members allege",
-"link": "https://www.chalkbeat.org/colorado/2026/11/19/former-staff-members-austin-centers-westminster-say-school-overcorrected/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Months after Colorado officials began investigating a specialized school for allegedly improperly restraining students,",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Sold a story: It’s up to us",
-"link": "https://hechingerreport.org/sold-a-story-its-up-to-us/",
-"source": "The Hechinger Report",
-"date": "2026-11-19",
-"summary": "This podcast, Sold a Story, was produced by APM Reports and reprinted with permission. Sold a Story is an investigative podcast about how kids learn — what works in the classroom, the science behind those insights and why that research often doesn’t make it into schools. Season 1 revealed why so many kids are strugglin",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Sentences Of The Week",
-"link": "https://larryferlazzo.edublogs.org/2026/11/19/sentences-of-the-week-45/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-19",
-"summary": "I thought readers might, or might not, find this new regular post useful. Each week, I highlight several sentences, with links to their sources, that I find interesting/concerning/useful. And they may, or may not, be directly connected to education. I may also include my own comments or related links. This regular post",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Schools don’t have to check student gender to comply with transgender athlete ballot issue, Colorado officials say",
-"link": "https://www.chalkbeat.org/colorado/2026/11/19/education-department-guidance-no-gender-checks-needed-prop-134/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. New guidance from Colorado officials says schools don’t need to verify whether a student is male or female to comply wi",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Philly cut substitute teacher roles to save money. Now the district wants $11 million more for them.",
-"link": "https://www.chalkbeat.org/philadelphia/2026/11/19/school-district-wants-more-money-for-substitute-teachers-after-cutting-them/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Less than a year ago, Philadelphia school officials said eliminating hundreds of substitute teacher positions would sav",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Pennsylvania Board of Education rejects proposal to change cut scores, citing lack of transparency",
-"link": "https://www.chalkbeat.org/philadelphia/2026/11/19/pennsylvania-proposal-to-change-state-test-cut-scores-fails-to-pass/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Pennsylvania State Board of Education rejected the Department of Education’s proposal to change how it scores stude",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Opinion: The Trouble with Looking for Miracle Cures in Education",
-"link": "https://www.the74million.org/article/the-trouble-with-looking-for-miracle-cures-in-education/",
-"source": "The 74",
-"date": "2026-11-19",
-"summary": "Imagine finding the one instructional approach that could finally solve our reading problems, close achievement gaps, and give every child the education they deserve. No more arguments about pedagogy. No more endless debates about which programs work. Just follow the evidence, adopt the method and poof! Watch children ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Opinion: Fear in the Hallways, Cuts in the Budget: The Real Cost of Targeting Immigrants",
-"link": "https://www.the74million.org/article/fear-in-the-hallways-cuts-in-the-budget-the-real-cost-of-targeting-immigrants/",
-"source": "The 74",
-"date": "2026-11-19",
-"summary": "Nearly 20 years ago, Oklahoma adopted what was then the strictest anti-immigrant bill in the country. House Bill 1804 aimed to eliminate public funding and jobs for undocumented immigrants, pushed police officers to check folks’ immigration status and made it a felony to harbor and transport undocumented individuals. T",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "OPINION: For a well-prepared workforce, schools must rethink the kinds of skills that will be useful in a changing economy",
-"link": "https://hechingerreport.org/workforce-preparation-changing-economy/",
-"source": "The Hechinger Report",
-"date": "2026-11-19",
-"summary": "For years, the debate about artificial intelligence and jobs has understandably focused on which workers machines will replace. People are worried about job security, and employers are seeking efficiencies. Yet as AI-supported tasks and outputs become increasingly commonplace in virtually every workplace, the conversat",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "New state dashboard reveals Colorado young people need more help connecting to college and careers",
-"link": "https://www.chalkbeat.org/colorado/2026/11/19/jared-polis-releases-lets-get-ready-data-dashboard/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "On Monday, Gov. Jared Polis unveiled a new data dashboard focused on young people’s career readiness, civic experiences, and personal well-being. It’s an initiative he pushed for during his time as chair of the National Governors Association . The new scorecard shows the state scored a 21.14 out of 30 this year in the ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Neslihan",
-"link": "https://www.ilctr.org/neslihan/",
-"source": "Immigrant Learning Center",
-"date": "2026-11-19",
-"summary": "Neslihan wanted to continue her educator career after moving to the United States from Turkey, but felt her English wasn't strong enough. The post Neslihan appeared first on The Immigrant Learning Center .",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Nearly 1,100 NYC schools lost enrollment this year. See if your school was one of them.",
-"link": "https://www.chalkbeat.org/newyork/2026/11/19/nyc-student-enrollment-losses-by-school/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Nearly two-thirds of New York City public schools lost enrollment over the past year, according to newly released schoo",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Last year, this Memphis teacher started a school food pantry. It now serves over 250 students.",
-"link": "https://www.chalkbeat.org/tennessee/2026/11/19/memphis-teacher-feeds-hundreds-with-school-food-pantry/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Denise Wilson decided to become a Memphis teacher 10 years ago while working at a local Wendy’s. “I had a lot of teenag",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "IHL board taps national firm to assist with Mississippi University for Women president search",
-"link": "https://mississippitoday.org/2026/11/19/ihl-board-taps-national-firm-to-assist-with-mississippi-university-for-women-president-search/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-11-19",
-"summary": "A Boston-based search firm will help recruit and evaluate candidates to lead MUW. The firm will also help the Mississippi college board develop a job profile.",
-"bucket": "gen",
-"ms": true
-},
-{
-"title": "Head Start Advocates Want Change, Just Not the Kind the Administration Proposed",
-"link": "https://www.the74million.org/zero2eight/head-start-advocates-want-change-just-not-the-kind-the-administration-proposed/",
-"source": "The 74",
-"date": "2026-11-19",
-"summary": "It’s been a little over three months since the Trump administration unveiled its proposal to drastically reduce the performance standards for Head Start, the federal antipoverty program that began in the 1960s and has been supported by decades of science and research. On Aug. 7, the Administration for Children and Fami",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Google Says Schools Can’t Have Search Without AI. Some Are Finding a Way.",
-"link": "https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way",
-"source": "EdSurge",
-"date": "2026-11-19",
-"summary": "Districts and filtering companies were blocking AI search results long before Google’s new policy.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "As the Denver Preschool Program turns 20, it’s expanding its early childhood mission",
-"link": "https://www.chalkbeat.org/colorado/2026/11/19/denver-preschool-program-launches-first-step-collective/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. As Denver Mayor Mike Johnston pitches universal childcare as a way to keep the city affordable, the city’s 20-year-old ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "A proven way to keep teachers in needy schools is losing ground",
-"link": "https://www.chalkbeat.org/2026/11/19/teacher-pay-in-high-poverty-schools-turnover/",
-"source": "Chalkbeat",
-"date": "2026-11-19",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. States and school districts all across the country face the same problem: Teachers are far more likely to leave high-po",
 "bucket": "gen",
 "ms": false
 }
