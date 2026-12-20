@@ -35,10 +35,10 @@
  {
   "u": "series-magazines.html",
   "t": "Magazines & Bulletins",
-  "o": "Every issue of the teacher magazine (No. 1 to No. 4), the Teaching the ELPT special issue, the student magazine, the bulletins and the Tech Radar, in one rack.",
+  "o": "Every issue of the teacher magazine (No. 1 to No. 5), the Teaching the ELPT special issue, the student magazine, the bulletins and the Tech Radar, in one rack.",
   "f": "Series · 7 issues + bulletins",
   "g": "Every classroom teacher",
-  "k": "Every EL Publishing periodical in one rack. The teacher magazine: No. 1 Every Teacher (Sept 2026), No. 2 The Field Atlas (Oct), No. 3 The Language of Belonging (Nov), No. 4 The Language of Home (Dec, with a K–12 edition). The special issues: Christmas Around the World (36 pages, K–12, every subject) and Teaching the ELPT (24 pages, interactive). The student magazine Many Voices, Issue 1. Then the bulletins: The Language Bridge, What's New in Teaching English Learners (Field Notes, with evidence ratings) and the monthly EL Tech Radar. For the day-by-day version, read Today in EL.",
+  "k": "Every EL Publishing periodical in one rack. The teacher magazine: No. 1 Every Teacher (Sept 2026), No. 2 The Field Atlas (Oct), No. 3 The Language of Belonging (Nov), No. 4 The Language of Home (Dec, with a K–12 edition), No. 5 The Language of Growth (Jan 2027, with a page-turning edition). The special issues: Christmas Around the World (36 pages, K–12, every subject) and Teaching the ELPT (24 pages, interactive). The student magazine Many Voices, Issue 1. Then the bulletins: The Language Bridge, What's New in Teaching English Learners (Field Notes, with evidence ratings) and the monthly EL Tech Radar. For the day-by-day version, read Today in EL.",
   "th": "",
   "pin": "",
   "new": ""
@@ -1035,11 +1035,11 @@
  },
  {
   "u": "tech-radar.html",
-  "t": "Fifteen New Tech Tools for English Learners",
+  "t": "Fourteen New Tech Tools for English Learners",
   "o": "What is new and free this month, with a classroom use for each lane.",
   "f": "Radar · Updated weekly",
   "g": "Every classroom teacher",
-  "k": "Verified this month: Sentence Builder & Grammar Frames Lab (newest, Dec 8), Picture Dictionary & Survival Vocabulary Builder, Listen & Speak in English, Khan Academy Writing Coach, Guided Learning in Google Classroom, Snorkl and more — what's new, what it costs, a four-lane classroom use for each, and a watch list.",
+  "k": "Verified this month: Gemini in Google Classroom student study tools (newest, Oct 6), Read Along in Google Classroom, SpeakingMonkey, MinuteMic, Brisk Boost and Google Translate Practice — what's new, what it costs, a four-lane classroom use for each, and a watch list.",
   "th": "",
   "pin": "",
   "new": ""
@@ -1076,6 +1076,28 @@
   "th": "thumbs/el-special-2026-12-world-interactive.jpg",
   "pin": "",
   "new": "2026-11-24"
+ },
+ {
+  "u": "el-magazine-2027-01.html",
+  "t": "The Language of Growth · January 2027",
+  "o": "The January issue: the ELPT countdown, a goal routine for any class, fifteen lessons, every classroom, a K–12 edition and an ELPA21 insert.",
+  "f": "Magazine · Jan 2027 · No. 5 · 42 pages · K–12",
+  "g": "Every classroom teacher",
+  "k": "The January 2027 issue (No. 5) of the EL Publishing English Learner Magazine, themed The Language of Growth: an editor's letter on the second first day of a new semester; a two-page teaching feature (know it, aim it, show it) with Emerging, Progressing and Extension supports and a goal card; the cover story, The Countdown, laying out the six weeks before the ELPA21 window one domain a week with coaching notes and a tracker; January with care; a reading lab (The Seed Library on the Second Floor); a voice studio with a radio interview (Seventeen Fridays) and a 60-second goal talk; a language workshop on will, going to and so that plus six words that travel; a literary lens (Slow Is How Fast Happens); a letter to your May self and a daylight graph; the Goal Wall and a family page in English and Spanish; a 90-minute block and fifteen lessons; an original check, rubric, growth log and answer keys; Mississippi ELA standards and one move for every subject; a K–12 edition for K–2, 3–5 and 6–8; and an 8-page black-and-white ELPA21 insert bound in. Free PDF, every page previewed, plus a page-turning edition.",
+  "th": "thumbs/el-magazine-2027-01.jpg",
+  "pin": "",
+  "new": "2026-12-20"
+ },
+ {
+  "u": "el-magazine-2027-01-interactive.html",
+  "t": "The Language of Growth · Page-Turning Edition",
+  "o": "Turn the January issue's pages on any device, hear the readings aloud, take the practice with instant feedback and fill in a goal card.",
+  "f": "Interactive · Jan 2027 · 42 pages · listen-along · practice",
+  "g": "Every classroom teacher",
+  "k": "The page-turning edition of The Language of Growth (January 2027) for any device: turn the pages with a tap, a swipe or the arrow keys, tap the contents to jump, hear the reading lab, the radio interview and the short story read aloud with a phone-safe synthesized voice, flip the vocabulary cards, take the student check and the ELPA21-style insert (reading, listening with hidden scripts, editing) with instant feedback, fill in a goal card that stays on the device and prints, set your test date for the six-week countdown, and find the day length for any date. No account and nothing to install.",
+  "th": "thumbs/el-magazine-2027-01.jpg",
+  "pin": "",
+  "new": "2026-12-20"
  },
  {
   "u": "el-magazine-2026-12.html",

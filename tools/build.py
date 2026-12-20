@@ -726,7 +726,7 @@ def insert_at(s, tag, payload, last):
 wired = 0
 NO_CHROME = {"commercial.html", "video-stage.html", "avatar-stage.html", "timer.html",  # a full-screen stage; no bar, no theme toggle
              "storm-reading-sets.html", "storm-writing-sets.html", "storm-listening-sets.html", "storm-speaking-sets.html",
-             "el-special-2026-12-world-interactive.html"}  # Storm Studio engine: own rail, own dark mode; home-button.js links back
+             "el-special-2026-12-world-interactive.html", "el-magazine-2027-01-interactive.html"}  # Storm Studio engine: own rail, own dark mode; home-button.js links back
 GC_TAG = '<script data-goatcounter="https://elpublishing.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'  # visit counts; hub-chrome.js adds it on every other page
 for page in sorted(ROOT.glob("*.html")):
     if page.name in NO_CHROME:
