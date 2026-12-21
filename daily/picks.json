@@ -1,40 +1,42 @@
 {
-  "updated": "2026-12-20T11:19:51Z",
+  "updated": "2026-12-21T11:24:45Z",
   "picks": [
     {
-      "title": "Colorado District Spent Federal English Learner Funds on Teachers’ Grad School",
-      "url": "https://www.the74million.org/article/colorado-district-spent-federal-english-learner-funds-on-teachers-grad-school/",
-      "source": "The 74",
-      "date": "2026-12-18",
-      "take": "Records show Cherry Creek Schools near Denver paid about $270,000 in Title III money to Adams State for teachers' CLDE endorsement courses, roughly a third of one year's EL grant. Colorado calls it allowable only if supplemental; a former federal EL office head says it isn't automatic. Mississippi districts file the same Title III plans.",
-      "try": "Ask who manages your district's Title III plan and what this year's funds buy for students, not just adults.",
+      "title": "Teachers of English Learners Aren't Getting Enough Instructional Coaching",
+      "url": "https://www.edweek.org/teaching-learning/teachers-of-english-learners-arent-getting-enough-instructional-coaching/2026/12",
+      "source": "Education Week",
+      "date": "2026-12-17",
+      "take": "An EdWeek Research Center survey of 1,122 EL educators found only 36% got the right amount of feedback-based coaching last year; a third got too little and 13% none. ESL and bilingual teachers fared worse, and only 13% plan daily with content teachers. In a Mississippi building with one EL specialist, that gap is the planning calendar.",
+      "try": "Book one 20-minute planning slot this week with the content teacher whose class holds the most ELs, and bring one student's writing sample.",
       "lanes": [
+        "Admin",
+        "Emerging",
+        "Progressing"
+      ]
+    },
+    {
+      "title": "What's Ahead for English Learners and Immigrant Students in 2027",
+      "url": "https://www.edweek.org/teaching-learning/whats-ahead-for-english-learners-and-immigrant-students-in-2027/2026/12",
+      "source": "Education Week",
+      "date": "2026-12-17",
+      "take": "EdWeek's year-ahead preview tracks three threads: immigration enforcement near schools that is cutting attendance and enrollment, state fights over undocumented students' right to free schooling, and the dismantled federal EL office whose duties moved to other agencies. Mississippi districts still owe ESSA their EL services whether or not Washington is watching.",
+      "try": "Confirm with your counselor who the point person is when a family stops responding, and what the re-enrollment steps are for a student who returns.",
+      "lanes": [
+        "Newcomer",
         "Admin"
       ]
     },
     {
-      "title": "Big New Analysis Of What Works In Reading Instruction For Older Readers – Here’s What It Says",
-      "url": "https://larryferlazzo.edublogs.org/2026/04/17/big-new-analysis-of-what-works-in-reading-instruction-for-older-readers-heres-what-it-says/",
-      "source": "Larry Ferlazzo",
-      "date": "2026-04-17",
-      "take": "Ferlazzo re-ran this post Dec. 19. It covers an open-access meta-analysis of reading interventions for grades 4–12: vocabulary instruction had the largest effect, especially when the classroom teacher delivered it; comprehension strategies helped; fluency-only, spelling-only and phonology-only work did little. For secondary ELs, that argues for content vocabulary taught in class, not pull-out drills.",
-      "try": "Pick five words your lesson depends on, teach them before the reading with a picture and a sentence, and have students use each once.",
+      "title": "Culturally Responsive Teaching Isn't Performative: How to Get It Right",
+      "url": "https://www.edweek.org/leadership/opinion-culturally-responsive-teaching-isnt-performative-how-to-get-it-right/2026/07",
+      "source": "Education Week (Larry Ferlazzo)",
+      "date": "2026-07-20",
+      "take": "Ferlazzo re-ran this Classroom Q&A on Dec. 20. A literacy consultant, a biliteracy coach and a multilingual services director argue that posters and heritage-month poems are not the work. Their practices are everyday ones: four questions to ask of any unit, student languages displayed and used in discussion, and students supplying examples from their own countries.",
+      "try": "In tomorrow's lesson, ask students for one example from their home country or neighborhood and write it on the board next to the textbook example.",
       "lanes": [
         "Emerging",
         "Progressing",
         "Challenge"
-      ]
-    },
-    {
-      "title": "To help more students graduate, Philadelphia focuses on high school’s ‘forgotten year’",
-      "url": "https://www.chalkbeat.org/philadelphia/2026/12/17/network-helping-freshman-stay-on-track-to-graduate-expands-to-10th-grade/",
-      "source": "Chalkbeat",
-      "date": "2026-12-17",
-      "take": "Philadelphia is extending its ninth-grade on-track network to five high schools' sophomores after finding nearly one in five on-track freshmen slip in tenth grade and few recover. Schools audit schedules so core classes aren't first period, run catch-up cafes, and check GPA and absences every two weeks. Newcomers who arrive mid-year lose credits the same quiet way.",
-      "try": "Pull the credit count for each EL sophomore on your roster and flag anyone missing a required core credit before the semester ends.",
-      "lanes": [
-        "Progressing",
-        "Admin"
       ]
     }
   ]
