@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T15:49+00:00",
+"updated": "2026-12-21T19:57+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -74,6 +74,141 @@
 },
 "items": [
 {
+"title": "‘Don’t look at us’: Schools are grappling with AI policies. Nobody has it figured out",
+"link": "https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/",
+"source": "The Hechinger Report",
+"date": "2026-12-21",
+"summary": "At Decatur High School in Georgia, senior Zoe Smith never quite knows what the rules for artificial intelligence will be until she walks through the classroom door. Her school district blocks AI chatbots on school-issued laptops. But teachers have discretion to determine whether and how much a student can use AI on a g",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Survey Finds Employers Want Critical Thinking & Communication Skills – AI Knowledge, Not So Much",
+"link": "https://larryferlazzo.edublogs.org/2026/12/21/survey-finds-employers-want-critical-thinking-communication-skills-ai-knowledge-not-so-much/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-21",
+"summary": "Job hunting? Employers prefer critical-thinking skills to AI chops is a recent NPR story reporting on a Gallup survey of employers. I think this is pretty important info that can counteract the frenzy about helping students develop AI literacy skills. I’m not suggesting that we shouldn’t – certainly I did units on AI i",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Still No Clear Plan to Stabilize Louisiana Teacher Pay After Months of Study",
+"link": "https://www.the74million.org/article/still-no-clear-plan-to-stabilize-louisiana-teacher-pay-after-months-of-study/",
+"source": "The 74",
+"date": "2026-12-21",
+"summary": "A monthslong study of Louisiana’s public school funding formula has not provided a clear path toward stabilizing funding for K-12 faculty and staff salaries next school year. Teachers and support staff face losing stipends of $2,000 and $1,000, respectively, that they’ve received four years in a row. Gov. Jeff Landry a",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Sharing Standards",
+"link": "https://languagemagazine.com/2026/12/21/sharing-standards/?utm_source=rss&utm_medium=rss&utm_campaign=sharing-standards",
+"source": "Language Magazine",
+"date": "2026-12-21",
+"summary": "ACTFL (American Council on the Teaching of Foreign Languages) has filed litigation against Avant Assessment and the Global Seal of Biliteracy, alleging in a statement that they “needed to take action in response to Avant Assessment’s false and misleading claims that its tests produce ACTFL® scores,” adding that “an off",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Quarter of Oregon Students Missed Several Days in First Weeks of School Year",
+"link": "https://www.the74million.org/article/quarter-of-oregon-students-missed-several-days-in-first-weeks-of-school-year/",
+"source": "The 74",
+"date": "2026-12-21",
+"summary": "About one-quarter of Oregon’s K-12 students missed several days of school during the first few weeks of the school year, according to quarterly attendance data from the Oregon Department of Education. The absentee rate is greatest among students in middle and high school and typically gets worse as the year progresses,",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Philadelphia has struggled to boost literacy rates. At this school, intensive tutoring shows promise.",
+"link": "https://www.chalkbeat.org/philadelphia/2026/12/21/moffet-elementary-uses-tutoring-to-boost-literacy/",
+"source": "Chalkbeat",
+"date": "2026-12-21",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Philadelphia teacher Megan Zor frequently references one statistic: About 95% of all children can learn to read profici",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Opinion: Governors Must Act Quickly on AI in Schools",
+"link": "https://www.the74million.org/article/governors-must-act-quickly-on-ai-in-schools/",
+"source": "The 74",
+"date": "2026-12-21",
+"summary": "Ask any governor what they want for students in their state and you will hear two things: better learning outcomes in school and success after high school graduation. Neither goal is reachable without a plan for artificial intelligence in classrooms. The current public debate has two sides: those who are going all-in o",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "OPINION: Students need clear, transparent information about what comes after high school",
+"link": "https://hechingerreport.org/opinion-students-need-clear-transparent-information-about-what-comes-after-high-school/",
+"source": "The Hechinger Report",
+"date": "2026-12-21",
+"summary": "For generations, we’ve encouraged young people to think about college as the natural next step after high school. We help students research universities, decide where to apply and prepare for admissions tests. We have tended to spend far less time helping them explore the careers they might pursue and the educational p",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "NYC AI policy has made little change in high schools, students say",
+"link": "https://www.chalkbeat.org/newyork/2026/12/21/high-school-students-respond-to-nyc-ai-policy/",
+"source": "Chalkbeat",
+"date": "2026-12-21",
+"summary": "This story was produced by Firsthand , a national student reporting initiative from The Bell . Firsthand stories are pitched, reported, and written by high school students from coast to coast on the biggest topics in public education. Firsthand is supported by the Walton Family Foundation. In September, New York City P",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "My Three Holiday Gifts To You!",
+"link": "https://larryferlazzo.edublogs.org/2026/12/21/my-three-holiday-gifts-to-you-13/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-21",
+"summary": "Here are three Holiday Gifts To Readers (that I give every year!): First, He understood not only what we did but what we were supposed to do is from The Los Angeles Times, and I think it’s the best newspaper story ever written about Christmas. Second, here’s one of my favorite education-related videos. It’s […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Mikie Sherrill opts New Jersey into Trump-backed education tax credits",
+"link": "https://www.chalkbeat.org/newark/2026/12/21/sherrill-opts-new-jersey-into-trump-backed-federal-tax-credit-scholarship/",
+"source": "Chalkbeat",
+"date": "2026-12-21",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. New Jersey Gov. Mikie Sherrill announced Monday she’s opting her state into the Trump-backed Federal Scholarship Tax Cr",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "I Never Sent Students to the Office. Now, I Am the Office.",
+"link": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office",
+"source": "EdSurge",
+"date": "2026-12-21",
+"summary": "Assistant principals can provide crucial connection, not just correction, for students with disruptive behavior.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "How Much Does It Actually Cost to Run a Childcare Program?",
+"link": "https://www.the74million.org/zero2eight/how-much-does-it-actually-cost-to-run-a-childcare-program/",
+"source": "The 74",
+"date": "2026-12-21",
+"summary": "",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Ed Tech Digest",
+"link": "https://larryferlazzo.edublogs.org/2026/12/21/ed-tech-digest-449/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-21",
+"summary": "Ten years ago, in another somewhat futile attempt to reduce the backlog of resources I want to share, I began this occasional “Ed Tech Digest” post where I share three or four links I think are particularly useful and related to…ed tech, including some Web 2.0 apps. You might also be interested in checking out all my [",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "ADHD, grade inflation, school shootings and AI: What the research reveals",
+"link": "https://hechingerreport.org/top-proof-points-2026/",
+"source": "The Hechinger Report",
+"date": "2026-12-21",
+"summary": "What does the research really tell us about the things schools are doing? This year, I dug into studies about everything from ADHD accommodations and grade inflation to school shootings and cellphone bans. I also took a particularly hard look at the fast-growing body of research on artificial intelligence in education,",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "“Name Daisy” Will Tell You Anything You Wanted To Know About Any Name At ALL",
 "link": "https://larryferlazzo.edublogs.org/2026/12/20/name-daisy-will-tell-you-anything-you-wanted-to-know-about-any-name-at-all/",
 "source": "Larry Ferlazzo",
@@ -97,6 +232,15 @@
 "source": "The 74",
 "date": "2026-12-20",
 "summary": "When the New York State Senate and Assembly reconvene Jan. 6, they’ll have the option of reintroducing a pair of bills that would mandate a minimum 30 minutes of daily elementary school recess. New York does not currently have any law requiring recess of any duration. New York City only has Department of Education guid",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Charter School Accused of Misspending $180M Approved to Expand",
+"link": "https://www.the74million.org/article/charter-school-accused-of-misspending-180m-approved-to-expand/",
+"source": "The 74",
+"date": "2026-12-20",
+"summary": "This story was originally published by CalMatters. Sign up for their newsletters. A Sacramento charter school the state says misspent $180 million will expand into a neighboring community – under a new name — after the Sutter County board of education approved its charter request Wednesday night. The board voted 4-1 to",
 "bucket": "gen",
 "ms": false
 },
@@ -4103,150 +4247,6 @@
 "date": "2026-11-21",
 "summary": "John Warner wrote a good piece titled The Emotional Toll of AI in Education. I highlighted in the above text what I thought was his most important point. I’ve always been an advocate of creating situations in the classroom where students can see the impact their learning is having, and I think that’s become […]",
 "bucket": "el",
-"ms": false
-},
-{
-"title": "“How the Turbulent Political Climate Has Affected Classrooms”",
-"link": "https://larryferlazzo.edublogs.org/2026/11/20/how-the-turbulent-political-climate-has-affected-classrooms/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-20",
-"summary": "How the Turbulent Political Climate Has Affected Classrooms is the headline on one of my Education Week columns. Student attitudes have changed, as has how some educators teach, in this period of divisiveness. Here are some excerpts:",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "‘Now We Have to Deliver:’ New Texas House Member on Her Education Goals",
-"link": "https://www.the74million.org/article/now-we-have-to-deliver-new-texas-house-member-on-her-education-goals/",
-"source": "The 74",
-"date": "2026-11-20",
-"summary": "Democrat Montserrat Garibay, who won Texas House District 49 in this month’s history-making election, told The 74 she has big plans for education when she assumes her new role in January. Garibay will take the seat vacated by Gina Hinojosa, who successfully challenged Republican Greg Abbott for governor, denying the co",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Winning Over Translation",
-"link": "https://languagemagazine.com/2026/11/20/winning-over-translation/?utm_source=rss&utm_medium=rss&utm_campaign=winning-over-translation",
-"source": "Language Magazine",
-"date": "2026-11-20",
-"summary": "Andrea Honigsfeld, Maria G. Dove, and Carrie McDermott Goldman look beyond translation to build language, literacy, and relationships Amara, a tenth-grade new arrival from Guinea, sat through a biology class while a paraprofessional quietly translated the information into French on her phone. By the end of the period, ",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "The Best Fun Videos For English Language Learners In 2026 – Part Two",
-"link": "https://larryferlazzo.edublogs.org/2026/11/20/the-best-fun-videos-for-english-language-learners-in-2026-part-two/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-20",
-"summary": "I use short, funny video clips a lot when I’m teaching ELLs, and you can read in detail about how I use them in The Best Popular Movies/TV Shows For ESL/EFL (& How To Use Them). In short, there are many ways to use them that promote speaking, listening, writing and reading (including having students […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Parents criticize IPS plans to close schools and renegotiate Innovation Network contracts",
-"link": "https://www.chalkbeat.org/indiana/2026/11/20/parents-criticize-ips-school-closure-plan-and-innovation-network-changes/",
-"source": "Chalkbeat",
-"date": "2026-11-20",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Parents and other community members are criticizing Indianapolis Public Schools’ recent proposals to close schools and ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Opinion: Consent — and the Courage to Speak Up — Must Be Taught Long Before College",
-"link": "https://www.the74million.org/article/consent-and-the-courage-to-speak-up-must-be-taught-long-before-college/",
-"source": "The 74",
-"date": "2026-11-20",
-"summary": "When my 9-year-old son was little, I used to put him in a shirt that said, “Boys will be boys,” but the words were crossed out and underneath it read: “Boys will be good human beings.” That should be the standard — not just for boys, but for all children. And it starts with parents, […]",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "New York investigation finds no errors behind steep swings in grades 3-5 reading scores",
-"link": "https://www.chalkbeat.org/newyork/2026/11/20/ny-education-department-reading-test-scores-investigation/",
-"source": "Chalkbeat",
-"date": "2026-11-20",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. After reading test scores for New York students in grades 3-5 dropped significantly last school year following big gain",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Nevada Parents Push Lawmakers for 45-Minute Daily Recess in Elementary Schools",
-"link": "https://www.the74million.org/article/nevada-parents-push-lawmakers-for-45-minute-daily-recess-in-elementary-schools/",
-"source": "The 74",
-"date": "2026-11-20",
-"summary": "The first time her daughter came home saying she’d missed recess for “study hall,” Brandi Vesco thought nothing of it. But as it continued to happen, she began to see skipped recess as a bigger problem. Vesco found out the school was keeping kids from recess if they hadn’t finished their in-class work. On Wednesdays, [",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Indianapolis Public Schools Proposes Closing 6 Schools Amid Declining Enrollment and Budget Shortfall",
-"link": "https://www.the74million.org/article/indianapolis-public-schools-proposes-closing-6-schools-amid-declining-enrollment-and-budget-shortfall/",
-"source": "The 74",
-"date": "2026-11-20",
-"summary": "Indianapolis Public Schools is proposing to close six schools after this school year as student enrollment plunges and budget problems plague the district. The following schools would be affected, according to information shared at a Tuesday agenda review session of the IPS school board, which is expected to take actio",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "In a split vote, Caron Blanke appointed to fill a vacancy on Denver school board",
-"link": "https://www.chalkbeat.org/colorado/2026/11/20/denver-school-board-appoints-caron-blanke-to-vacant-district-3-seat/",
-"source": "Chalkbeat",
-"date": "2026-11-20",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A Denver Public Schools parent who was runner-up in last year’s school board election was appointed Thursday to fill a ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Foundation Funded Initiative Chooses To Fund Three AI Projects Supporting English Language Learners",
-"link": "https://larryferlazzo.edublogs.org/2026/11/19/foundation-funded-initiative-chooses-to-fund-three-ai-projects-supporting-english-language-learners/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-20",
-"summary": "In March, I posted about a big foundation-funded initiative to develop Artificial Intelligence tools to support English Language Learners (see This Is Interesting: Foundations Putting A Bunch Of Money Into Creating AI Tools For English Language Learners). In that post, I also shared some concerns about they’re not real",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Denver school board, superintendent disagree on whether goals should be aspirational or realistic",
-"link": "https://www.chalkbeat.org/colorado/2026/11/20/denver-school-board-superintendent-disagree-on-goal-setting/",
-"source": "Chalkbeat",
-"date": "2026-11-20",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Twenty-one percent. That’s the goal that Denver Superintendent Alex Marrero set for the percentage of Latino students w",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Denver Democrats call on nonpartisan school board to reevaluate censure of VP Monica Hunter",
-"link": "https://www.chalkbeat.org/colorado/2026/11/20/denver-democrats-call-on-school-board-to-reconsider-monica-hunter-censure/",
-"source": "Chalkbeat",
-"date": "2026-11-20",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Denver Democrats are urging the nonpartisan school board to reconsider its censure of Vice President Monica Hunter ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Democrats Took Power in the States. Now Comes the Hard Part on Education",
-"link": "https://www.the74million.org/article/democrats-took-power-in-the-states-now-comes-the-hard-part-on-education/",
-"source": "The 74",
-"date": "2026-11-20",
-"summary": "Headlines following this month’s seismic midterm elections have largely focused on the high drama of national politics, from challenges to the Senate leadership to the emergence of new contenders in the upcoming presidential nomination fight. Less attention has been devoted to a quieter revolution unfolding far from Wa",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Could Shohei Ohtani’s Goal-Setting Process Be Used By Students?",
-"link": "https://larryferlazzo.edublogs.org/2026/11/20/could-shohei-ohtanis-goal-setting-process-be-used-by-students/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-20",
-"summary": "The New York Times ran a very interesting story about the goal-setting method used by baseball superstar Shohei Ohtani – it’s called the Harada Method. The article is headlined Shohei Ohtani used this goal-setting method when he was a freshman in high school, and here’s a tweet about it that actually shows his goal […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Conservative group files lawsuit to stop Amendment 87 alleging it won’t benefit Colorado education",
-"link": "https://www.chalkbeat.org/colorado/2026/11/20/advance-colorado-files-lawsuit-to-overturn-amendment-87-education-ballot-measure/",
-"source": "Chalkbeat",
-"date": "2026-11-20",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A conservative group that led a failed bid to counteract Amendment 87 filed a lawsuit on Thursday to overturn the measu",
-"bucket": "gen",
 "ms": false
 }
 ]
