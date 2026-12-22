@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T19:57+00:00",
+"updated": "2026-12-22T17:40+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -69,10 +69,127 @@
 }
 ],
 "counts": {
-"el": 144,
-"gen": 320
+"el": 146,
+"gen": 330
 },
 "items": [
+{
+"title": "With no yellow school bus option, these Memphis families started their own — on bikes",
+"link": "https://www.chalkbeat.org/tennessee/2026/12/22/memphis-families-start-bike-bus-for-safer-school-commute/",
+"source": "Chalkbeat",
+"date": "2026-12-22",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. On a rare warm Memphis morning in early December, a group of nearly 25 children parked their bikes at the corner of Bar",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "What’s Ahead for Education and Edtech in 2027",
+"link": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027",
+"source": "EdSurge",
+"date": "2026-12-22",
+"summary": "Educators, researchers and industry leaders share their predictions — and what gives them hope.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Proton Is An Interesting New Translation Tool",
+"link": "https://larryferlazzo.edublogs.org/2026/12/22/proton-is-an-interesting-new-translation-tool/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-22",
+"summary": "Google Translate is obviously just about everybody’s “go-to” translation tool – it’s fast, relatively accurate, can do audio. In fact, here are my previous posts about its best features: Google Translate Announced Improvements Today – It Just Keeps Getting Better Google Translate’s “Practice” Feature Finally Makes Itse",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Our 16 Most Read, Powerful and Talked-About Education Essays of 2026",
+"link": "https://www.the74million.org/article/our-16-most-read-powerful-and-talked-about-education-essays-of-2026/",
+"source": "The 74",
+"date": "2026-12-22",
+"summary": "For the first time since we at The 74 started compiling our annual year-end roster of most read, talked-about and impactful essays, op-eds with a local focus were the top attention-getters by a huge margin. Whether it was the proposed end of high school graduation exams in New Jersey, success in engaging students in Wa",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now",
+"link": "https://www.the74million.org/article/california-governor-must-opt-in-to-the-federal-scholarship-tax-credit-now/",
+"source": "The 74",
+"date": "2026-12-22",
+"summary": "California has an unprecedented opportunity to bring billions of additional dollars in urgently needed educational support to its students and families without taking a single dime from the state’s public school budget. To seize it, Gov. Gavin Newsom must join 34 other states and opt California into the new Federal Sch",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Literacy That Opens Worlds",
+"link": "https://languagemagazine.com/2026/12/22/literacy-that-opens-worlds/?utm_source=rss&utm_medium=rss&utm_campaign=literacy-that-opens-worlds",
+"source": "Language Magazine",
+"date": "2026-12-22",
+"summary": "Rubí Flores offers nine professional learning priorities for stronger multilingual literacy and biliteracy The post Literacy That Opens Worlds appeared first on Language Magazine .",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "I Wrote Nearly 100 NY Times Posts On Teaching ELLs – Here Are Links To All Of Them",
+"link": "https://larryferlazzo.edublogs.org/2026/12/22/i-wrote-nearly-100-ny-times-posts-on-teaching-ells-here-are-links-to-all-of-them-9/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-22",
+"summary": "For several years, I regularly wrote posts for The NY Times Learning Network on teaching English Language Learners. You can see all of them at ALL MY NY TIMES POSTS FOR ENGLISH LANGUAGE LEARNERS – LINKED WITH DESCRIPTIONS.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "How AI Is Forcing Us to Rethink the High School Experience",
+"link": "https://www.the74million.org/article/how-ai-is-forcing-us-to-rethink-the-high-school-experience/",
+"source": "The 74",
+"date": "2026-12-22",
+"summary": "Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school leaders, students and other members of school communities as they investigate the challenges facing the education system in the aftermath of the pandemic — and where we should go from ",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Enrollment in Denver charter schools holds steady even as enrollment in district-run schools declines",
+"link": "https://www.chalkbeat.org/colorado/2026/12/22/denver-charter-school-enrollment-flat-amid-districtwide-declines/",
+"source": "Chalkbeat",
+"date": "2026-12-22",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Kathy Durán can’t pinpoint a singular reason why enrollment at the French American School of Denver jumped 13% this yea",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Deepfakes, privacy fears, misinformation: How schools are teaching students to understand AI’s risks",
+"link": "https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
+"source": "The Hechinger Report",
+"date": "2026-12-22",
+"summary": "HINESBURG, Vt. — What can a Diego Rivera mural from the 1930s showing muscled autoworkers laboring amid conveyor belts and steel say about anxieties around artificial intelligence? More than you’d think. With AI flooding Google searches and students pasting assignments into chatbots like ChatGPT, Claude or Gemini and p",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Classroom Instruction Resources Of The Week",
+"link": "https://larryferlazzo.edublogs.org/2026/12/22/classroom-instruction-resources-of-the-week-566/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-22",
+"summary": "Each week, I publish a post or two containing three or four particularly useful resources on classroom instruction, and you can see them all here. You can also see all my “Best” lists on instructional strategies here. Here are this week’s picks: From Canyons to Verses: Exploring Landforms Through Poetry and AI is from ",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Can Connecticut’s Early Childhood Endowment Deliver Cheaper Care and More Seats?",
+"link": "https://www.the74million.org/zero2eight/can-connecticuts-early-childhood-endowment-deliver-cheaper-care-and-more-seats/",
+"source": "The 74",
+"date": "2026-12-22",
+"summary": "Last year, Connecticut took a huge step toward transforming its childcare and early childhood education system into something new: It created the Early Childhood Education Endowment, a standalone fund that is filled each year with surplus money from the state budget and is dedicated to funding childcare and early learn",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "8 lessons from a tumultuous year in American education",
+"link": "https://www.chalkbeat.org/2026/12/22/8-lessons-from-a-tumultuous-year-in-american-education/",
+"source": "Chalkbeat",
+"date": "2026-12-22",
+"summary": "Writing and reporting are acts of learning. This year I’ve learned a great deal, as I’ve written dozens of stories about U.S. schools and the big debates surrounding American education. Here’s what I’ve taken away over the course of this year — lessons that will surely shape next year too. Click here to continue readin",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "‘Don’t look at us’: Schools are grappling with AI policies. Nobody has it figured out",
 "link": "https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/",
@@ -110,6 +227,15 @@
 "ms": false
 },
 {
+"title": "School districts struggle to find math teachers. JPS is growing its own",
+"link": "https://mississippitoday.org/2026/12/21/jackson-public-schools-teacher-prep/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-21",
+"summary": "Jackson Public Schools and Jackson State University offer a middle college program that helps students complete college and earn teaching certification.",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Quarter of Oregon Students Missed Several Days in First Weeks of School Year",
 "link": "https://www.the74million.org/article/quarter-of-oregon-students-missed-several-days-in-first-weeks-of-school-year/",
 "source": "The 74",
@@ -125,6 +251,15 @@
 "date": "2026-12-21",
 "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Philadelphia teacher Megan Zor frequently references one statistic: About 95% of all children can learn to read profici",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "Outgoing Detroit school board president says Vitti has made progress, but work remains",
+"link": "https://www.chalkbeat.org/detroit/2026/12/21/dpscd-superintendent-nikolai-vitti-performance-review/",
+"source": "Chalkbeat",
+"date": "2026-12-21",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The outgoing president of the Detroit school board, after a meeting in which Superintendent Nikolai Vitti was evaluated",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -173,6 +308,15 @@
 "ms": false
 },
 {
+"title": "Indiana schools can ease requirements for classroom aides under expanded federal waiver",
+"link": "https://www.chalkbeat.org/indiana/2026/12/21/indiana-schools-can-ease-paraprofessional-hiring-rules-under-federal-waiver/",
+"source": "Chalkbeat",
+"date": "2026-12-21",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Indiana public schools will have more flexibility to hire learning aides under a newly expanded federal waiver, as the ",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "I Never Sent Students to the Office. Now, I Am the Office.",
 "link": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office",
 "source": "EdSurge",
@@ -197,6 +341,15 @@
 "date": "2026-12-21",
 "summary": "Ten years ago, in another somewhat futile attempt to reduce the backlog of resources I want to share, I began this occasional “Ed Tech Digest” post where I share three or four links I think are particularly useful and related to…ed tech, including some Web 2.0 apps. You might also be interested in checking out all my [",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "Districts Still Waiting on Feds to Act on Investigations of Staff Misconduct",
+"link": "https://www.the74million.org/article/districts-still-waiting-on-feds-to-act-on-investigations-of-staff-misconduct/",
+"source": "The 74",
+"date": "2026-12-21",
+"summary": "The U.S. Department of Education will ask educators and students nationwide how their schools are handling accusations of staff sexual misconduct. The survey, announced last week, is the latest action the agency is taking to crack down on “pass the trash” practices in which schools reassign staff members who have been ",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -4202,51 +4355,6 @@
 "date": "2026-11-22",
 "summary": "The Providence School Board approved a nearly $200,000 separation package for outgoing Providence Public School District Superintendent Javier Montañez at its Wednesday night meeting. Montañez’s resignation — first announced on Oct. 30 and formally submitted in a Nov. 4 letter — took effect at the end of the day Wednes",
 "bucket": "gen",
-"ms": false
-},
-{
-"title": "LAUSD Spent Over $6 Million on a Phone Ban. Survey Data Show Mixed Results",
-"link": "https://www.the74million.org/article/lausd-spent-over-6-million-on-a-phone-ban-survey-data-show-mixed-results/",
-"source": "The 74",
-"date": "2026-11-21",
-"summary": "A majority of students are complying with Los Angeles Unified’s cellphone ban and paying more attention in class, at least according to school staff. That’s one finding from the first survey of students and staff to include questions about bell-to-bell restrictions implemented in February 2025. “It’s a big difference i",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Join Me For A Free Dec. 1st Webinar On Dual Language Instruction",
-"link": "https://larryferlazzo.edublogs.org/2026/11/21/join-me-for-a-free-dec-1st-webinar-on-dual-language-instruction/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-21",
-"summary": "I’ll be co-hosting another webinar for Seidlitz Education on December 1st, and I hope you’ll join us! Are you seeking ways to improve and inspire instruction in all dual language classrooms? Log in to learn how to select activities from La lotería del aula dual to weave listening, speaking, reading, and writing into ev",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Classroom Instruction Resources Of The Week",
-"link": "https://larryferlazzo.edublogs.org/2026/11/21/classroom-instruction-resources-of-the-week-562/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-21",
-"summary": "Each week, I publish a post or two containing three or four particularly useful resources on classroom instruction, and you can see them all here. You can also see all my “Best” lists on instructional strategies here. Here are this week’s picks: This could be a great source of classroom prompts, perhaps for “Warm-Ups” ",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Chicago bids goodbye to three decades of mayors controlling public schools",
-"link": "https://www.chalkbeat.org/chicago/2026/11/21/mayoral-control-of-chicago-public-schools-ends/",
-"source": "Chalkbeat",
-"date": "2026-11-21",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. On a late spring day in 1995, Mayor Richard M. Daley called his chief budget and finance director, Paul Vallas, into hi",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "An Important Point About “Making Student Learning Visible To Students Themselves” & A Bunch Of Ways To Do Just That",
-"link": "https://larryferlazzo.edublogs.org/2026/11/21/an-important-point-about-making-student-learning-visible-to-students-themselves-a-bunch-of-ways-to-do-just-that/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-21",
-"summary": "John Warner wrote a good piece titled The Emotional Toll of AI in Education. I highlighted in the above text what I thought was his most important point. I’ve always been an advocate of creating situations in the classroom where students can see the impact their learning is having, and I think that’s become […]",
-"bucket": "el",
 "ms": false
 }
 ]
