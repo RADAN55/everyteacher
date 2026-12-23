@@ -1,40 +1,41 @@
 {
-  "updated": "2026-12-22T11:30:28Z",
+  "updated": "2026-12-23T11:25:47Z",
   "picks": [
     {
-      "title": "Sharing Standards",
-      "url": "https://languagemagazine.com/2026/12/21/sharing-standards/",
+      "title": "Literacy That Opens Worlds",
+      "url": "https://languagemagazine.com/2026/12/22/literacy-that-opens-worlds/",
       "source": "Language Magazine",
-      "date": "2026-12-21",
-      "take": "ACTFL has sued Avant Assessment and the Global Seal of Biliteracy, alleging Avant falsely claims its tests yield ACTFL scores; Avant says it only shows alignment with proficiency guidelines built on public money. Avant's STAMP is a common route to the Seal of Biliteracy for Spanish-speaking ELs, so how this lands could change which test counts.",
-      "try": "Ask your counselor which assessments your district accepts for the Seal of Biliteracy and flag any junior or senior EL who could sit one this spring.",
+      "date": "2026-12-22",
+      "take": "CABE's Rubí Flores lays out nine professional learning priorities for multilingual literacy, putting oracy, writing, cross-language awareness and critical literacy ahead of phonics and fluency without dropping them. The practical thread: students talk before they write, vocabulary ties to concepts and word parts, and family texts count as reading material. It doubles as a PLC agenda.",
+      "try": "Before tomorrow's writing task, have ELs explain their main idea to a partner for two minutes, then write it as one sentence.",
       "lanes": [
+        "Progressing",
         "Challenge",
         "Admin"
       ]
     },
     {
-      "title": "Philadelphia has struggled to boost literacy rates. At this school, intensive tutoring shows promise.",
-      "url": "https://www.chalkbeat.org/philadelphia/2026/12/21/moffet-elementary-uses-tutoring-to-boost-literacy/",
-      "source": "Chalkbeat Philadelphia",
-      "date": "2026-12-21",
-      "take": "A Philadelphia school where one in ten students is an EL put a quarter of its kids in small-group tutoring several times a week with nonprofit partners. Third-grade reading proficiency now beats the district, and the principal credits tutoring plus science-of-reading training. The catch: it needs 30 protected minutes, several days a week, and a staff liaison.",
-      "try": "Pick your two or three weakest decoders and give them ten minutes of fast-paced vowel-sound spelling practice at the start of class, three days this week.",
+      "title": "How to Support English Learners Who Have Had Little to No Formal Schooling (Opinion)",
+      "url": "https://www.edweek.org/teaching-learning/opinion-how-to-support-english-learners-who-have-had-little-to-no-formal-schooling/2026/12",
+      "source": "Education Week",
+      "date": "2026-12-22",
+      "take": "Carol Salva and Anna Matis, authors of the standard book on interrupted schooling, give Larry Ferlazzo a short list: every student says key words aloud daily, reads aloud daily, writes one full academic sentence daily, and the walls work like a co-teacher. Gaps come from missed school, not ability, so SLIFE students stay in grade-level classes with targeted support.",
+      "try": "Post tomorrow's learning goal and one sentence frame, have the whole class read both aloud, and collect one complete sentence from every newcomer.",
       "lanes": [
         "Newcomer",
         "Emerging"
       ]
     },
     {
-      "title": "'Don't look at us': Schools are grappling with AI policies. Nobody has it figured out",
-      "url": "https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/",
+      "title": "Deepfakes, privacy fears, misinformation: How schools are teaching students to understand AI’s risks",
+      "url": "https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
       "source": "The Hechinger Report",
-      "date": "2026-12-21",
-      "take": "Hechinger finds 44% of the 219 largest districts have no formal AI policy, and rules shift from classroom to classroom, so students cannot predict what is allowed. One district permits AI for brainstorming but not essays; another breaks work into small steps students must defend out loud. ELs who lean on AI translation need the rule stated, not assumed.",
-      "try": "Put a one-line AI rule on tomorrow's assignment that names translation and brainstorming separately, so your ELs know which is allowed.",
+      "date": "2026-12-22",
+      "take": "Vermont and Connecticut schools teach AI literacy as habits: question an AI's human-like tone, ask what it was trained on, notice when it cannot touch the real world. One class imagined a model trained only on social media versus only on the Constitution. ELs who lean on translation and chat tools need these questions practiced in plain English.",
+      "try": "Run a translation of one paragraph through two tools, have students spot the one difference that changes meaning, and discuss why.",
       "lanes": [
-        "Emerging",
         "Progressing",
+        "Challenge",
         "Admin"
       ]
     }
