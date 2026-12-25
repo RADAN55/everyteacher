@@ -52,6 +52,10 @@
   .win{font-size:22px;font-weight:800;color:var(--navy);text-align:center;margin-top:8px;min-height:30px}
   .small{font-size:13px;color:var(--muted)}
   footer{max-width:960px;margin:0 auto;padding:4px 16px 28px;color:var(--muted);font-size:14px}
+  .mock{border:3px solid var(--navy);border-radius:10px;padding:10px 12px;background:#fff;text-align:center;font-weight:800;color:var(--navy);margin:8px 0}
+  .mock.red{border-color:#C62828;color:#C62828}
+  #visual{margin-top:6px}
+  #play{margin-top:4px}
 </style>
 <link rel="stylesheet" href="theme.css">
 <link rel="manifest" href="manifest.webmanifest">
@@ -83,6 +87,8 @@
       <span class="tag" id="tag">Ready</span>
       <div class="prompt" id="prompt">Roll to start the race.</div>
       <p class="es" id="es"></p>
+      <div id="visual"></div>
+      <button class="btn" id="play" style="display:none">▶ Hear it</button>
       <div class="hint" id="hint"></div>
     </div>
     <div style="margin-top:8px">
@@ -118,22 +124,24 @@
 <script>
 (function(){
   var SIZE=24, STAMP_TILES={6:1,13:1,20:1};
+  var VIS={"dog": "<div class=\"mock\" aria-label=\"Picture for the describer\"><svg viewBox=\"0 0 300 150\" width=\"100%\" role=\"img\" aria-label=\"A brown dog runs past a red ball under a tree on grass\"><rect width=\"300\" height=\"150\" fill=\"#DDF0FF\"/><circle cx=\"262\" cy=\"30\" r=\"16\" fill=\"#F6C945\"/><rect y=\"118\" width=\"300\" height=\"32\" fill=\"#8BC46A\"/><rect x=\"36\" y=\"62\" width=\"10\" height=\"56\" fill=\"#8B5A2B\"/><circle cx=\"41\" cy=\"50\" r=\"30\" fill=\"#4C9A4C\"/><ellipse cx=\"150\" cy=\"92\" rx=\"42\" ry=\"20\" fill=\"#A0622D\"/><circle cx=\"190\" cy=\"72\" r=\"16\" fill=\"#A0622D\"/><rect x=\"132\" y=\"104\" width=\"8\" height=\"22\" fill=\"#7A4A22\"/><rect x=\"170\" y=\"104\" width=\"8\" height=\"22\" fill=\"#7A4A22\"/><circle cx=\"252\" cy=\"110\" r=\"12\" fill=\"#D62828\"/></svg><div class=\"small\">Partner sees this picture. Do not show it.</div></div>", "sign": "<div class=\"mock red\" style=\"font-size:22px\">NO ENTRY<br>EXCEPT STAFF</div>", "menu": "<div class=\"mock\" style=\"text-align:left\"><div>Soup of the day ....... $4</div><div>Rice bowl .............. $6</div></div>", "headline": "<div class=\"mock\" style=\"text-align:left\"><div class=\"small\">THE DAILY BELL</div><div style=\"font-size:22px\">School Garden Opens</div><div style=\"font-weight:400\">Students will plant vegetables this spring.</div></div>", "bus": "<div class=\"mock\"><table style=\"width:100%;border-collapse:collapse;font-weight:400\"><tr><th style=\"text-align:left\">Bus</th><th>Leaves</th></tr><tr><td style=\"text-align:left\">Bus 1</td><td>7:10</td></tr><tr><td style=\"text-align:left\">Bus 2</td><td>6:45</td></tr><tr><td style=\"text-align:left\">Bus 3</td><td>7:30</td></tr></table></div>", "slip": "<div class=\"mock\" style=\"text-align:left\">Library slip<br>Title: <b>Our Town</b><br>Due: <b>Friday</b></div>"};
+  function setVisual(c){ var v=document.getElementById("visual"), pb=document.getElementById("play"); if(!v||!pb) return; v.innerHTML=(c&&c.v&&VIS[c.v])?VIS[c.v]:""; pb.style.display=(c&&c.say)?"inline-block":"none"; pb.onclick=function(){ if(!window.speechSynthesis) return; speechSynthesis.cancel(); var u=new SpeechSynthesisUtterance(c.say); u.lang="en-US"; u.rate=0.85; speechSynthesis.speak(u); }; }
   var CARDS=[
     {t:"speak",p:"Introduce yourself in three sentences: name, where you are from, one thing you like.",es:"Preséntate en tres oraciones: nombre, de dónde eres y algo que te gusta.",h:"My name is… / I am from… / I like…"},
     {t:"speak",p:"Say what you did yesterday, using the past tense.",es:"Di qué hiciste ayer, usando el pasado.",h:"Yesterday I… / I went…"},
     {t:"speak",p:"Give directions from the front door to the library.",es:"Da indicaciones desde la puerta principal hasta la biblioteca.",h:"Turn left… / Go straight…"},
     {t:"speak",p:"Compare two foods you know. Use more and less.",es:"Compara dos comidas que conozcas. Usa más y menos.",h:"___ is more ___ than ___."},
     {t:"speak",p:"Explain how to make a sandwich in four steps.",es:"Explica cómo hacer un sándwich en cuatro pasos.",h:"First… Then… Next… Finally…"},
-    {t:"listen",p:"A partner says a number from 10 to 100. Write the number as digits.",es:"Un compañero dice un número del 10 al 100. Escríbelo con cifras.",h:"Listen once, then check."},
-    {t:"listen",p:"Your partner describes a picture without showing it. Draw what you heard.",es:"Tu compañero describe una imagen sin mostrarla. Dibuja lo que escuchaste.",h:"Is it big or small? Where is it?"},
-    {t:"listen",p:"Listen to three days of the week. Put them in order.",es:"Escucha tres días de la semana. Ponlos en orden.",h:"Monday comes first."},
-    {t:"listen",p:"Your partner gives a two-step instruction. Do it, then say it back.",es:"Tu compañero da una instrucción de dos pasos. Hazla y repítela.",h:"First… then…"},
-    {t:"listen",p:"Listen for the main idea of a short talk, then name it in three words.",es:"Escucha la idea principal de una charla corta y nómbrala en tres palabras.",h:"Who? What? Why?"},
-    {t:"read",p:"Read this sign: NO ENTRY EXCEPT STAFF. Who can go in?",es:"Lee este letrero: NO ENTRAR EXCEPTO PERSONAL. ¿Quién puede entrar?",h:"Find the key word: except."},
-    {t:"read",p:"Read the menu line: Soup of the day $4. What does it cost?",es:"Lee la línea del menú: Sopa del día $4. ¿Cuánto cuesta?",h:"Find the price."},
+    {t:"listen",say:"Forty-eight.",p:"A partner says a number from 10 to 100. Write the number as digits.",es:"Un compañero dice un número del 10 al 100. Escríbelo con cifras.",h:"Listen once, then check."},
+    {t:"listen",v:"dog",p:"Your partner describes a picture without showing it. Draw what you heard.",es:"Tu compañero describe una imagen sin mostrarla. Dibuja lo que escuchaste.",h:"Is it big or small? Where is it?"},
+    {t:"listen",say:"Friday, Monday, Wednesday.",p:"Listen to three days of the week. Put them in order.",es:"Escucha tres días de la semana. Ponlos en orden.",h:"Monday comes first."},
+    {t:"listen",say:"Pick up a pencil, then write your name.",p:"Your partner gives a two-step instruction. Do it, then say it back.",es:"Tu compañero da una instrucción de dos pasos. Hazla y repítela.",h:"First… then…"},
+    {t:"listen",say:"Our school garden opens this spring. Every class can plant vegetables and take some home.",p:"Listen for the main idea of a short talk, then name it in three words.",es:"Escucha la idea principal de una charla corta y nómbrala en tres palabras.",h:"Who? What? Why?"},
+    {t:"read",v:"sign",p:"Read this sign: NO ENTRY EXCEPT STAFF. Who can go in?",es:"Lee este letrero: NO ENTRAR EXCEPTO PERSONAL. ¿Quién puede entrar?",h:"Find the key word: except."},
+    {t:"read",v:"menu",p:"Read the menu line: Soup of the day $4. What does it cost?",es:"Lee la línea del menú: Sopa del día $4. ¿Cuánto cuesta?",h:"Find the price."},
     {t:"read",p:"Find the verb: The students build a model every Friday.",es:"Encuentra el verbo: Los estudiantes construyen un modelo cada viernes.",h:"Verbs show action."},
-    {t:"read",p:"Read the headline: School Garden Opens. What is the main idea?",es:"Lee el titular: Se abre el jardín escolar. ¿Cuál es la idea principal?",h:"Headlines name the big news."},
-    {t:"read",p:"Read: Please return the book by Friday. When is the book due?",es:"Lee: Por favor devuelva el libro el viernes. ¿Cuándo vence el libro?",h:"Find the day."},
+    {t:"read",v:"headline",p:"Read the headline: School Garden Opens. What is the main idea?",es:"Lee el titular: Se abre el jardín escolar. ¿Cuál es la idea principal?",h:"Headlines name the big news."},
+    {t:"read",v:"slip",p:"Read: Please return the book by Friday. When is the book due?",es:"Lee: Por favor devuelva el libro el viernes. ¿Cuándo vence el libro?",h:"Find the day."},
     {t:"write",p:"Write a shopping list of five items using the word need.",es:"Escribe una lista de compras de cinco artículos usando la palabra necesitar.",h:"I need… / We need…"},
     {t:"write",p:"Write a short note to a teacher asking for help with one word.",es:"Escribe una nota corta a un maestro pidiendo ayuda con una palabra.",h:"Could you please help me with…?"},
     {t:"write",p:"Describe your favorite place in two sentences. Use an adjective in each.",es:"Describe tu lugar favorito en dos oraciones. Usa un adjetivo en cada una.",h:"It is a ___ place."},
@@ -170,7 +178,7 @@
     CARD=c; document.getElementById("tag").textContent=label;
     document.getElementById("prompt").textContent=c.p;
     document.getElementById("es").textContent=c.es;
-    document.getElementById("hint").textContent="Hint: "+c.h;
+    document.getElementById("hint").textContent="Hint: "+c.h; setVisual(c);
     document.getElementById("answer").value="";
     document.getElementById("done").disabled=false;
     document.getElementById("pass").disabled=false;
@@ -234,6 +242,7 @@
     document.getElementById("prompt").textContent="Roll to start the race.";
     document.getElementById("es").textContent=""; document.getElementById("hint").textContent="";
     face(1); clearCard(); draw();
+    setVisual({});
   };
   document.getElementById("nameA").oninput=draw;
   document.getElementById("nameB").oninput=draw;
