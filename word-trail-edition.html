@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Word Trail · Student Game and Teacher Guide · EL Publishing</title>
-<meta name="description" content="Word Trail, published as a classroom product: student game, teacher guide, skills map, and licensing options for classrooms, schools and districts. Request a quote.">
+<meta name="description" content="Word Trail: a classroom board game for English learners. Teacher guide, skills map, and a link to play the game.">
 <link rel="canonical" href="https://radan55.github.io/everyteacher/word-trail-edition.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -17,7 +17,7 @@
   .titlepage{padding:72px 56px 56px;text-align:center;border-bottom:6px double var(--navy);background:var(--cream)}
   .series{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
   h1{font-family:Fraunces,Georgia,serif;font-size:52px;line-height:1.05;color:var(--navy);margin:18px 0 8px}
-  .subtitle{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:22px;color:var(--ink);margin:0 0 26px}
+  .subtitle{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:22px;margin:0 0 26px}
   .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;font-size:14px;color:var(--muted);margin-top:24px}
   .meta b{color:var(--navy)}
   .pub{margin-top:36px;font-size:15px;color:var(--navy);font-weight:700;letter-spacing:.04em}
@@ -40,21 +40,18 @@
   .callout{background:var(--cream);border-left:4px solid var(--gold);padding:14px 18px;margin:18px 0}
   .callout strong{color:var(--navy)}
   .badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border:1px solid var(--navy);color:var(--navy);margin-right:6px}
-  .lic{display:grid;grid-template-columns:1fr;gap:14px;margin-top:12px}
-  @media(min-width:720px){.lic{grid-template-columns:repeat(3,1fr)}}
-  .lic div{border:1px solid var(--rule);padding:16px;background:#fff}
-  .lic h3{margin:0 0 6px;font-family:Fraunces,Georgia,serif;color:var(--navy);font-size:19px}
-  .lic .q{font-size:15px;color:var(--muted)}
-  .form{display:grid;gap:10px;margin-top:12px}
-  .form label{font-size:14px;color:var(--muted)}
-  .form input,.form textarea,.form select{width:100%;border:1px solid var(--rule);padding:9px;font:inherit;border-radius:2px}
-  .btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;padding:12px 20px;font-weight:700;letter-spacing:.03em;border:0;cursor:pointer;font-size:16px}
-  .btn.line{background:transparent;color:var(--navy);border:2px solid var(--navy)}
-  .fine{font-size:13px;color:var(--muted);margin-top:8px}
+  .play{display:grid;gap:14px;margin-top:12px}
+  @media(min-width:720px){.play{grid-template-columns:1fr 1fr}}
+  .play a.card{display:block;border:2px solid var(--navy);padding:16px 18px;text-decoration:none;color:var(--ink);background:#fff}
+  .play a.card:hover,.play a.card:focus{background:var(--cream);outline:3px solid var(--gold);outline-offset:2px}
+  .play a.card strong{display:block;color:var(--navy);font-family:Fraunces,Georgia,serif;font-size:21px;margin-bottom:6px}
+  .play a.card span{font-size:15px;color:var(--muted)}
+  .btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;padding:12px 20px;font-weight:700;font-size:16px;margin-top:10px}
+  .btn:focus{outline:3px solid var(--gold);outline-offset:2px}
   .back{padding:26px 56px;font-size:15px;background:var(--cream)}
   .back a{color:var(--navy);font-weight:700}
   .colophon{padding:22px 56px 40px;font-size:13px;color:var(--muted)}
-  @media print{body{background:#fff}.book{box-shadow:none;max-width:none}.toc a{color:var(--ink)}.btn{display:none}}
+  @media print{body{background:#fff}.book{box-shadow:none;max-width:none}.toc a{color:var(--ink)}.btn,.play a.card:after{display:none}}
   @media(max-width:600px){.titlepage,.chapter,.toc,.copyright,.back,.colophon{padding-left:22px;padding-right:22px}h1{font-size:38px}.toc ol{columns:1}}
 </style>
 <link rel="stylesheet" href="theme.css">
@@ -69,7 +66,7 @@
     <p class="subtitle">A language board game for English learners</p>
     <div class="meta">
       <span><b>Format:</b> Browser game, any device</span>
-      <span><b>Players:</b> 2 per team, one device or many</span>
+      <span><b>Players:</b> 2 per team</span>
       <span><b>Skills:</b> Speaking · Listening · Reading · Writing</span>
       <span><b>Language:</b> English, with Spanish prompts</span>
     </div>
@@ -77,7 +74,7 @@
   </div>
 
   <div class="copyright">
-    © 2026 EL Publishing. All rights reserved. This edition is for classroom use under the licensing terms in Part 5. Duplicating the game files, sharing login-free links outside the licensed school, or reselling the content requires a written license. Prompts were written for this edition; no third-party text is reproduced. Spanish prompts should be reviewed by a fluent speaker before wider use.
+    © 2026 EL Publishing. All rights reserved. This game is for classroom use. Do not copy the game files or reuse the content outside your classroom. Spanish prompts should be checked by a fluent speaker before wider use.
   </div>
 
   <nav class="toc" aria-label="Contents">
@@ -87,31 +84,30 @@
       <li><a href="#part2">Part 2 · What is included</a></li>
       <li><a href="#part3">Part 3 · How to play</a></li>
       <li><a href="#part4">Part 4 · Skills map</a></li>
-      <li><a href="#part5">Part 5 · Licensing options</a></li>
-      <li><a href="#part6">Part 6 · Request a quote</a></li>
-      <li><a href="#part7">Part 7 · Teacher notes</a></li>
-      <li><a href="#part8">Part 8 · Credits and support</a></li>
+      <li><a href="#part5">Part 5 · Play the game</a></li>
+      <li><a href="#part6">Part 6 · Teacher notes</a></li>
+      <li><a href="#part7">Part 7 · Credits</a></li>
     </ol>
   </nav>
 
   <section class="chapter" id="part1">
     <div class="num">Part 1</div>
     <h2>About the game</h2>
-    <p>Word Trail is a board game for English learners. Players roll a die, land on a square, and answer a card by speaking, listening, reading, or writing. Each card has a hint and a Spanish line beside the English, so students can see the task in both languages. A cooperative mode lets a whole class work toward one finish line. A competitive mode puts two teams on separate trails.</p>
-    <p>The game is designed for short, frequent practice. A typical round takes about fifteen minutes, and each card asks for one clear response. Stamps, streaks, and sound effects keep students engaged without a score that compares them to one another in the cooperative mode.</p>
+    <p>Word Trail is a board game for English learners. Players roll a die, land on a square, and answer a card by speaking, listening, reading, or writing. Each card has a hint and a Spanish line beside the English, so you can see the task in both languages. In the cooperative game, the whole team works toward one finish line. In the race, two teams move along their own trails.</p>
+    <p>A round takes about fifteen minutes. Each card asks for one clear response.</p>
   </section>
 
   <section class="chapter" id="part2">
     <div class="num">Part 2</div>
     <h2>What is included</h2>
     <table>
-      <thead><tr><th>Component</th><th>What it is</th><th>Mode</th></tr></thead>
+      <thead><tr><th>Part of the game</th><th>What it is</th><th>Mode</th></tr></thead>
       <tbody>
-        <tr><td>Word Trail (cooperative)</td><td>One team, one trail of 24 squares, 25 bilingual cards, stamps and streaks</td><td>Cooperative</td></tr>
-        <tr><td>Word Trail Race</td><td>Two teams, each on its own trail, with turn order and a winner</td><td>Competitive</td></tr>
-        <tr><td>Picture cards</td><td>Describe-and-draw tasks with scenes from school: a classroom, a library, a bus, and a science lab</td><td>Both</td></tr>
-        <tr><td>Read-aloud</td><td>A button that reads a card's spoken line aloud on the device</td><td>Both</td></tr>
-        <tr><td>Resource shelf</td><td>Links to practice resources matched to the skill just used</td><td>Both</td></tr>
+        <tr><td>Word Trail</td><td>One team, one trail of 24 squares, 25 bilingual cards, stamps and streaks</td><td>Team</td></tr>
+        <tr><td>Word Trail Race</td><td>Two teams, each on its own trail, with turns and a winner</td><td>Competitive</td></tr>
+        <tr><td>Picture cards</td><td>Describe-and-draw tasks with school scenes: a classroom, a library, a bus, and a science lab</td><td>Both</td></tr>
+        <tr><td>Read-aloud</td><td>A button that reads a card's spoken line out loud on the device</td><td>Both</td></tr>
+        <tr><td>Resource shelf</td><td>Links to practice resources for the skill you just used</td><td>Both</td></tr>
       </tbody>
     </table>
   </section>
@@ -120,11 +116,11 @@
     <div class="num">Part 3</div>
     <h2>How to play</h2>
     <ol>
-      <li>Set up one device per team, or one shared device, and choose a mode.</li>
-      <li>The player who rolls taps the die or presses Roll and moves that many squares.</li>
-      <li>Read the card, say the answer aloud or type it, then tap the answer button.</li>
-      <li>A correct answer earns a stamp. A gold square earns two. A passed card earns none.</li>
-      <li>In the cooperative mode, the team reaches the end together. In the race, the first team to the end wins, and a tie goes to the team with more stamps.</li>
+      <li>Your team chooses one device, or one device per team.</li>
+      <li>The player whose turn it is taps the die or presses Roll, then moves that many squares.</li>
+      <li>Read the card. Say your answer out loud, or type it, and then tap the answer button.</li>
+      <li>A correct answer earns a stamp. A gold square earns two stamps. A passed card earns none.</li>
+      <li>In Word Trail, the team finishes the trail together. In the race, the first team to the end wins. If both teams finish, the team with more stamps wins.</li>
     </ol>
     <div class="callout"><strong>Two-player rule.</strong> Each team has two players who take turns rolling. The game shows whose turn it is.</div>
   </section>
@@ -132,13 +128,13 @@
   <section class="chapter" id="part4">
     <div class="num">Part 4</div>
     <h2>Skills map</h2>
-    <p>Each square is one of four skills. The cards follow the same task types as ELPA21-style practice in each domain, written as short classroom tasks.</p>
+    <p>Each square practices one of four skills. The cards are short classroom tasks written in the style of ELPA21 practice questions.</p>
     <table>
-      <thead><tr><th>Domain</th><th>Square colour</th><th>Example card</th></tr></thead>
+      <thead><tr><th>Skill</th><th>Square colour</th><th>Example card</th></tr></thead>
       <tbody>
-        <tr><td><span class="badge">Speak</span></td><td>Blue</td><td>Compare two foods you know, using more and less.</td></tr>
+        <tr><td><span class="badge">Speak</span></td><td>Blue</td><td>Compare two foods you know. Use <em>more</em> and <em>less</em>.</td></tr>
         <tr><td><span class="badge">Listen</span></td><td>Green</td><td>Listen to three days of the week and put them in order.</td></tr>
-        <tr><td><span class="badge">Read</span></td><td>Gold</td><td>Read a bus schedule and find the earliest bus.</td></tr>
+        <tr><td><span class="badge">Read</span></td><td>Gold</td><td>Read a bus schedule and find the bus that leaves first.</td></tr>
         <tr><td><span class="badge">Write</span></td><td>Pink</td><td>Write a short note to a teacher asking for help with one word.</td></tr>
       </tbody>
     </table>
@@ -146,59 +142,42 @@
 
   <section class="chapter" id="part5">
     <div class="num">Part 5</div>
-    <h2>Licensing options</h2>
-    <p>Licenses are set per contract. Terms are provided on request and are not shown here.</p>
-    <div class="lic">
-      <div><h3>Classroom</h3><p>For one teacher and their students, in one room or course.</p><p class="q">Price on request</p></div>
-      <div><h3>School</h3><p>For every classroom in one school building, including shared devices.</p><p class="q">Price on request</p></div>
-      <div><h3>District</h3><p>For all schools in a district, with a single agreement and one contact for renewals.</p><p class="q">Price on request</p></div>
+    <h2>Play the game</h2>
+    <p>Choose a game. Each link opens in a new tab. When the game opens, read the goal below and start by rolling the die.</p>
+    <div class="play">
+      <a class="card" href="word-trail.html" target="_blank" rel="noopener noreferrer">
+        <strong>Play Word Trail</strong>
+        <span><b>Goal:</b> Your team finishes the 24-square trail together. Answer each card by speaking, listening, reading, or writing to earn stamps.</span>
+      </a>
+      <a class="card" href="word-trail-race.html" target="_blank" rel="noopener noreferrer">
+        <strong>Play Word Trail Race</strong>
+        <span><b>Goal:</b> Your team reaches the end of its trail before the other team. Take turns, answer each card, and earn the most stamps.</span>
+      </a>
     </div>
-    <div class="callout"><strong>Not included in any license:</strong> resale, redistribution outside the licensed school or district, and any use in another product.</div>
+    <a class="btn" href="word-trail.html" target="_blank" rel="noopener noreferrer">Play Word Trail (opens in a new tab)</a>
+    <p class="small" style="font-size:14px;color:var(--muted)">Links open in a new tab. Your progress saves on this device only.</p>
   </section>
 
   <section class="chapter" id="part6">
     <div class="num">Part 6</div>
-    <h2>Request a quote</h2>
-    <p>Tell us which license fits your school or district. We reply by email with terms and a price for your contract.</p>
-    <form class="form" action="mailto:richard.spanishteacher@gmail.com" method="post" enctype="text/plain">
-      <label>Your name<input name="Name" type="text" autocomplete="name"></label>
-      <label>Your role<input name="Role" type="text"></label>
-      <label>Organization (school or district)<input name="Organization" type="text"></label>
-      <label>Which license do you need?
-        <select name="License">
-          <option>Classroom</option>
-          <option>School</option>
-          <option>District</option>
-          <option>Not sure yet</option>
-        </select>
-      </label>
-      <label>Number of teachers and students (approximate)<input name="Size" type="text"></label>
-      <label>Anything else we should know<textarea name="Notes" rows="3"></textarea></label>
-      <div><button class="btn" type="submit">Email my request</button></div>
-    </form>
-    <p class="fine">Your request opens in your email app and goes to the publisher's contact address. Nothing is stored on this page. Please do not include student names or student records.</p>
+    <h2>Teacher notes</h2>
+    <ul>
+      <li>Read the picture cards aloud as the partner would. Check that the partner does not show the picture.</li>
+      <li>On a phone or Chromebook, tap the "Hear it" button first. Some devices block sound until the first tap.</li>
+      <li>Ask students to explain the hint in Spanish before they answer in English.</li>
+      <li>In the race, keep a visible timer so both teams finish each round before the next card.</li>
+    </ul>
   </section>
 
   <section class="chapter" id="part7">
     <div class="num">Part 7</div>
-    <h2>Teacher notes</h2>
-    <ul>
-      <li>Read the picture cards aloud as the partner would, and check that the partner does not show the picture.</li>
-      <li>Use the read-aloud button on a phone or Chromebook after a tap; some devices block sound until the first tap.</li>
-      <li>Make the Spanish prompts part of the lesson: ask a student to explain the hint in Spanish before answering in English.</li>
-      <li>In the race, keep a visible timer so both teams finish the round before a new card is drawn.</li>
-    </ul>
+    <h2>Credits</h2>
+    <p>Written by Richard A. Daniel, M.Ed., ENL/EL Specialist, for EL Publishing. The game is built with plain HTML, CSS, and JavaScript. No account is needed.</p>
+    <p>To report a problem with a card or a broken link, tell your teacher.</p>
   </section>
 
-  <section class="chapter" id="part8">
-    <div class="num">Part 8</div>
-    <h2>Credits and support</h2>
-    <p>Written and designed by Richard A. Daniel, M.Ed., ENL/EL Specialist, for EL Publishing. Browser game built with plain HTML, CSS, and JavaScript; no account is needed. Progress saves on the device only.</p>
-    <p>Accessibility and device checks are part of each release. Report a problem with a card or a broken link by replying to your quote email.</p>
-  </section>
-
-  <div class="back">Browse the games: <a href="word-trail.html">Word Trail</a> · <a href="word-trail-race.html">Word Trail Race</a> · <a href="index.html">EL Publishing hub</a></div>
-  <div class="colophon">Word Trail is published by EL Publishing. Product pages are for information; prices and terms are set by quote.</div>
+  <div class="back">Browse the hub: <a href="index.html">EL Publishing hub</a> · <a href="word-trail.html" target="_blank" rel="noopener noreferrer">Word Trail</a> · <a href="word-trail-race.html" target="_blank" rel="noopener noreferrer">Word Trail Race</a></div>
+  <div class="colophon">Word Trail is published by EL Publishing for classroom use.</div>
 
 </div>
 <script src="hub-chrome.js" defer></script>
