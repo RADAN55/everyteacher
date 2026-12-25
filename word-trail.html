@@ -60,7 +60,7 @@
 <body>
 <header>
   <h1>Word Trail</h1>
-  <p>Roll the die, land on a tile, answer the card. Speak, read, listen or write. Your team earns a stamp for every card done well. Everyone can try every card: nobody is out.</p>
+  <p><strong>2 players per team.</strong> Roll the die, land on a tile, answer the card. Speak, read, listen or write. Your team earns a stamp for every card done well. Everyone can try every card: nobody is out.</p>
 </header>
 
 <main>
@@ -75,6 +75,7 @@
   <section class="panel">
     <div>
       <button class="die" id="die" aria-label="Tap to roll the die" title="Tap to roll"><svg viewBox="0 0 80 80" aria-hidden="true"><rect x="4" y="4" width="72" height="72" rx="14" fill="#fff"/><circle class="pip" data-i="0" cx="20" cy="20" r="7"/><circle class="pip" data-i="1" cx="40" cy="20" r="7"/><circle class="pip" data-i="2" cx="60" cy="20" r="7"/><circle class="pip" data-i="3" cx="20" cy="40" r="7"/><circle class="pip" data-i="4" cx="40" cy="40" r="7"/><circle class="pip" data-i="5" cx="60" cy="40" r="7"/><circle class="pip" data-i="6" cx="20" cy="60" r="7"/><circle class="pip" data-i="7" cx="40" cy="60" r="7"/><circle class="pip" data-i="8" cx="60" cy="60" r="7"/></svg></button>
+      <div id="turn" class="small" style="font-weight:700;color:var(--navy);margin-bottom:6px">Player 1 rolls first</div>
       <button class="btn" id="roll">Roll the die</button>
       <div class="die-hint">Tap the die or press Roll.</div>
       <button class="btn gold" id="newgame">New team</button>
@@ -138,6 +139,8 @@ var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
   function setFace(n){ var on=FACES[n]||[]; document.querySelectorAll("#die .pip").forEach(function(c){ c.classList.toggle("on", on.indexOf(+c.getAttribute("data-i"))>-1); }); }
   function rollDie(cb){ var die=document.getElementById("die"); die.classList.add("rolling"); var ticks=0; var t=setInterval(function(){ setFace(Math.floor(Math.random()*6)+1); ticks++; if(ticks>=10){ clearInterval(t); var r=Math.floor(Math.random()*6)+1; setFace(r); die.classList.remove("rolling"); cb(r); } },60); }
   setFace(1);
+  var TURN=1;
+  function showTurn(t){ document.getElementById("turn").textContent=t; }
   var KEY="wordtrail.v1";
   var SIZE=24, STAMP_TILES={6:1,13:1,20:1}, HERE=0, STAMPS=0, CURRENT=null;
   function load(){ try{var s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s){HERE=s.here||0;STAMPS=s.stamps||0;}}catch(e){} }
@@ -182,6 +185,7 @@ var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
       var k=tileKind(HERE);
       var label=k==="stamp"?"Stamp tile · extra stamp":("Tile: "+k);
       showCard(pickCard(k), label);
+      showTurn("Player "+TURN+" answers this card");
       drawTrail(); save();
     });
   }
@@ -191,6 +195,7 @@ var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
     if(!CURRENT) return;
     var gained=tileKind(HERE)==="stamp"?2:1;
     STAMPS+=gained; save(); drawTrail();
+    TURN=3-TURN; showTurn("Player "+TURN+" rolls next");
     document.getElementById("feedback").innerHTML='<span class="ok">Stamp earned'+(gained===2?"s (two!)":"")+'. Nice work. Pass the die.</span>';
     CURRENT=null;
     document.getElementById("done").disabled=true; document.getElementById("skip").disabled=true;
@@ -201,7 +206,7 @@ var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
   };
   document.getElementById("newgame").onclick=function(){
     if(!confirm("Start a new trail for this team? Current progress will be cleared on this device.")) return;
-    HERE=0; STAMPS=0; save(); drawTrail();
+    HERE=0; STAMPS=0; TURN=1; showTurn("Player 1 rolls first"); save(); drawTrail();
     document.getElementById("tag").textContent="Ready";
     document.getElementById("prompt").textContent="Roll the die to start your trail.";
     document.getElementById("es").textContent=""; document.getElementById("hint").textContent="";
