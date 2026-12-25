@@ -205,6 +205,8 @@ R = [
   "Content and language objectives on one page, with six co-teaching models.", False),
  ("collaboration-routine.html", "The 20-Minute Collaboration Routine", "classroom", "Routine", "1 page · 20 min",
   "A weekly meeting for an EL and a content teacher: one language objective, one look at evidence, two next moves.", False),
+ ("newcomer-content-week.html", "A Newcomer in Your Class: The First Week", "classroom", "Guide", "5 days",
+  "Day by day for a content teacher whose class has a newcomer: what to do in the room, and when to call the EL teacher.", False),
  ("newcomer-k5.html", "Elementary Newcomer Kit (K–5)", "classroom", "Kit", "K–2 and 3–5",
   "The first ten days with a young newcomer, and the printables for tomorrow.", False),
  ("showcase.html", "Showcase: Built by Teachers", "classroom", "Gallery", "Open submissions",
