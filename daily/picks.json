@@ -1,40 +1,41 @@
 {
-  "updated": "2026-12-24T11:19:57Z",
+  "updated": "2026-12-25T11:21:21Z",
   "picks": [
     {
-      "title": "Multilingual Public Resources Erased",
-      "url": "https://languagemagazine.com/2026/12/23/multilingual-public-resources-erased/",
-      "source": "Language Magazine",
+      "title": "Start Before You Feel Ready, and Other Advice from 'This Week with EdSurge' in 2026",
+      "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
+      "source": "EdSurge",
       "date": "2026-12-23",
-      "take": "A National Immigration Law Center count finds federal agencies have deleted about 40 percent of their translated public resources since the English-only executive order; the Education Department cut 84 percent of its own, including civil-rights guidance for families. Mississippi EL families now have fewer official sources in their languages, so the school is the source.",
-      "try": "Check that your school's EL rights notice and complaint steps are posted in your top three home languages, and send the link home.",
-      "lanes": [
-        "Admin"
-      ]
-    },
-    {
-      "title": "Children in ICE detention denied meaningful education, court filings show",
-      "url": "https://edsource.org/2026/ice-detention-child-education/772795",
-      "source": "EdSource",
-      "date": "2026-12-23",
-      "take": "Sworn declarations from children held at the Dilley, Texas detention center describe below-grade worksheets, coloring pages and screen lessons, with older teens quitting because nothing earned credit; a court monitor found adolescent schooling still inadequate. Some of these students will enroll in Mississippi schools with gaps and no usable records.",
-      "try": "For any newcomer whose transcript has a gap, log a two-minute conversation about what school looked like during it before assigning a lane.",
+      "take": "EdSurge's year-end roundup of its podcast pulls together advice from teachers and school leaders. The piece most useful to an EL classroom comes from a Cambridge, Mass., school director: you do not need to speak a student's language to show you value it. It also urges checking any AI grader against your own judgment on student writing.",
+      "try": "Learn one greeting or key content word in a newcomer's home language and use it in front of the class tomorrow.",
       "lanes": [
         "Newcomer",
-        "Admin"
+        "Emerging"
       ]
     },
     {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "source": "TechCrunch",
+      "title": "New data shows Philadelphia district hit with biggest enrollment decline in 5 years",
+      "url": "https://www.chalkbeat.org/philadelphia/2026/12/22/enrollment-drop-in-philadelphia-district-charter-and-cyber-charter-schools/",
+      "source": "Chalkbeat Philadelphia",
+      "date": "2026-12-22",
+      "take": "Philadelphia's district lost about 3,000 students this fall, and its English learner count fell by roughly 2,000 after years of growth. Chalkbeat ties part of the drop to immigrant families leaving the country. Mississippi districts should watch their own EL rolls: a quiet decline affects Title III funding, staffing and which students stop showing up.",
+      "try": "Pull your current EL roster against August's and flag every student who has gone quiet, then hand the list to your counselor or family liaison.",
+      "lanes": [
+        "Admin",
+        "Newcomer"
+      ]
+    },
+    {
+      "title": "Guide to NCELA's 2026 Resources: A Year in Review",
+      "url": "https://ncela.ed.gov/blog/2026-12-21-article-guide-ncelas-2026-resources-year-review",
+      "source": "NCELA (U.S. Dept. of Education)",
       "date": "2026-12-21",
-      "take": "Proton Translate handles text, images and whole documents in 75 languages, free on the web with no account up to 2,000 characters, and says it keeps no logs and does not train on your data. That matters when the thing being translated is a student's IEP summary or a parent letter.",
-      "try": "Run tomorrow's parent note or lab directions through Proton in Careful mode and compare it with your Google Translate version before sending.",
+      "take": "NCELA lists everything it published in 2026: fact sheets on EL graduation rates, ELs in dual-credit courses, top home languages and teacher projections, plus free self-paced modules on language programs and program evaluation. For a secondary school this is the fastest way to put national numbers next to your own when making the case for EL supports.",
+      "try": "Open the EL graduation-rate fact sheet and compare its figure to your school's EL cohort before the next data meeting.",
       "lanes": [
-        "Newcomer",
-        "Emerging",
-        "Admin"
+        "Admin",
+        "Progressing",
+        "Challenge"
       ]
     }
   ]
