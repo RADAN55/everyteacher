@@ -678,5 +678,10 @@
   "long": "A competitive version of Word Trail. Two teams, each with two players, race along their own 24-square trails on one device. Teams alternate turns; each card is answered by speaking, reading, listening or writing. The first team to the end wins, and a tie goes to the team with more stamps.",
   "thumb": "",
   "who": "Students"
+ },
+ "word-trail-edition.html": {
+  "long": "A publisher-style product guide for Word Trail: title page, contents, what is included, how to play, a skills map for speaking, listening, reading and writing, classroom, school and district licensing options, teacher notes, and a request-a-quote form. Prices are set by quote.",
+  "thumb": "",
+  "who": "Administrators"
  }
 }

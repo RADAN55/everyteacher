@@ -213,6 +213,8 @@ R = [
   "A cooperative board game: roll, land, answer a bilingual card by speaking, reading, listening or writing.", False),
  ("word-trail-race.html", "Word Trail Race: Two Teams Compete", "students", "Board game", "2 teams · 24 squares",
   "Two teams race along their own trails on one device; roll, answer a bilingual card, first to the end wins.", False),
+ ("word-trail-edition.html", "Word Trail: Student Game and Teacher Guide", "district", "Product guide", "8 parts · licenses",
+  "The classroom edition of Word Trail: contents, skills map, licensing options, and a request-a-quote form.", False),
  ("newcomer-k5.html", "Elementary Newcomer Kit (K–5)", "classroom", "Kit", "K–2 and 3–5",
   "The first ten days with a young newcomer, and the printables for tomorrow.", False),
  ("showcase.html", "Showcase: Built by Teachers", "classroom", "Gallery", "Open submissions",
