@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>/* set the theme before first paint, so nothing flashes white */try{var _t=localStorage.getItem("elhub.theme");document.documentElement.setAttribute("data-theme",_t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Trail · a language board game for EL students · EL Publishing</title>
+<meta name="description" content="Word Trail: a cooperative board game for English learners. Roll, land on a tile, answer a bilingual card by speaking, reading, listening or writing, and earn stamps for the team. No account; progress saves on this device.">
+<link rel="canonical" href="https://radan55.github.io/everyteacher/word-trail.html">
+<style>
+  :root{--navy:#1E2761;--gold:#C9A227;--gold-lt:#EBD9A0;--paper:#fff;--mist:#F4F5FA;--ink:#1F2330;--muted:#5D6480;--rule:#DCDEE9;--green:#2E7D5B;--red:#B5472E}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--mist);color:var(--ink);font-family:"Source Sans 3",-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.45}
+  header{background:var(--navy);color:#fff;padding:22px 20px 18px;text-align:center}
+  header h1{font-family:Fraunces,Georgia,serif;margin:0;font-size:30px}
+  header p{margin:6px auto 0;max-width:620px;color:#E4E7F3;font-size:15px}
+  main{max-width:900px;margin:0 auto;padding:18px}
+  .grid{display:grid;grid-template-columns:1fr;gap:16px}
+  @media(min-width:760px){.grid{grid-template-columns:1.1fr 1fr}}
+  .panel{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:16px}
+  .trail{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+  .tile{aspect-ratio:1;border-radius:10px;border:2px solid var(--rule);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--navy);background:#F7F8FC;position:relative;text-align:center;padding:2px}
+  .tile.speak{background:#E8F1FB}.tile.listen{background:#EEF7EE}.tile.read{background:#FFF6DD}.tile.write{background:#F9EDEA}.tile.stamp{background:#FBF6E6;border-color:var(--gold)}
+  .tile.here{outline:4px solid var(--navy);outline-offset:1px}
+  .tile .n{position:absolute;top:2px;left:4px;font-size:10px;color:var(--muted)}
+  .legend{font-size:13px;color:var(--muted);margin-top:8px}
+  .btn{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer;margin:4px 4px 4px 0}
+  .btn.gold{background:var(--gold);color:var(--navy)}
+  .btn:disabled{opacity:.45;cursor:default}
+  .die{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:12px;background:var(--gold);color:var(--navy);font-size:26px;font-weight:800;margin-right:10px;vertical-align:middle}
+  .card{border:2px solid var(--gold);border-radius:12px;padding:14px;background:#FFFDF5;min-height:150px}
+  .card .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);background:var(--gold-lt);border-radius:999px;padding:3px 10px}
+  .card .prompt{font-size:19px;margin:10px 0 4px;font-weight:600}
+  .card .es{color:var(--muted);font-size:15px;margin:0}
+  .card .hint{font-size:14px;color:#2F3650;margin-top:8px}
+  .stamps{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .stamp-dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--gold);background:var(--gold-lt);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--navy)}
+  .stamp-dot.empty{background:#fff;border:2px dashed var(--rule);color:var(--muted)}
+  .meter{height:14px;background:var(--rule);border-radius:999px;overflow:hidden;margin-top:6px}
+  .meter span{display:block;height:100%;background:var(--green);width:0;transition:width .4s}
+  .team{font-size:14px;color:var(--muted);margin-top:8px}
+  .feedback{margin-top:10px;min-height:26px;font-weight:600}
+  .ok{color:var(--green)}.no{color:var(--red)}
+  textarea,input{width:100%;border:1px solid var(--rule);border-radius:8px;padding:8px;font:inherit}
+  .say{font-style:italic;color:#2F3650}
+  .small{font-size:13px;color:var(--muted)}
+  footer{max-width:900px;margin:0 auto;padding:4px 18px 28px;color:var(--muted);font-size:14px}
+</style>
+<link rel="stylesheet" href="theme.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header>
+  <h1>Word Trail</h1>
+  <p>Roll the die, land on a tile, answer the card. Speak, read, listen or write. Your team earns a stamp for every card done well. Everyone can try every card: nobody is out.</p>
+</header>
+
+<main>
+<div class="grid">
+  <section class="panel">
+    <div id="trail" class="trail" aria-label="Board"></div>
+    <div class="legend">Blue = speak · Green = listen · Yellow = read · Red = write · Gold = stamp tile (earn one extra stamp)</div>
+    <div class="meter" aria-label="Team progress"><span id="bar"></span></div>
+    <div class="team" id="progress"></div>
+  </section>
+
+  <section class="panel">
+    <div>
+      <span class="die" id="die">?</span>
+      <button class="btn" id="roll">Roll the die</button>
+      <button class="btn gold" id="newgame">New team</button>
+    </div>
+    <div class="card" id="card" style="margin-top:12px">
+      <span class="tag" id="tag">Ready</span>
+      <div class="prompt" id="prompt">Roll the die to start your trail.</div>
+      <p class="es" id="es"></p>
+      <div class="hint" id="hint"></div>
+    </div>
+    <div style="margin-top:10px">
+      <label class="small" for="answer">Your answer (type it, or say it out loud first):</label>
+      <textarea id="answer" rows="3" placeholder="Type your answer here…"></textarea>
+    </div>
+    <div>
+      <button class="btn" id="done" disabled>I answered it: stamp</button>
+      <button class="btn" id="skip" disabled>Pass to a partner</button>
+    </div>
+    <div class="feedback" id="feedback"></div>
+    <div class="stamps" id="stamps" aria-label="Team stamps"></div>
+    <p class="small" style="margin-top:8px">Progress saves on this device only. No account and no names are needed.</p>
+  </section>
+</div>
+</main>
+
+<footer>
+  Part of the EL Publishing hub. Spanish is shown beside each prompt. Check the Spanish with a fluent speaker before wider use.
+</footer>
+
+<script>
+(function(){
+  // Cards: original prompts. Each one is a skill in one domain.
+  var CARDS = [
+    {t:"speak", p:"Introduce yourself in three sentences: name, where you are from, one thing you like.", es:"Preséntate en tres oraciones: nombre, de dónde eres y algo que te gusta.", h:"Start with: My name is… / I am from… / I like…"},
+    {t:"speak", p:"Say what you did yesterday, using the past tense.", es:"Di qué hiciste ayer, usando el pasado.", h:"Yesterday I… / I went… / I ate…"},
+    {t:"speak", p:"Give directions from the front door to the library.", es:"Da indicaciones desde la puerta principal hasta la biblioteca.", h:"Turn left… / Go straight… / It is next to…"},
+    {t:"speak", p:"Compare two foods you know. Use more and less.", es:"Compara dos comidas que conozcas. Usa más y menos.", h:"___ is more ___ than ___."},
+    {t:"speak", p:"Ask a classmate three questions about their weekend.", es:"Hazle tres preguntas a un compañero sobre su fin de semana.", h:"Did you…? / What did you…? / Where did you…?"},
+    {t:"speak", p:"Explain how to make a sandwich in four steps.", es:"Explica cómo hacer un sándwich en cuatro pasos.", h:"First… Then… Next… Finally…"},
+    {t:"listen", p:"A partner says a number from 10 to 100. Write the number as digits.", es:"Un compañero dice un número del 10 al 100. Escríbelo con cifras.", h:"Listen once, then check together."},
+    {t:"listen", p:"Your partner describes a picture without showing it. Draw what you heard.", es:"Tu compañero describe una imagen sin mostrarla. Dibuja lo que escuchaste.", h:"Ask: Is it big or small? Where is it?"},
+    {t:"listen", p:"Listen to three days of the week in any order. Put them in order.", es:"Escucha tres días de la semana en cualquier orden. Ponlos en orden.", h:"Think of the calendar: Monday comes first."},
+    {t:"listen", p:"Your partner gives you a two-step instruction. Do it, then say it back.", es:"Tu compañero te da una instrucción de dos pasos. Hazla y repítela.", h:"First… then…"},
+    {t:"listen", p:"Listen for the main idea of a short talk, then name it in three words.", es:"Escucha la idea principal de una charla corta y nómbrala en tres palabras.", h:"Who? What? Why?"},
+    {t:"read", p:"Read this sign: NO ENTRY EXCEPT STAFF. Who can go in?", es:"Lee este letrero: NO ENTRAR EXCEPTO PERSONAL. ¿Quién puede entrar?", h:"Find the key word: except."},
+    {t:"read", p:"Read the menu line: Soup of the day $4. What does it cost? What is the soup?", es:"Lee la línea del menú: Sopa del día $4. ¿Cuánto cuesta? ¿Qué es la sopa?", h:"Find the price and the item."},
+    {t:"read", p:"Find the verb in this sentence: The students build a model every Friday.", es:"Encuentra el verbo en esta oración: Los estudiantes construyen un modelo cada viernes.", h:"Verbs show action."},
+    {t:"read", p:"Read a bus schedule. Which bus leaves earliest?", es:"Lee un horario de autobús. ¿Qué autobús sale más temprano?", h:"Compare the times in one column."},
+    {t:"read", p:"Read the headline: School Garden Opens. What is the main idea?", es:"Lee el titular: Se abre el jardín escolar. ¿Cuál es la idea principal?", h:"Headlines name the big news."},
+    {t:"write", p:"Write a shopping list of five items using the word need.", es:"Escribe una lista de compras de cinco artículos usando la palabra necesitar.", h:"I need… / We need…"},
+    {t:"write", p:"Write a short note to a teacher asking for help with one word.", es:"Escribe una nota corta a un maestro pidiendo ayuda con una palabra.", h:"Dear… Could you please help me with…? Thank you."},
+    {t:"write", p:"Describe your favorite place in two sentences. Use an adjective in each.", es:"Describe tu lugar favorito en dos oraciones. Usa un adjetivo en cada una.", h:"It is a ___ place. It has ___."},
+    {t:"write", p:"Write three things you did this week, starting each with a different word.", es:"Escribe tres cosas que hiciste esta semana, cada una empezando con una palabra distinta.", h:"On Monday… / Then… / Today…"},
+    {t:"write", p:"Write a question about the lesson today that you still have.", es:"Escribe una pregunta sobre la clase de hoy que todavía tienes.", h:"Why…? How…? What does ___ mean?"},
+    {t:"speak", p:"Tell a partner one word from your home language and what it means in English.", es:"Dile a un compañero una palabra de tu idioma de casa y qué significa en inglés.", h:"In my language, ___ means ___."},
+    {t:"listen", p:"Your partner reads a sentence with a mistake. Say the word that is wrong.", es:"Tu compañero lee una oración con un error. Di la palabra que está mal.", h:"Listen for the verb ending."},
+    {t:"write", p:"Turn this into a question: She is at school.", es:"Convierte esto en una pregunta: Ella está en la escuela.", h:"Is she…?"},
+    {t:"read", p:"Read: Please return the book by Friday. When is the book due?", es:"Lee: Por favor devuelva el libro el viernes. ¿Cuándo vence el libro?", h:"Find the day."}
+  ];
+  var KEY="wordtrail.v1";
+  var SIZE=24, STAMP_TILES={6:1,13:1,20:1}, HERE=0, STAMPS=0, CURRENT=null;
+  function load(){ try{var s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s){HERE=s.here||0;STAMPS=s.stamps||0;}}catch(e){} }
+  function save(){ try{localStorage.setItem(KEY,JSON.stringify({here:HERE,stamps:STAMPS}))}catch(e){} }
+  function tileKind(i){ if(STAMP_TILES[i]) return "stamp"; var m=i%4; return ["speak","listen","read","write"][m]; }
+  function drawTrail(){
+    var t=document.getElementById("trail"); t.innerHTML="";
+    for(var i=0;i<SIZE;i++){
+      var d=document.createElement("div");
+      var k=tileKind(i);
+      d.className="tile "+k+(i===HERE?" here":"");
+      d.innerHTML='<span class="n">'+(i+1)+'</span>'+(i===HERE?"You":(k==="stamp"?"★":""));
+      t.appendChild(d);
+    }
+    document.getElementById("bar").style.width=Math.round((HERE/(SIZE-1))*100)+"%";
+    document.getElementById("progress").textContent="Team is on square "+(HERE+1)+" of "+SIZE+" · stamps: "+STAMPS;
+    var st=document.getElementById("stamps"); st.innerHTML="";
+    var n=Math.max(STAMPS,8);
+    for(var j=0;j<n;j++){ var s=document.createElement("span"); s.className="stamp-dot"+(j<STAMPS?"":" empty"); s.textContent=j<STAMPS?"✓":""; st.appendChild(s); }
+  }
+  function pickCard(kind){
+    var pool=CARDS.filter(function(c){return c.t===kind});
+    if(kind==="stamp"||!pool.length) pool=CARDS;
+    return pool[Math.floor(Math.random()*pool.length)];
+  }
+  function showCard(c,label){
+    CURRENT=c;
+    document.getElementById("tag").textContent=label;
+    document.getElementById("prompt").textContent=c.p;
+    document.getElementById("es").textContent=c.es;
+    document.getElementById("hint").textContent="Hint: "+c.h;
+    document.getElementById("done").disabled=false;
+    document.getElementById("skip").disabled=false;
+    document.getElementById("answer").value="";
+    document.getElementById("feedback").textContent="";
+  }
+  document.getElementById("roll").onclick=function(){
+    if(HERE>=SIZE-1){ document.getElementById("feedback").innerHTML='<span class="ok">The team reached the end. Press “New team” to start another trail.</span>'; return; }
+    var r=Math.floor(Math.random()*6)+1;
+    document.getElementById("die").textContent=r;
+    HERE=Math.min(SIZE-1,HERE+r);
+    var k=tileKind(HERE);
+    var label=k==="stamp"?"Stamp tile · extra stamp":("Tile: "+k);
+    showCard(pickCard(k), label);
+    drawTrail(); save();
+  };
+  document.getElementById("done").onclick=function(){
+    if(!CURRENT) return;
+    var gained=tileKind(HERE)==="stamp"?2:1;
+    STAMPS+=gained; save(); drawTrail();
+    document.getElementById("feedback").innerHTML='<span class="ok">Stamp earned'+(gained===2?"s (two!)":"")+'. Nice work. Pass the die.</span>';
+    CURRENT=null;
+    document.getElementById("done").disabled=true; document.getElementById("skip").disabled=true;
+  };
+  document.getElementById("skip").onclick=function(){
+    document.getElementById("feedback").innerHTML='<span class="no">Pass it to a partner, who can answer for a stamp. The card stays on the table.</span>';
+    document.getElementById("skip").disabled=true;
+  };
+  document.getElementById("newgame").onclick=function(){
+    if(!confirm("Start a new trail for this team? Current progress will be cleared on this device.")) return;
+    HERE=0; STAMPS=0; save(); drawTrail();
+    document.getElementById("tag").textContent="Ready";
+    document.getElementById("prompt").textContent="Roll the die to start your trail.";
+    document.getElementById("es").textContent=""; document.getElementById("hint").textContent="";
+    document.getElementById("die").textContent="?";
+    document.getElementById("done").disabled=true; document.getElementById("skip").disabled=true;
+    document.getElementById("feedback").textContent="";
+  };
+  load(); drawTrail();
+})();
+</script>
+<script src="hub-chrome.js" defer></script>
+</body>
+</html>
