@@ -673,5 +673,10 @@
   "long": "A cooperative board game for English learners on any device. Students roll a die, land on a tile, and answer a card in one of four skills: speak, listen, read or write. Each card has a hint and Spanish beside the English. Teams earn stamps, and the gold tiles give two. No account is needed; progress saves on the device.",
   "thumb": "",
   "who": "Students"
+ },
+ "word-trail-race.html": {
+  "long": "A competitive version of Word Trail. Two teams, each with two players, race along their own 24-square trails on one device. Teams alternate turns; each card is answered by speaking, reading, listening or writing. The first team to the end wins, and a tie goes to the team with more stamps.",
+  "thumb": "",
+  "who": "Students"
  }
 }

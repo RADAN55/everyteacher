@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>/* set the theme before first paint, so nothing flashes white */try{var _t=localStorage.getItem("elhub.theme");document.documentElement.setAttribute("data-theme",_t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Trail Race · two teams compete · EL Publishing</title>
+<meta name="description" content="Word Trail Race: two teams of two players race along their own trails on one device. Roll, land, answer a bilingual card by speaking, reading, listening or writing. First team to the end wins.">
+<link rel="canonical" href="https://radan55.github.io/everyteacher/word-trail-race.html">
+<style>
+  :root{--navy:#1E2761;--gold:#C9A227;--gold-lt:#EBD9A0;--paper:#fff;--mist:#F4F5FA;--ink:#1F2330;--muted:#5D6480;--rule:#DCDEE9;--green:#2E7D5B;--red:#B5472E;--blue:#2F6DB5}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--mist);color:var(--ink);font-family:"Source Sans 3",-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.45}
+  header{background:var(--navy);color:#fff;padding:20px;text-align:center}
+  header h1{font-family:Fraunces,Georgia,serif;margin:0;font-size:28px}
+  header p{margin:6px auto 0;max-width:640px;color:#E4E7F3;font-size:15px}
+  main{max-width:960px;margin:0 auto;padding:16px}
+  .panel{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:14px;margin-bottom:14px}
+  .teams{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:800px){.teams{grid-template-columns:1fr 1fr}}
+  .team{border:3px solid var(--rule);border-radius:12px;padding:12px;background:var(--paper)}
+  .team.active{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-lt)}
+  .team h2{margin:0 0 4px;font-family:Fraunces,Georgia,serif;font-size:20px;color:var(--navy)}
+  .team .who{font-size:14px;color:var(--muted);min-height:20px}
+  .track{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-top:8px}
+  .sq{aspect-ratio:1;border-radius:6px;border:1px solid var(--rule);font-size:10px;font-weight:700;color:var(--navy);display:flex;align-items:center;justify-content:center;background:#F7F8FC;position:relative}
+  .sq.speak{background:#E8F1FB}.sq.listen{background:#EEF7EE}.sq.read{background:#FFF6DD}.sq.write{background:#F9EDEA}.sq.stamp{background:#FBF6E6;border-color:var(--gold)}
+  .sq.here{outline:3px solid var(--navy);outline-offset:0}
+  .sq.done{background:var(--navy);color:#fff}
+  .bar{height:10px;background:var(--rule);border-radius:999px;overflow:hidden;margin-top:8px}
+  .bar span{display:block;height:100%;background:var(--green);width:0;transition:width .4s}
+  .score{font-size:14px;color:var(--muted);margin-top:6px}
+  .turnbox{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+  .die{width:64px;height:64px;border-radius:14px;background:#fff;border:3px solid var(--navy);box-shadow:0 4px 0 var(--navy);padding:0;cursor:pointer;flex:0 0 auto}
+  .die:active{transform:translateY(3px);box-shadow:0 1px 0 var(--navy)}
+  .die:disabled{opacity:.5;cursor:default}
+  .die svg{width:100%;height:100%;display:block}
+  .die .pip{fill:var(--navy);opacity:0}.die .pip.on{opacity:1}
+  .die.rolling{animation:shake .6s ease-in-out}
+  @keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-14deg)}40%{transform:rotate(12deg)}60%{transform:rotate(-8deg)}80%{transform:rotate(6deg)}}
+  .btn{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer;margin:4px 4px 4px 0}
+  .btn.gold{background:var(--gold);color:var(--navy)}
+  .btn:disabled{opacity:.45;cursor:default}
+  .card{border:2px solid var(--gold);border-radius:12px;padding:12px;background:#FFFDF5;margin-top:10px;min-height:120px}
+  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);background:var(--gold-lt);border-radius:999px;padding:3px 10px}
+  .prompt{font-size:18px;font-weight:600;margin:8px 0 4px}
+  .es{color:var(--muted);font-size:15px;margin:0}
+  .hint{font-size:14px;color:#2F3650;margin-top:6px}
+  textarea,input{width:100%;border:1px solid var(--rule);border-radius:8px;padding:8px;font:inherit}
+  .names{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .names label{font-size:13px;color:var(--muted);display:block}
+  .win{font-size:22px;font-weight:800;color:var(--navy);text-align:center;margin-top:8px;min-height:30px}
+  .small{font-size:13px;color:var(--muted)}
+  footer{max-width:960px;margin:0 auto;padding:4px 16px 28px;color:var(--muted);font-size:14px}
+</style>
+<link rel="stylesheet" href="theme.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header>
+  <h1>Word Trail Race</h1>
+  <p>Two teams, two players each, one device. Teams take turns. Roll, land, answer the card. First team to the end wins; a tie goes to the team with more stamps.</p>
+</header>
+
+<main>
+  <section class="panel">
+    <div class="names">
+      <div><label for="nameA">Team A name</label><input id="nameA" value="Team A" maxlength="20"></div>
+      <div><label for="nameB">Team B name</label><input id="nameB" value="Team B" maxlength="20"></div>
+    </div>
+    <div class="turnbox" style="margin-top:10px">
+      <button class="die" id="die" aria-label="Roll the die" title="Roll the die">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><rect x="4" y="4" width="72" height="72" rx="14" fill="#fff"/><circle class="pip" data-i="0" cx="20" cy="20" r="7"/><circle class="pip" data-i="1" cx="40" cy="20" r="7"/><circle class="pip" data-i="2" cx="60" cy="20" r="7"/><circle class="pip" data-i="3" cx="20" cy="40" r="7"/><circle class="pip" data-i="4" cx="40" cy="40" r="7"/><circle class="pip" data-i="5" cx="60" cy="40" r="7"/><circle class="pip" data-i="6" cx="20" cy="60" r="7"/><circle class="pip" data-i="7" cx="40" cy="60" r="7"/><circle class="pip" data-i="8" cx="60" cy="60" r="7"/></svg>
+      </button>
+      <div>
+        <div id="turn" style="font-weight:700;color:var(--navy)">Team A rolls first</div>
+        <div class="small">Each team alternates players: Player 1 rolls, then Player 2, then back to Player 1.</div>
+        <button class="btn" id="roll">Roll</button>
+        <button class="btn gold" id="reset">New race</button>
+      </div>
+    </div>
+    <div class="card" id="card">
+      <span class="tag" id="tag">Ready</span>
+      <div class="prompt" id="prompt">Roll to start the race.</div>
+      <p class="es" id="es"></p>
+      <div class="hint" id="hint"></div>
+    </div>
+    <div style="margin-top:8px">
+      <textarea id="answer" rows="2" placeholder="Type the answer, or say it out loud first…"></textarea>
+    </div>
+    <div>
+      <button class="btn" id="done" disabled>Answered: stamp</button>
+      <button class="btn" id="pass" disabled>Pass the card (no stamp)</button>
+    </div>
+    <div class="win" id="win"></div>
+  </section>
+
+  <div class="teams">
+    <section class="team" id="teamA">
+      <h2 id="hA">Team A</h2>
+      <div class="who" id="wA"></div>
+      <div class="track" id="tkA"></div>
+      <div class="bar"><span id="bA"></span></div>
+      <div class="score" id="sA"></div>
+    </section>
+    <section class="team" id="teamB">
+      <h2 id="hB">Team B</h2>
+      <div class="who" id="wB"></div>
+      <div class="track" id="tkB"></div>
+      <div class="bar"><span id="bB"></span></div>
+      <div class="score" id="sB"></div>
+    </section>
+  </div>
+</main>
+
+<footer>Part of the EL Publishing hub. Spanish is shown beside each prompt; check it with a fluent speaker before wider use. Nothing is saved: a new page starts a new race.</footer>
+
+<script>
+(function(){
+  var SIZE=24, STAMP_TILES={6:1,13:1,20:1};
+  var CARDS=[
+    {t:"speak",p:"Introduce yourself in three sentences: name, where you are from, one thing you like.",es:"Preséntate en tres oraciones: nombre, de dónde eres y algo que te gusta.",h:"My name is… / I am from… / I like…"},
+    {t:"speak",p:"Say what you did yesterday, using the past tense.",es:"Di qué hiciste ayer, usando el pasado.",h:"Yesterday I… / I went…"},
+    {t:"speak",p:"Give directions from the front door to the library.",es:"Da indicaciones desde la puerta principal hasta la biblioteca.",h:"Turn left… / Go straight…"},
+    {t:"speak",p:"Compare two foods you know. Use more and less.",es:"Compara dos comidas que conozcas. Usa más y menos.",h:"___ is more ___ than ___."},
+    {t:"speak",p:"Explain how to make a sandwich in four steps.",es:"Explica cómo hacer un sándwich en cuatro pasos.",h:"First… Then… Next… Finally…"},
+    {t:"listen",p:"A partner says a number from 10 to 100. Write the number as digits.",es:"Un compañero dice un número del 10 al 100. Escríbelo con cifras.",h:"Listen once, then check."},
+    {t:"listen",p:"Your partner describes a picture without showing it. Draw what you heard.",es:"Tu compañero describe una imagen sin mostrarla. Dibuja lo que escuchaste.",h:"Is it big or small? Where is it?"},
+    {t:"listen",p:"Listen to three days of the week. Put them in order.",es:"Escucha tres días de la semana. Ponlos en orden.",h:"Monday comes first."},
+    {t:"listen",p:"Your partner gives a two-step instruction. Do it, then say it back.",es:"Tu compañero da una instrucción de dos pasos. Hazla y repítela.",h:"First… then…"},
+    {t:"listen",p:"Listen for the main idea of a short talk, then name it in three words.",es:"Escucha la idea principal de una charla corta y nómbrala en tres palabras.",h:"Who? What? Why?"},
+    {t:"read",p:"Read this sign: NO ENTRY EXCEPT STAFF. Who can go in?",es:"Lee este letrero: NO ENTRAR EXCEPTO PERSONAL. ¿Quién puede entrar?",h:"Find the key word: except."},
+    {t:"read",p:"Read the menu line: Soup of the day $4. What does it cost?",es:"Lee la línea del menú: Sopa del día $4. ¿Cuánto cuesta?",h:"Find the price."},
+    {t:"read",p:"Find the verb: The students build a model every Friday.",es:"Encuentra el verbo: Los estudiantes construyen un modelo cada viernes.",h:"Verbs show action."},
+    {t:"read",p:"Read the headline: School Garden Opens. What is the main idea?",es:"Lee el titular: Se abre el jardín escolar. ¿Cuál es la idea principal?",h:"Headlines name the big news."},
+    {t:"read",p:"Read: Please return the book by Friday. When is the book due?",es:"Lee: Por favor devuelva el libro el viernes. ¿Cuándo vence el libro?",h:"Find the day."},
+    {t:"write",p:"Write a shopping list of five items using the word need.",es:"Escribe una lista de compras de cinco artículos usando la palabra necesitar.",h:"I need… / We need…"},
+    {t:"write",p:"Write a short note to a teacher asking for help with one word.",es:"Escribe una nota corta a un maestro pidiendo ayuda con una palabra.",h:"Could you please help me with…?"},
+    {t:"write",p:"Describe your favorite place in two sentences. Use an adjective in each.",es:"Describe tu lugar favorito en dos oraciones. Usa un adjetivo en cada una.",h:"It is a ___ place."},
+    {t:"write",p:"Write three things you did this week, each starting with a different word.",es:"Escribe tres cosas que hiciste esta semana, cada una con una palabra inicial distinta.",h:"On Monday… / Then… / Today…"},
+    {t:"write",p:"Write a question about today's lesson that you still have.",es:"Escribe una pregunta sobre la clase de hoy que todavía tienes.",h:"Why…? How…? What does ___ mean?"}
+  ];
+  var TEAMS=[{pos:0,stamps:0,turn:1,done:false},{pos:0,stamps:0,turn:1,done:false}];
+  var CUR=0, CARD=null, LAST=null, BUSY=false;
+  function kind(i){ if(STAMP_TILES[i]) return "stamp"; return ["speak","listen","read","write"][i%4]; }
+  function pick(k){ var pool=CARDS.filter(function(c){return c.t===k}); if(k==="stamp"||!pool.length) pool=CARDS; return pool[Math.floor(Math.random()*pool.length)]; }
+  var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
+  function face(n){ var on=FACES[n]||[]; document.querySelectorAll("#die .pip").forEach(function(c){ c.classList.toggle("on", on.indexOf(+c.getAttribute("data-i"))>-1); }); }
+  function names(){ return [document.getElementById("nameA").value||"Team A", document.getElementById("nameB").value||"Team B"]; }
+  function draw(){
+    var nm=names();
+    [0,1].forEach(function(t){
+      var T=TEAMS[t], tk=document.getElementById(t?"tkB":"tkA"); tk.innerHTML="";
+      for(var i=0;i<SIZE;i++){
+        var d=document.createElement("div"), k=kind(i);
+        d.className="sq "+k+(i<T.pos?" done":"")+(i===T.pos&&T.pos>0?" here":"");
+        d.textContent=(i===T.pos?"●":(k==="stamp"?"★":(i+1)));
+        tk.appendChild(d);
+      }
+      document.getElementById(t?"bB":"bA").style.width=Math.round(T.pos/(SIZE-1)*100)+"%";
+      document.getElementById(t?"hB":"hA").textContent=nm[t];
+      document.getElementById(t?"wB":"wA").textContent="Next roll: Player "+T.turn;
+      document.getElementById(t?"sB":"sA").textContent="Square "+(T.pos+1)+" of "+SIZE+" · stamps: "+T.stamps;
+      document.getElementById(t?"teamB":"teamA").classList.toggle("active", !T.done && t===CUR);
+    });
+    var tn=document.getElementById("turn");
+    tn.textContent=names()[CUR]+" rolls";
+  }
+  function showCard(c,label){
+    CARD=c; document.getElementById("tag").textContent=label;
+    document.getElementById("prompt").textContent=c.p;
+    document.getElementById("es").textContent=c.es;
+    document.getElementById("hint").textContent="Hint: "+c.h;
+    document.getElementById("answer").value="";
+    document.getElementById("done").disabled=false;
+    document.getElementById("pass").disabled=false;
+  }
+  function clearCard(){
+    CARD=null; document.getElementById("done").disabled=true; document.getElementById("pass").disabled=true;
+  }
+  function roll(){
+    if(BUSY||CARD||TEAMS[0].done||TEAMS[1].done) return;
+    BUSY=true;
+    var die=document.getElementById("die"); die.classList.add("rolling"); die.disabled=true;
+    var n=0, t=setInterval(function(){ face(Math.floor(Math.random()*6)+1); if(++n>=10){ clearInterval(t);
+      var r=Math.floor(Math.random()*6)+1; face(r); die.classList.remove("rolling"); die.disabled=false; BUSY=false;
+      var T=TEAMS[CUR]; T.pos=Math.min(SIZE-1,T.pos+r); LAST=CUR;
+      var k=kind(T.pos);
+      showCard(pick(k), (names()[CUR])+" · "+(k==="stamp"?"stamp tile, two stamps":"tile: "+k));
+      if(T.pos>=SIZE-1){ T.done=true; }
+      document.getElementById("turn").textContent=names()[CUR]+" answers";
+      draw();
+    } },60);
+  }
+  function finish(){
+    // called after an answer; ends the race if a team has reached the end
+    if(TEAMS[0].done||TEAMS[1].done){
+      var a=TEAMS[0], b=TEAMS[1], nm=names(), msg;
+      if(a.done&&b.done){ msg = a.stamps===b.stamps ? "Tie on stamps!" : (a.stamps>b.stamps?nm[0]:nm[1])+" wins on stamps!"; }
+      else { msg = (a.done?nm[0]:nm[1])+" reached the end first. Winner!"; }
+      document.getElementById("win").textContent=msg;
+      document.getElementById("roll").disabled=true;
+      return true;
+    }
+    return false;
+  }
+  function nextTeam(){
+    CUR=1-CUR; var T=TEAMS[LAST]; T.turn=3-T.turn;
+    draw();
+  }
+  document.getElementById("roll").onclick=roll;
+  document.getElementById("die").onclick=roll;
+  document.getElementById("done").onclick=function(){
+    if(!CARD) return;
+    var T=TEAMS[LAST]; T.stamps+=(kind(T.pos)==="stamp"?2:1);
+    clearCard();
+    if(finish()){ draw(); return; }
+    document.getElementById("turn").textContent=names()[1-LAST]+" rolls next";
+    nextTeam();
+  };
+  document.getElementById("pass").onclick=function(){
+    if(!CARD) return;
+    clearCard();
+    document.getElementById("turn").textContent="Card passed, no stamp. "+names()[1-LAST]+" rolls next";
+    nextTeam();
+  };
+  document.getElementById("reset").onclick=function(){
+    if(!confirm("Start a new race? The current race will be cleared.")) return;
+    TEAMS=[{pos:0,stamps:0,turn:1,done:false},{pos:0,stamps:0,turn:1,done:false}];
+    CUR=0; CARD=null; LAST=null; BUSY=false;
+    document.getElementById("win").textContent="";
+    document.getElementById("roll").disabled=false;
+    document.getElementById("tag").textContent="Ready";
+    document.getElementById("prompt").textContent="Roll to start the race.";
+    document.getElementById("es").textContent=""; document.getElementById("hint").textContent="";
+    face(1); clearCard(); draw();
+  };
+  document.getElementById("nameA").oninput=draw;
+  document.getElementById("nameB").oninput=draw;
+  face(1); draw();
+})();
+</script>
+<script src="hub-chrome.js" defer></script>
+</body>
+</html>
