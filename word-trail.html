@@ -27,7 +27,15 @@
   .btn{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer;margin:4px 4px 4px 0}
   .btn.gold{background:var(--gold);color:var(--navy)}
   .btn:disabled{opacity:.45;cursor:default}
-  .die{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:12px;background:var(--gold);color:var(--navy);font-size:26px;font-weight:800;margin-right:10px;vertical-align:middle}
+  .die{width:76px;height:76px;border-radius:16px;background:#fff;border:3px solid var(--navy);box-shadow:0 4px 0 var(--navy);padding:0;cursor:pointer;margin-right:12px;vertical-align:middle;display:inline-block;transition:transform .08s}
+  .die:active{transform:translateY(3px);box-shadow:0 1px 0 var(--navy)}
+  .die:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .die svg{width:100%;height:100%;display:block}
+  .die .pip{fill:var(--navy);opacity:0}
+  .die .pip.on{opacity:1}
+  .die.rolling{animation:shake .6s ease-in-out}
+  @keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-14deg)}40%{transform:rotate(12deg)}60%{transform:rotate(-8deg)}80%{transform:rotate(6deg)}}
+  .die-hint{font-size:13px;color:var(--muted);margin:6px 0 0}
   .card{border:2px solid var(--gold);border-radius:12px;padding:14px;background:#FFFDF5;min-height:150px}
   .card .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);background:var(--gold-lt);border-radius:999px;padding:3px 10px}
   .card .prompt{font-size:19px;margin:10px 0 4px;font-weight:600}
@@ -66,8 +74,9 @@
 
   <section class="panel">
     <div>
-      <span class="die" id="die">?</span>
+      <button class="die" id="die" aria-label="Tap to roll the die" title="Tap to roll"><svg viewBox="0 0 80 80" aria-hidden="true"><rect x="4" y="4" width="72" height="72" rx="14" fill="#fff"/><circle class="pip" data-i="0" cx="20" cy="20" r="7"/><circle class="pip" data-i="1" cx="40" cy="20" r="7"/><circle class="pip" data-i="2" cx="60" cy="20" r="7"/><circle class="pip" data-i="3" cx="20" cy="40" r="7"/><circle class="pip" data-i="4" cx="40" cy="40" r="7"/><circle class="pip" data-i="5" cx="60" cy="40" r="7"/><circle class="pip" data-i="6" cx="20" cy="60" r="7"/><circle class="pip" data-i="7" cx="40" cy="60" r="7"/><circle class="pip" data-i="8" cx="60" cy="60" r="7"/></svg></button>
       <button class="btn" id="roll">Roll the die</button>
+      <div class="die-hint">Tap the die or press Roll.</div>
       <button class="btn gold" id="newgame">New team</button>
     </div>
     <div class="card" id="card" style="margin-top:12px">
@@ -125,6 +134,10 @@
     {t:"write", p:"Turn this into a question: She is at school.", es:"Convierte esto en una pregunta: Ella está en la escuela.", h:"Is she…?"},
     {t:"read", p:"Read: Please return the book by Friday. When is the book due?", es:"Lee: Por favor devuelva el libro el viernes. ¿Cuándo vence el libro?", h:"Find the day."}
   ];
+var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
+  function setFace(n){ var on=FACES[n]||[]; document.querySelectorAll("#die .pip").forEach(function(c){ c.classList.toggle("on", on.indexOf(+c.getAttribute("data-i"))>-1); }); }
+  function rollDie(cb){ var die=document.getElementById("die"); die.classList.add("rolling"); var ticks=0; var t=setInterval(function(){ setFace(Math.floor(Math.random()*6)+1); ticks++; if(ticks>=10){ clearInterval(t); var r=Math.floor(Math.random()*6)+1; setFace(r); die.classList.remove("rolling"); cb(r); } },60); }
+  setFace(1);
   var KEY="wordtrail.v1";
   var SIZE=24, STAMP_TILES={6:1,13:1,20:1}, HERE=0, STAMPS=0, CURRENT=null;
   function load(){ try{var s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s){HERE=s.here||0;STAMPS=s.stamps||0;}}catch(e){} }
@@ -161,16 +174,19 @@
     document.getElementById("answer").value="";
     document.getElementById("feedback").textContent="";
   }
-  document.getElementById("roll").onclick=function(){
+  function takeTurn(){
     if(HERE>=SIZE-1){ document.getElementById("feedback").innerHTML='<span class="ok">The team reached the end. Press “New team” to start another trail.</span>'; return; }
-    var r=Math.floor(Math.random()*6)+1;
-    document.getElementById("die").textContent=r;
-    HERE=Math.min(SIZE-1,HERE+r);
-    var k=tileKind(HERE);
-    var label=k==="stamp"?"Stamp tile · extra stamp":("Tile: "+k);
-    showCard(pickCard(k), label);
-    drawTrail(); save();
-  };
+    if(document.getElementById("die").classList.contains("rolling")) return;
+    rollDie(function(r){
+      HERE=Math.min(SIZE-1,HERE+r);
+      var k=tileKind(HERE);
+      var label=k==="stamp"?"Stamp tile · extra stamp":("Tile: "+k);
+      showCard(pickCard(k), label);
+      drawTrail(); save();
+    });
+  }
+  document.getElementById("roll").onclick=takeTurn;
+  document.getElementById("die").onclick=takeTurn;
   document.getElementById("done").onclick=function(){
     if(!CURRENT) return;
     var gained=tileKind(HERE)==="stamp"?2:1;
@@ -189,7 +205,7 @@
     document.getElementById("tag").textContent="Ready";
     document.getElementById("prompt").textContent="Roll the die to start your trail.";
     document.getElementById("es").textContent=""; document.getElementById("hint").textContent="";
-    document.getElementById("die").textContent="?";
+    setFace(1);
     document.getElementById("done").disabled=true; document.getElementById("skip").disabled=true;
     document.getElementById("feedback").textContent="";
   };
