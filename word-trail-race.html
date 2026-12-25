@@ -7,6 +7,8 @@
 <title>Word Trail Race · two teams compete · EL Publishing</title>
 <meta name="description" content="Word Trail Race: two teams of two players race along their own trails on one device. Roll, land, answer a bilingual card by speaking, reading, listening or writing. First team to the end wins.">
 <link rel="canonical" href="https://radan55.github.io/everyteacher/word-trail-race.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 <style>
   :root{--navy:#1E2761;--gold:#C9A227;--gold-lt:#EBD9A0;--paper:#fff;--mist:#F4F5FA;--ink:#1F2330;--muted:#5D6480;--rule:#DCDEE9;--green:#2E7D5B;--red:#B5472E;--blue:#2F6DB5}
   *{box-sizing:border-box}
@@ -61,13 +63,63 @@
   .pop{animation:pop .45s ease-out}
   @keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.25)}100%{transform:scale(1)}}
   .stamp-dot.pop{box-shadow:0 0 0 4px var(--gold-lt)}
+
+  /* ---- arcade skin ---- */
+  :root{--mist:#070a1f;--paper:#11173a;--ink:#e8f7ff;--muted:#9fb3d9;--navy:#3be8ff;--rule:#2d3a7a;--gold:#ffd54a;--gold-lt:#5a4a12;--green:#5CFF9B;--red:#ff6b6b}
+  html,body{background:radial-gradient(ellipse at top,#1b2466 0%,#070a1f 70%) fixed;}
+  body{font-family:"Source Sans 3",-apple-system,"Segoe UI",sans-serif;color:var(--ink);text-shadow:0 1px 0 #000}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;background:repeating-linear-gradient(to bottom,rgba(255,255,255,.035) 0 1px,transparent 1px 3px);mix-blend-mode:screen}
+  header{background:linear-gradient(#0a0f2e,#070a1f);border-bottom:4px solid var(--gold);box-shadow:0 6px 0 #2a1f05,0 0 30px rgba(255,213,74,.25);padding:26px 16px 22px;position:relative}
+  header::before{content:"PLAYER 1 ▸ PRESS START";display:block;font-family:"Press Start 2P",monospace;font-size:10px;color:#5CFF9B;letter-spacing:.05em;margin-bottom:14px;animation:blink 1.1s steps(2,start) infinite}
+  @keyframes blink{to{visibility:hidden}}
+  header h1{font-family:"Press Start 2P",monospace;font-size:24px;line-height:1.4;color:var(--gold);text-shadow:3px 3px 0 #7a4a00,0 0 18px rgba(255,213,74,.7);letter-spacing:.02em}
+  header p{color:#c9d7f5;font-size:15px}
+  .panel,.team,section{background:linear-gradient(#17204d,#0d1333);border:3px solid #3be8ff;border-radius:6px;box-shadow:0 0 0 3px #070a1f,0 0 0 5px #2d3a7a,0 0 22px rgba(59,232,255,.25)}
+  section.panel{padding:16px}
+  h2,.team h2{font-family:"Press Start 2P",monospace;font-size:14px;line-height:1.5;color:var(--gold);text-shadow:2px 2px 0 #000}
+  label,.small,.legend,.score,.team .who,.es,.hint,.say{color:#b9c9ea}
+  .btn{font-family:"Press Start 2P",monospace;font-size:10px;text-transform:uppercase;background:#3be8ff;color:#050822;border:0;border-radius:0;padding:12px 14px;box-shadow:0 4px 0 #0a5a6b;transition:transform .05s}
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 #0a5a6b}
+  .btn.gold{background:var(--gold);color:#3a2600;box-shadow:0 4px 0 #8a6200}
+  .btn:disabled{background:#2a3266;color:#6b7bb0;box-shadow:0 4px 0 #161c44;opacity:1}
+  .tile,.sq{border:3px solid #2d3a7a;border-radius:0;background:#1a2358;color:#fff;box-shadow:inset 0 -4px 0 rgba(0,0,0,.35);font-family:"Press Start 2P",monospace;font-size:9px}
+  .tile.speak,.sq.speak{background:#1c3f8a;border-color:#3d7bff}
+  .tile.listen,.sq.listen{background:#174d3a;border-color:#5CFF9B}
+  .tile.read,.sq.read{background:#5a4a12;border-color:#ffd54a}
+  .tile.write,.sq.write{background:#5a1f3a;border-color:#ff6fb1}
+  .tile.stamp,.sq.stamp{background:#3d2f05;border-color:var(--gold);box-shadow:0 0 12px rgba(255,213,74,.6),inset 0 -4px 0 rgba(0,0,0,.35)}
+  .tile.here,.sq.here{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 14px #fff}
+  .sq.done{background:#0a1030;color:#3be8ff;border-color:#1f2a66}
+  .bar,.meter{background:#0a0f2e;border:2px solid #2d3a7a;border-radius:0;height:14px}
+  .bar span,.meter span{background:repeating-linear-gradient(90deg,#5CFF9B 0 10px,#34d67a 10px 12px);box-shadow:0 0 10px #5CFF9B}
+  .die{background:#fff;border:3px solid #050822;border-radius:12px;box-shadow:0 5px 0 #0a5a6b,0 0 18px rgba(59,232,255,.5)}
+  .die:active{box-shadow:0 1px 0 #0a5a6b}
+  .card{background:#0b1030;border:3px solid var(--gold);border-radius:0;box-shadow:0 0 0 3px #070a1f,0 0 22px rgba(255,213,74,.35),inset 0 0 0 2px #2a1f05;position:relative}
+  .card::after{content:"▼";position:absolute;right:12px;bottom:6px;color:var(--gold);animation:blink 1s steps(2,start) infinite;font-size:12px}
+  .card .prompt{color:#fff;font-size:20px}
+  .tag{font-family:"Press Start 2P",monospace;font-size:9px;background:var(--gold);color:#3a2600;border-radius:0;padding:6px 8px;text-transform:uppercase}
+  .stamp-dot{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff5b8,#ffd54a 45%,#b8860b);border:3px solid #7a4a00;box-shadow:0 0 10px rgba(255,213,74,.6),inset 0 -3px 0 rgba(0,0,0,.25);color:#3a2600;font-family:"Press Start 2P",monospace;font-size:10px}
+  .stamp-dot.empty{background:#0a0f2e;border:2px dashed #2d3a7a;box-shadow:none;color:#2d3a7a}
+  .mock{background:#f4f1e4;color:#1d1d2b;border:3px solid #0a0f2e;border-radius:0;box-shadow:4px 4px 0 #000}
+  .mock.red{color:#b3001b;border-color:#7a0010}
+  textarea,input{background:#070a1f;color:#e8f7ff;border:2px solid #2d3a7a;border-radius:0;font-family:"Source Sans 3",sans-serif}
+  textarea:focus,input:focus{outline:3px solid var(--gold);outline-offset:0}
+  .team.active{border-color:var(--gold);box-shadow:0 0 0 3px #070a1f,0 0 0 5px var(--gold),0 0 26px rgba(255,213,74,.5)}
+  .win{font-family:"Press Start 2P",monospace;font-size:16px;color:var(--gold);text-shadow:3px 3px 0 #7a4a00;line-height:1.6}
+  .feedback{font-family:"Source Sans 3",sans-serif}
+  .ok{color:#5CFF9B}.no{color:#ff8a8a}
+  .shelf{border-top:2px dashed #2d3a7a}
+  .shelf h3{font-family:"Press Start 2P",monospace;font-size:10px;color:var(--gold);line-height:1.6}
+  .shelf a{color:#3be8ff}
+  footer{color:#7f92c4}
+  footer a{color:#3be8ff}
 </style>
 <link rel="stylesheet" href="theme.css">
 <link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
 <header>
-  <h1>Word Trail Race</h1>
+  <h1>WORD TRAIL RACE</h1>
   <p>Two teams, two players each, one device. Teams take turns. Roll, land, answer the card. First team to the end wins; a tie goes to the team with more stamps.</p>
 </header>
 
