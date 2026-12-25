@@ -56,6 +56,11 @@
   .mock.red{border-color:#C62828;color:#C62828}
   #visual{margin-top:6px}
   #play{margin-top:4px}
+  .cf{position:fixed;top:-14px;height:12px;border-radius:2px;z-index:99;pointer-events:none;animation:fall 2.6s linear forwards}
+  @keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.85}}
+  .pop{animation:pop .45s ease-out}
+  @keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.25)}100%{transform:scale(1)}}
+  .stamp-dot.pop{box-shadow:0 0 0 4px var(--gold-lt)}
 </style>
 <link rel="stylesheet" href="theme.css">
 <link rel="manifest" href="manifest.webmanifest">
@@ -87,6 +92,8 @@
       <span class="tag" id="tag">Ready</span>
       <div class="prompt" id="prompt">Roll to start the race.</div>
       <p class="es" id="es"></p>
+      <div id="streak" class="small" style="font-weight:700;color:var(--navy);min-height:18px"></div>
+      <button class="btn gold" id="mute" style="margin:2px 0">🔊 Sound on</button>
       <div id="visual"></div>
       <button class="btn" id="play" style="display:none">▶ Hear it</button>
       <div class="hint" id="hint"></div>
@@ -122,7 +129,13 @@
 <footer>Part of the EL Publishing hub. Spanish is shown beside each prompt; check it with a fluent speaker before wider use. Nothing is saved: a new page starts a new race.</footer>
 
 <script>
-(function(){
+var MUTED=false, STREAK=0, AC=null;
+  function tone(f,d,type,when){ if(MUTED) return; try{ AC=AC||new (window.AudioContext||window.webkitAudioContext)(); var o=AC.createOscillator(), g=AC.createGain(); o.type=type||"sine"; o.frequency.value=f; o.connect(g); g.connect(AC.destination); var t=AC.currentTime+(when||0); g.gain.setValueAtTime(0.12,t); g.gain.exponentialRampToValueAtTime(0.001,t+d); o.start(t); o.stop(t+d+0.02);}catch(e){} }
+  function sfx(k){ if(k==="roll"){tone(220,.08,"square");tone(330,.08,"square",.08);} if(k==="stamp"){tone(523,.12);tone(659,.12,"sine",.1);tone(784,.2,"sine",.2);} if(k==="pass"){tone(330,.2,"triangle");tone(247,.25,"triangle",.15);} if(k==="win"){[523,659,784,1047].forEach(function(f,i){tone(f,.25,"triangle",i*.15);});} }
+  function confetti(n){ var cols=["#C9A227","#1E2761","#2E7D5B","#B5472E","#2F6DB5"]; for(var i=0;i<n;i++){ var d=document.createElement("i"); d.className="cf"; d.style.left=(Math.random()*100)+"vw"; d.style.background=cols[i%cols.length]; d.style.animationDelay=(Math.random()*0.4)+"s"; d.style.width=(6+Math.random()*6)+"px"; document.body.appendChild(d); setTimeout(function(el){return function(){el.remove();};}(d),3000); } }
+  function streakUI(){ var el=document.getElementById("streak"); if(!el) return; el.textContent = STREAK>=3 ? "🔥 "+STREAK+" in a row! Keep it going." : (STREAK>0 ? STREAK+" in a row" : ""); }
+  (function(){ var m=document.getElementById("mute"); if(m) m.onclick=function(){ MUTED=!MUTED; m.textContent=MUTED?"🔇 Sound off":"🔊 Sound on"; }; })();
+  (function(){
   var SIZE=24, STAMP_TILES={6:1,13:1,20:1};
   var VIS={"dog": "<div class=\"mock\" aria-label=\"Picture for the describer\"><svg viewBox=\"0 0 300 150\" width=\"100%\" role=\"img\" aria-label=\"A brown dog runs past a red ball under a tree on grass\"><rect width=\"300\" height=\"150\" fill=\"#DDF0FF\"/><circle cx=\"262\" cy=\"30\" r=\"16\" fill=\"#F6C945\"/><rect y=\"118\" width=\"300\" height=\"32\" fill=\"#8BC46A\"/><rect x=\"36\" y=\"62\" width=\"10\" height=\"56\" fill=\"#8B5A2B\"/><circle cx=\"41\" cy=\"50\" r=\"30\" fill=\"#4C9A4C\"/><ellipse cx=\"150\" cy=\"92\" rx=\"42\" ry=\"20\" fill=\"#A0622D\"/><circle cx=\"190\" cy=\"72\" r=\"16\" fill=\"#A0622D\"/><rect x=\"132\" y=\"104\" width=\"8\" height=\"22\" fill=\"#7A4A22\"/><rect x=\"170\" y=\"104\" width=\"8\" height=\"22\" fill=\"#7A4A22\"/><circle cx=\"252\" cy=\"110\" r=\"12\" fill=\"#D62828\"/></svg><div class=\"small\">Partner sees this picture. Do not show it.</div></div>", "sign": "<div class=\"mock red\" style=\"font-size:22px\">NO ENTRY<br>EXCEPT STAFF</div>", "menu": "<div class=\"mock\" style=\"text-align:left\"><div>Soup of the day ....... $4</div><div>Rice bowl .............. $6</div></div>", "headline": "<div class=\"mock\" style=\"text-align:left\"><div class=\"small\">THE DAILY BELL</div><div style=\"font-size:22px\">School Garden Opens</div><div style=\"font-weight:400\">Students will plant vegetables this spring.</div></div>", "bus": "<div class=\"mock\"><table style=\"width:100%;border-collapse:collapse;font-weight:400\"><tr><th style=\"text-align:left\">Bus</th><th>Leaves</th></tr><tr><td style=\"text-align:left\">Bus 1</td><td>7:10</td></tr><tr><td style=\"text-align:left\">Bus 2</td><td>6:45</td></tr><tr><td style=\"text-align:left\">Bus 3</td><td>7:30</td></tr></table></div>", "slip": "<div class=\"mock\" style=\"text-align:left\">Library slip<br>Title: <b>Our Town</b><br>Due: <b>Friday</b></div>"};
   function setVisual(c){ var v=document.getElementById("visual"), pb=document.getElementById("play"); if(!v||!pb) return; v.innerHTML=(c&&c.v&&VIS[c.v])?VIS[c.v]:""; pb.style.display=(c&&c.say)?"inline-block":"none"; pb.onclick=function(){ if(!window.speechSynthesis) return; speechSynthesis.cancel(); var u=new SpeechSynthesisUtterance(c.say); u.lang="en-US"; u.rate=0.85; speechSynthesis.speak(u); }; }
@@ -188,7 +201,7 @@
   }
   function roll(){
     if(BUSY||CARD||TEAMS[0].done||TEAMS[1].done) return;
-    BUSY=true;
+    BUSY=true; sfx("roll");
     var die=document.getElementById("die"); die.classList.add("rolling"); die.disabled=true;
     var n=0, t=setInterval(function(){ face(Math.floor(Math.random()*6)+1); if(++n>=10){ clearInterval(t);
       var r=Math.floor(Math.random()*6)+1; face(r); die.classList.remove("rolling"); die.disabled=false; BUSY=false;
@@ -206,7 +219,7 @@
       var a=TEAMS[0], b=TEAMS[1], nm=names(), msg;
       if(a.done&&b.done){ msg = a.stamps===b.stamps ? "Tie on stamps!" : (a.stamps>b.stamps?nm[0]:nm[1])+" wins on stamps!"; }
       else { msg = (a.done?nm[0]:nm[1])+" reached the end first. Winner!"; }
-      document.getElementById("win").textContent=msg;
+      document.getElementById("win").textContent=msg; sfx("win"); confetti(160);
       document.getElementById("roll").disabled=true;
       return true;
     }
@@ -220,7 +233,7 @@
   document.getElementById("die").onclick=roll;
   document.getElementById("done").onclick=function(){
     if(!CARD) return;
-    var T=TEAMS[LAST]; T.stamps+=(kind(T.pos)==="stamp"?2:1);
+    var T=TEAMS[LAST]; T.stamps+=(kind(T.pos)==="stamp"?2:1); STREAK++; sfx("stamp"); confetti(kind(T.pos)==="stamp"?40:14); streakUI();
     clearCard();
     if(finish()){ draw(); return; }
     document.getElementById("turn").textContent=names()[1-LAST]+" rolls next";
@@ -229,12 +242,14 @@
   document.getElementById("pass").onclick=function(){
     if(!CARD) return;
     clearCard();
+    STREAK=0; sfx("pass"); streakUI();
     document.getElementById("turn").textContent="Card passed, no stamp. "+names()[1-LAST]+" rolls next";
     nextTeam();
   };
   document.getElementById("reset").onclick=function(){
     if(!confirm("Start a new race? The current race will be cleared.")) return;
     TEAMS=[{pos:0,stamps:0,turn:1,done:false},{pos:0,stamps:0,turn:1,done:false}];
+    STREAK=0; streakUI();
     CUR=0; CARD=null; LAST=null; BUSY=false;
     document.getElementById("win").textContent="";
     document.getElementById("roll").disabled=false;
