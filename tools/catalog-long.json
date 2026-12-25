@@ -653,5 +653,10 @@
  "el-magazine-2027-01-interactive.html": {
   "long": "The page-turning edition of The Language of Growth (January 2027) for any device: turn the pages with a tap, a swipe or the arrow keys, tap the contents to jump, hear the reading lab, the radio interview and the short story read aloud with a phone-safe synthesized voice, flip the vocabulary cards, take the student check and the ELPA21-style insert (reading, listening with hidden scripts, editing) with instant feedback, fill in a goal card that stays on the device and prints, set your test date for the six-week countdown, and find the day length for any date. No account and nothing to install.",
   "thumb": "thumbs/el-magazine-2027-01.jpg"
+ },
+ "collaboration-routine.html": {
+  "long": "A weekly routine for an EL teacher and a content teacher who share students: pick one lesson, write one language objective, look at three pieces of evidence, choose two next moves. Twenty minutes, with a fill-in record and a short list of phrases. Prints on one page.",
+  "thumb": "",
+  "who": "Teachers"
  }
 }

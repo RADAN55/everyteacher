@@ -203,6 +203,8 @@ R = [
   "One page for the substitute, one for the paraprofessional. No student names.", False),
  ("coteaching-plan.html", "Co-Teaching Lesson Plan", "classroom", "Planner", "1 page",
   "Content and language objectives on one page, with six co-teaching models.", False),
+ ("collaboration-routine.html", "The 20-Minute Collaboration Routine", "classroom", "Routine", "1 page · 20 min",
+  "A weekly meeting for an EL and a content teacher: one language objective, one look at evidence, two next moves.", False),
  ("newcomer-k5.html", "Elementary Newcomer Kit (K–5)", "classroom", "Kit", "K–2 and 3–5",
   "The first ten days with a young newcomer, and the printables for tomorrow.", False),
  ("showcase.html", "Showcase: Built by Teachers", "classroom", "Gallery", "Open submissions",
