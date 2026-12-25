@@ -140,6 +140,7 @@
         <button class="btn gold" id="reset">New race</button>
       </div>
     </div>
+    <div id="clock" class="team" style="font-weight:800;font-size:20px;color:var(--navy)">⏱ 45:00 left</div>
     <div class="card" id="card">
       <span class="tag" id="tag">Ready</span>
       <div class="prompt" id="prompt">Roll to start the race.</div>
@@ -216,7 +217,14 @@ var MUTED=false, STREAK=0, AC=null;
     {t:"listen",v:"bus_pic",p:"Your partner describes a school bus. Draw it: where is the stop sign, and what color is the bus?",es:"Tu compañero describe un autobús escolar. Dibújalo: ¿dónde está la señal de alto y de qué color es el autobús?",h:"Is it on the left or right? What is next to the bus?"},
     {t:"write",v:"lab_pic",p:"Look at the science lab picture your partner describes. Write two sentences about what the student is doing.",es:"Mira la imagen del laboratorio que describe tu compañero. Escribe dos oraciones sobre lo que hace el estudiante.",h:"The student is… / There is a… on the table."}
   ];
-  var TEAMS=[{pos:0,stamps:0,turn:1,done:false},{pos:0,stamps:0,turn:1,done:false}];
+var DURATION=45*60, LEFT=DURATION, TICK=null, ENDED=false, LAPS=0;
+  function fmtT(s){ var m=Math.floor(s/60), r=s%60; return m+":"+(r<10?"0":"")+r; }
+  function clockUI(){ var c=document.getElementById("clock"); if(c) c.textContent="⏱ "+fmtT(LEFT)+" left"; }
+  function startClock(){ if(TICK||ENDED) return; TICK=setInterval(function(){ LEFT--; clockUI(); if(LEFT<=0){ clearInterval(TICK); TICK=null; LEFT=0; clockUI(); endGame(); } },1000); }
+  function resetClock(){ if(TICK){ clearInterval(TICK); TICK=null; } LEFT=DURATION; ENDED=false; LAPS=0; clockUI(); document.getElementById("roll").disabled=false; document.getElementById("die").disabled=false; document.getElementById("done").disabled=true; document.getElementById("skip").disabled=true; }
+  clockUI();
+  function endGame(){ ENDED=true; sfx("win"); confetti(180); document.getElementById("roll").disabled=true; document.getElementById("die").disabled=true; var a=TEAMS[0], b=TEAMS[1], nm=names(); var pa=a.laps*SIZE+a.pos, pb=b.laps*SIZE+b.pos; var msg; if(pa===pb&&a.stamps===b.stamps) msg="Time! It is a tie."; else if(pa>pb||(pa===pb&&a.stamps>b.stamps)) msg="Time! "+nm[0]+" wins!"; else msg="Time! "+nm[1]+" wins!"; document.getElementById("win").textContent=msg; }
+  var TEAMS=[{pos:0,stamps:0,turn:1,done:false,laps:0},{pos:0,stamps:0,turn:1,done:false,laps:0}];
   var CUR=0, CARD=null, LAST=null, BUSY=false;
   function kind(i){ if(STAMP_TILES[i]) return "stamp"; return ["speak","listen","read","write"][i%4]; }
   function pick(k){ var pool=CARDS.filter(function(c){return c.t===k}); if(k==="stamp"||!pool.length) pool=CARDS; return pool[Math.floor(Math.random()*pool.length)]; }
@@ -236,7 +244,7 @@ var MUTED=false, STREAK=0, AC=null;
       document.getElementById(t?"bB":"bA").style.width=Math.round(T.pos/(SIZE-1)*100)+"%";
       document.getElementById(t?"hB":"hA").textContent=nm[t];
       document.getElementById(t?"wB":"wA").textContent="Next roll: Player "+T.turn;
-      document.getElementById(t?"sB":"sA").textContent="Square "+(T.pos+1)+" of "+SIZE+" · stamps: "+T.stamps;
+      document.getElementById(t?"sB":"sA").textContent="Lap "+(T.laps+1)+" · square "+(T.pos+1)+" of "+SIZE+" · stamps: "+T.stamps;
       document.getElementById(t?"teamB":"teamA").classList.toggle("active", !T.done && t===CUR);
     });
     var tn=document.getElementById("turn");
@@ -255,20 +263,20 @@ var MUTED=false, STREAK=0, AC=null;
     CARD=null; document.getElementById("done").disabled=true; document.getElementById("pass").disabled=true;
   }
   function roll(){
-    if(BUSY||CARD||TEAMS[0].done||TEAMS[1].done) return;
+    if(BUSY||CARD||ENDED) return;
+    startClock();
     BUSY=true; sfx("roll");
     var die=document.getElementById("die"); die.classList.add("rolling"); die.disabled=true;
     var n=0, t=setInterval(function(){ face(Math.floor(Math.random()*6)+1); if(++n>=10){ clearInterval(t);
       var r=Math.floor(Math.random()*6)+1; face(r); die.classList.remove("rolling"); die.disabled=false; BUSY=false;
-      var T=TEAMS[CUR]; T.pos=Math.min(SIZE-1,T.pos+r); LAST=CUR;
+      var T=TEAMS[CUR]; var np=T.pos+r; if(np>=SIZE){ T.laps++; np=np%SIZE; } T.pos=np; LAST=CUR;
       var k=kind(T.pos);
       showCard(pick(k), (names()[CUR])+" · "+(k==="stamp"?"stamp tile, two stamps":"tile: "+k));
-      if(T.pos>=SIZE-1){ T.done=true; }
       document.getElementById("turn").textContent=names()[CUR]+" answers";
       draw();
     } },60);
   }
-  function finish(){
+  function finish(){ return false;
     // called after an answer; ends the race if a team has reached the end
     if(TEAMS[0].done||TEAMS[1].done){
       var a=TEAMS[0], b=TEAMS[1], nm=names(), msg;
@@ -303,9 +311,9 @@ var MUTED=false, STREAK=0, AC=null;
   };
   document.getElementById("reset").onclick=function(){
     if(!confirm("Start a new race? The current race will be cleared.")) return;
-    TEAMS=[{pos:0,stamps:0,turn:1,done:false},{pos:0,stamps:0,turn:1,done:false}];
+    TEAMS=[{pos:0,stamps:0,turn:1,done:false,laps:0},{pos:0,stamps:0,turn:1,done:false,laps:0}];
     STREAK=0; streakUI();
-    CUR=0; CARD=null; LAST=null; BUSY=false;
+    resetClock(); CUR=0; CARD=null; LAST=null; BUSY=false;
     document.getElementById("win").textContent="";
     document.getElementById("roll").disabled=false;
     document.getElementById("tag").textContent="Ready";

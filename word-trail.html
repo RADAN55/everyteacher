@@ -135,6 +135,7 @@
     <div id="trail" class="trail" aria-label="Board"></div>
     <div class="legend">Blue = speak · Green = listen · Yellow = read · Red = write · Gold = stamp tile (earn one extra stamp)</div>
     <div class="meter" aria-label="Team progress"><span id="bar"></span></div>
+    <div id="clock" class="team" style="font-weight:800;font-size:20px;color:var(--navy)">⏱ 45:00 left</div>
     <div class="team" id="progress"></div>
   </section>
 
@@ -176,7 +177,7 @@
         <li><strong>Any skill:</strong> <a href="english-on-your-own.html">English On Your Own</a> (practice alone, with the browser checking speaking)</li>
       </ul>
     </div>
-    <p class="small" style="margin-top:8px">Progress saves on this device only. No account and no names are needed.</p>
+    <p class="small" style="margin-top:8px">A full game lasts 45 minutes. Progress saves on this device only. No account and no names are needed.</p>
   </section>
 </div>
 </main>
@@ -234,8 +235,8 @@ var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
   function showTurn(t){ document.getElementById("turn").textContent=t; }
   var KEY="wordtrail.v1";
   var SIZE=24, STAMP_TILES={6:1,13:1,20:1}, HERE=0, STAMPS=0, CURRENT=null;
-  function load(){ try{var s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s){HERE=s.here||0;STAMPS=s.stamps||0;}}catch(e){} }
-  function save(){ try{localStorage.setItem(KEY,JSON.stringify({here:HERE,stamps:STAMPS}))}catch(e){} }
+  function load(){ try{var s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s){HERE=s.here||0;STAMPS=s.stamps||0;LAPS=s.laps||0;}}catch(e){} }
+  function save(){ try{localStorage.setItem(KEY,JSON.stringify({here:HERE,stamps:STAMPS,laps:LAPS}))}catch(e){} }
   function tileKind(i){ if(STAMP_TILES[i]) return "stamp"; var m=i%4; return ["speak","listen","read","write"][m]; }
   function drawTrail(){
     var t=document.getElementById("trail"); t.innerHTML="";
@@ -247,7 +248,7 @@ var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
       t.appendChild(d);
     }
     document.getElementById("bar").style.width=Math.round((HERE/(SIZE-1))*100)+"%";
-    document.getElementById("progress").textContent="Team is on square "+(HERE+1)+" of "+SIZE+" · stamps: "+STAMPS;
+    document.getElementById("progress").textContent="Lap "+(LAPS+1)+" · square "+(HERE+1)+" of "+SIZE+" · stamps: "+STAMPS;
     var st=document.getElementById("stamps"); st.innerHTML="";
     var n=Math.max(STAMPS,8);
     for(var j=0;j<n;j++){ var s=document.createElement("span"); s.className="stamp-dot"+(j<STAMPS?"":" empty")+(j===STAMPS-1?" pop":""); s.textContent=j<STAMPS?"✓":""; st.appendChild(s); }
@@ -268,16 +269,23 @@ var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
     document.getElementById("answer").value="";
     document.getElementById("feedback").textContent="";
   }
+var DURATION=45*60, LEFT=DURATION, TICK=null, ENDED=false, LAPS=0;
+  function fmtT(s){ var m=Math.floor(s/60), r=s%60; return m+":"+(r<10?"0":"")+r; }
+  function clockUI(){ var c=document.getElementById("clock"); if(c) c.textContent="⏱ "+fmtT(LEFT)+" left"; }
+  function startClock(){ if(TICK||ENDED) return; TICK=setInterval(function(){ LEFT--; clockUI(); if(LEFT<=0){ clearInterval(TICK); TICK=null; LEFT=0; clockUI(); endGame(); } },1000); }
+  function resetClock(){ if(TICK){ clearInterval(TICK); TICK=null; } LEFT=DURATION; ENDED=false; LAPS=0; clockUI(); document.getElementById("roll").disabled=false; document.getElementById("die").disabled=false; document.getElementById("done").disabled=true; document.getElementById("skip").disabled=true; }
+  clockUI();
+  function endGame(){ ENDED=true; sfx("win"); confetti(180); ["roll","die","done","skip"].forEach(function(id){ document.getElementById(id).disabled=true; }); document.getElementById("feedback").innerHTML='<span class="ok">Time! Your team finished '+LAPS+' lap'+(LAPS===1?"":"s")+' and earned '+STAMPS+' stamps.</span>'; save(); }
   function takeTurn(){
-    if(HERE>=SIZE-1){ document.getElementById("feedback").innerHTML='<span class="ok">The team reached the end. Press “New team” to start another trail.</span>'; return; }
+    if(ENDED) return;
+    startClock();
     if(document.getElementById("die").classList.contains("rolling")) return;
     sfx("roll");
     rollDie(function(r){
-      HERE=Math.min(SIZE-1,HERE+r);
+      var np=HERE+r; if(np>=SIZE){ LAPS++; np=np%SIZE; } HERE=np;
       var k=tileKind(HERE);
       var label=k==="stamp"?"Stamp tile · extra stamp":("Tile: "+k);
       showCard(pickCard(k), label);
-      if(HERE>=SIZE-1){ sfx("win"); confetti(140); document.getElementById("feedback").innerHTML='<span class="ok">Trail complete! The team wins.</span>'; }
       showTurn("Player "+TURN+" answers this card");
       drawTrail(); save();
     });
@@ -300,7 +308,7 @@ var FACES={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
   };
   document.getElementById("newgame").onclick=function(){
     if(!confirm("Start a new trail for this team? Current progress will be cleared on this device.")) return;
-    HERE=0; STAMPS=0; STREAK=0; streakUI(); TURN=1; showTurn("Player 1 rolls first"); save(); drawTrail();
+    HERE=0; STAMPS=0; STREAK=0; streakUI(); TURN=1; resetClock(); showTurn("Player 1 rolls first"); save(); drawTrail();
     document.getElementById("tag").textContent="Ready";
     document.getElementById("prompt").textContent="Roll the die to start your trail.";
     document.getElementById("es").textContent=""; document.getElementById("hint").textContent="";
