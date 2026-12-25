@@ -663,5 +663,10 @@
   "long": "A content teacher's guide to the first five school days of a newcomer in the class: what to set up before day one, one classroom move per day, when to send the student to the EL teacher the same day, and a one-line daily note to share. Links to the Newcomer Week 1 Kit and the SLIFE Starter Kit.",
   "thumb": "",
   "who": "Teachers"
+ },
+ "el-who-does-what.html": {
+  "long": "A one-page roles chart for the EL program: nine steps from enrollment through monitoring after exit, with the lead and the supporting roles for the registrar, EL teacher, content teacher, counselor and principal, plus the hand-off at each step. Timelines and forms are left blank for the district to fill in and confirm.",
+  "thumb": "",
+  "who": "Administrators"
  }
 }
