@@ -48,6 +48,15 @@
   .play a.card span{font-size:15px;color:var(--muted)}
   .btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;padding:12px 20px;font-weight:700;font-size:16px;margin-top:10px}
   .btn:focus{outline:3px solid var(--gold);outline-offset:2px}
+  .btn.line{background:#fff;color:var(--navy);border:2px solid var(--navy);margin-left:10px}
+  .cta{margin-top:26px}
+  .chapter h2{position:relative;padding-bottom:12px}
+  .chapter h2::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:3px;background:var(--gold)}
+  .glance{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--rule);margin:18px 0}
+  @media(min-width:720px){.glance{grid-template-columns:repeat(4,1fr)}}
+  .glance div{padding:14px 16px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);text-align:left}
+  .glance b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .glance span{font-family:Fraunces,Georgia,serif;font-size:19px;color:var(--navy)}
   .back{padding:26px 56px;font-size:15px;background:var(--cream)}
   .back a{color:var(--navy);font-weight:700}
   .colophon{padding:22px 56px 40px;font-size:13px;color:var(--muted)}
@@ -70,6 +79,9 @@
       <span><b>Skills:</b> Speaking · Listening · Reading · Writing</span>
       <span><b>Language:</b> English, with Spanish prompts</span>
     </div>
+    <div class="cta">
+      <a class="btn" href="word-trail.html" target="_blank" rel="noopener noreferrer">Play Word Trail</a><a class="btn line" href="word-trail-race.html" target="_blank" rel="noopener noreferrer">Play Word Trail Race</a>
+    </div>
     <div class="pub">EL PUBLISHING</div>
   </div>
 
@@ -89,6 +101,15 @@
       <li><a href="#part7">Part 7 · Credits</a></li>
     </ol>
   </nav>
+
+  <section class="chapter" id="part0" style="padding-bottom:10px">
+    <div class="glance" aria-label="At a glance">
+      <div><b>Playing time</b><span>45 minutes</span></div>
+      <div><b>Players</b><span>2 per team</span></div>
+      <div><b>Cards</b><span>25 bilingual</span></div>
+      <div><b>Skills</b><span>4 domains</span></div>
+    </div>
+  </section>
 
   <section class="chapter" id="part1">
     <div class="num">Part 1</div>

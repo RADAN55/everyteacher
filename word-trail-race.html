@@ -113,11 +113,19 @@
   .shelf a{color:#3be8ff}
   footer{color:#7f92c4}
   footer a{color:#3be8ff}
+  .start{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(7,10,31,.92);padding:20px}
+  .start-box{max-width:520px;width:100%;text-align:center;border:3px solid var(--gold);background:#0d1333;padding:28px 24px;box-shadow:0 0 30px rgba(255,213,74,.35)}
+  .start-box h2{font-family:"Press Start 2P",monospace;font-size:20px;color:var(--gold);text-shadow:3px 3px 0 #7a4a00;margin:0 0 14px;line-height:1.5}
+  .start-box p{color:#c9d7f5;margin:8px 0;font-size:16px}
+  .start-box .steps{text-align:left;margin:16px auto;max-width:400px;font-size:15px;color:#e8f7ff}
+  .start-box .steps li{margin:6px 0}
+  .start-box .btn{margin-top:14px;font-size:12px;padding:14px 18px}
 </style>
 <link rel="stylesheet" href="theme.css">
 <link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
+<div id="start" class="start" role="dialog" aria-labelledby="startTitle"><div class="start-box"><h2 id="startTitle">WORD TRAIL RACE</h2><p>Two teams race around their own trails for 45 minutes. Farther along when time runs out wins.</p><ol class="steps"><li>Name your two teams.</li><li>Tap the die to roll. Teams take turns.</li><li>Answer each card to earn a stamp.</li><li>Gold squares earn two stamps. Time up decides the winner.</li></ol><button class="btn gold" id="go">Press Start</button></div></div>
 <header>
   <h1>WORD TRAIL RACE</h1>
   <p>Two teams, two players each, one device. Teams take turns. Roll, land, answer the card. First team to the end wins; a tie goes to the team with more stamps.</p>
@@ -223,6 +231,7 @@ var DURATION=45*60, LEFT=DURATION, TICK=null, ENDED=false, LAPS=0;
   function startClock(){ if(TICK||ENDED) return; TICK=setInterval(function(){ LEFT--; clockUI(); if(LEFT<=0){ clearInterval(TICK); TICK=null; LEFT=0; clockUI(); endGame(); } },1000); }
   function resetClock(){ if(TICK){ clearInterval(TICK); TICK=null; } LEFT=DURATION; ENDED=false; LAPS=0; clockUI(); document.getElementById("roll").disabled=false; document.getElementById("die").disabled=false; document.getElementById("done").disabled=true; document.getElementById("skip").disabled=true; }
   clockUI();
+  document.getElementById("go").onclick=function(){ document.getElementById("start").style.display="none"; document.getElementById("die").focus(); };
   function endGame(){ ENDED=true; sfx("win"); confetti(180); document.getElementById("roll").disabled=true; document.getElementById("die").disabled=true; var a=TEAMS[0], b=TEAMS[1], nm=names(); var pa=a.laps*SIZE+a.pos, pb=b.laps*SIZE+b.pos; var msg; if(pa===pb&&a.stamps===b.stamps) msg="Time! It is a tie."; else if(pa>pb||(pa===pb&&a.stamps>b.stamps)) msg="Time! "+nm[0]+" wins!"; else msg="Time! "+nm[1]+" wins!"; document.getElementById("win").textContent=msg; }
   var TEAMS=[{pos:0,stamps:0,turn:1,done:false,laps:0},{pos:0,stamps:0,turn:1,done:false,laps:0}];
   var CUR=0, CARD=null, LAST=null, BUSY=false;
