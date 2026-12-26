@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-25T11:21:21Z",
+  "updated": "2026-12-26T11:31:38Z",
   "picks": [
     {
-      "title": "Start Before You Feel Ready, and Other Advice from 'This Week with EdSurge' in 2026",
-      "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
-      "source": "EdSurge",
-      "date": "2026-12-23",
-      "take": "EdSurge's year-end roundup of its podcast pulls together advice from teachers and school leaders. The piece most useful to an EL classroom comes from a Cambridge, Mass., school director: you do not need to speak a student's language to show you value it. It also urges checking any AI grader against your own judgment on student writing.",
-      "try": "Learn one greeting or key content word in a newcomer's home language and use it in front of the class tomorrow.",
-      "lanes": [
-        "Newcomer",
-        "Emerging"
-      ]
-    },
-    {
-      "title": "New data shows Philadelphia district hit with biggest enrollment decline in 5 years",
-      "url": "https://www.chalkbeat.org/philadelphia/2026/12/22/enrollment-drop-in-philadelphia-district-charter-and-cyber-charter-schools/",
-      "source": "Chalkbeat Philadelphia",
-      "date": "2026-12-22",
-      "take": "Philadelphia's district lost about 3,000 students this fall, and its English learner count fell by roughly 2,000 after years of growth. Chalkbeat ties part of the drop to immigrant families leaving the country. Mississippi districts should watch their own EL rolls: a quiet decline affects Title III funding, staffing and which students stop showing up.",
-      "try": "Pull your current EL roster against August's and flag every student who has gone quiet, then hand the list to your counselor or family liaison.",
+      "title": "Head Start Providers Launch Legal Challenge to Halt Trump's New Program Rules",
+      "url": "https://www.edweek.org/teaching-learning/head-start-providers-launch-legal-challenge-to-halt-trumps-new-program-rules/2026/12",
+      "source": "Education Week (AP)",
+      "date": "2026-12-24",
+      "take": "Head Start providers in a dozen states, with the ACLU, asked a Seattle federal court to block new HHS rules that drop class-size and teacher-child ratio requirements. The English-only instruction proposal was abandoned; a separate rule requiring immigration-status checks is still only proposed. Many Mississippi EL families have younger children in Head Start and will bring questions to school.",
+      "try": "Brief your counselor or family liaison so they can tell newcomer families accurately: English-only is off the table, and the status check is a proposal, not a rule.",
       "lanes": [
         "Admin",
         "Newcomer"
       ]
     },
     {
-      "title": "Guide to NCELA's 2026 Resources: A Year in Review",
-      "url": "https://ncela.ed.gov/blog/2026-12-21-article-guide-ncelas-2026-resources-year-review",
-      "source": "NCELA (U.S. Dept. of Education)",
+      "title": "School districts struggle to find math teachers. JPS is growing its own",
+      "url": "https://mississippitoday.org/2026/12/21/jackson-public-schools-teacher-prep/",
+      "source": "Mississippi Today",
       "date": "2026-12-21",
-      "take": "NCELA lists everything it published in 2026: fact sheets on EL graduation rates, ELs in dual-credit courses, top home languages and teacher projections, plus free self-paced modules on language programs and program evaluation. For a secondary school this is the fastest way to put national numbers next to your own when making the case for EL supports.",
-      "try": "Open the EL graduation-rate fact sheet and compare its figure to your school's EL cohort before the next data meeting.",
+      "take": "Jackson Public Schools and Jackson State run a middle-college program that pays for a full bachelor's degree in math education while students finish high school; the first 14 graduates reach classrooms in fall 2027 and owe JPS three years. Mississippi counts about 1,650 vacancies, and the same model could grow bilingual teachers from our own EL graduates.",
+      "try": "Name two multilingual juniors with strong grades, tell them teaching is a paid path, and ask your counselor about dual-enrollment education courses for them.",
       "lanes": [
-        "Admin",
+        "Challenge",
+        "Admin"
+      ]
+    },
+    {
+      "title": "Why an AI-Infused Curriculum Won't Help Most Students",
+      "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
+      "source": "EdSurge",
+      "date": "2026-12-23",
+      "take": "A middle school ELA teacher argues that an expert-written, well-sequenced curriculum beats AI-generated lessons, citing error-filled AI worksheets in Houston and sequencing gaps his PLC found in writing data. ELs depend on vocabulary and skills building in a planned order, and one-off AI materials break that thread. Planning time, he says, is better spent studying adopted lessons than rebuilding them.",
+      "try": "Before handing out any AI-made worksheet, check it against the unit's vocabulary list and cut every term or skill the class has not met yet.",
+      "lanes": [
+        "Emerging",
         "Progressing",
-        "Challenge"
+        "Admin"
       ]
     }
   ]
