@@ -1,11 +1,11 @@
 {
-"updated": "2026-12-25T17:23+00:00",
+"updated": "2026-12-26T16:38+00:00",
 "keep_days": 30,
 "sources": [
 {
 "source": "Colorín Colorado",
 "ok": true,
-"items": 4
+"items": 3
 },
 {
 "source": "Larry Ferlazzo",
@@ -69,10 +69,55 @@
 }
 ],
 "counts": {
-"el": 146,
-"gen": 320
+"el": 144,
+"gen": 312
 },
 "items": [
+{
+"title": "Trump dismantled the Education Department. Here's how Democrats can respond",
+"link": "https://www.npr.org/2026/12/26/nx-s1-6045927/trump-dismantled-the-education-department-heres-how-democrats-can-respond",
+"source": "NPR Education",
+"date": "2026-12-26",
+"summary": "The Trump administration has made good on its promise to dismantle the U.S. Department of Education. Here's what a Democratic-controlled Congress can do to change that.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "These Meriden Moms Want CT to Do Better on Special Education",
+"link": "https://www.the74million.org/article/these-meriden-moms-want-ct-to-do-better-on-special-education/",
+"source": "The 74",
+"date": "2026-12-26",
+"summary": "When her son was in third grade, Jess LaMay decided she’d had enough. LaMay’s son was diagnosed with autism when he was 1. From age 3 onward, he had been enrolled in special education programs at Meriden Public Schools. Much of that time, LaMay said, had been a battle. A battle for services, communication, time […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "New Year’s Is Coming Up – Here Are Related Teaching & Learning Resources",
+"link": "https://larryferlazzo.edublogs.org/2026/12/26/new-years-is-coming-up-here-are-related-teaching-learning-resources-6/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-26",
+"summary": "New Year’s will be coming-up soon! You might be interested in The Best Sites For Learning About New Year Celebrations.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Around The Web In ESL/EFL/ELL",
+"link": "https://larryferlazzo.edublogs.org/2026/12/26/around-the-web-in-esl-efl-ell-390/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-26",
+"summary": "Ten years ago I began this regular feature where I share a few posts and resources from around the Web related to ESL/EFL or to language in general that have caught my attention. You might also be interested in all my Best lists on teaching ELLs. Also, check out A Collection Of My Best […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "A Look Back: In Many Ways, I Think “ESLvideo” May Now Be One Of The Best Examples For AI Education Use On The Web",
+"link": "https://larryferlazzo.edublogs.org/2026/12/26/a-look-back-in-many-ways-i-think-eslvideo-may-now-be-one-of-the-best-examples-for-ai-education-use-on-the-web/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-26",
+"summary": "For the next several months, each week I’ll be republishing posts from the past that I think readers might still find useful. This post first appeared in the first half of 2026. I’ve been a longtime fan of the ESLvideo site (see A Forgotten (By Me!) Gem That Has Been Rediscovered (By Me […]",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "Sorry, I Had To Turn-Off Blog Comments Because Of AI-Powered Spam",
 "link": "https://larryferlazzo.edublogs.org/2026/12/25/sorry-i-had-to-turn-off-blog-comments-because-of-ai-powered-spam-4/",
@@ -98,6 +143,15 @@
 "date": "2026-12-25",
 "summary": "I often write about research studies from various fields and how they can be applied to the classroom. I write individual posts about ones that I think are especially significant, and will continue to do so. However, so many studies are published that it’s hard to keep up. So I’ve started writing a “round-up” […]",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "DOGE canceled civil rights initiative grant ‘but they can’t cancel us’",
+"link": "https://mississippitoday.org/2026/12/25/doge-canceled-civil-rights-initiative-grant-but-they-cant-cancel-us/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-25",
+"summary": "DOGE killed a $350,000 grant from the National Endowment of the Humanities to the Movement History Initiative to capture on a single website the story of the Civil Rights Movement through the stories of the struggle’s veterans.",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -4121,150 +4175,6 @@
 "date": "2026-11-26",
 "summary": "For the next several months, each week I’ll be republishing posts from the past that I think readers might still find useful. This post first appeared in 2018. I’m always searching for, and trying, new classroom management and student motivation ideas – you never know which one will work with which student. I’ve got […",
 "bucket": "el",
-"ms": false
-},
-{
-"title": "Why Kindergarten Shouldn’t Feel Like Starting Over",
-"link": "https://www.edsurge.com/news/why-kindergarten-shouldnt-feel-like-starting-over",
-"source": "EdSurge",
-"date": "2026-11-25",
-"summary": "On “This Week with EdSurge,” two guests explain how early educators build belonging.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "What Happens When AI Outruns Title I Schools?",
-"link": "https://www.edsurge.com/news/what-happens-when-ai-outruns-title-i-schools",
-"source": "EdSurge",
-"date": "2026-11-25",
-"summary": "As AI advances in curriculum and instruction, this educator questions whether the race to implementation is leaving Title I schools behind.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "This Week’s “Round-Up” Of Useful Posts & Articles On Ed Policy Issues",
-"link": "https://larryferlazzo.edublogs.org/2026/11/25/this-weeks-round-up-of-useful-posts-articles-on-ed-policy-issues-532/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-25",
-"summary": "Here are some recent useful posts and articles on educational policy issues (You might also be interested in seeing all my “Best” lists related to education policy here): It’s unbelievable that Jorge Aguilar, who was the superintendent in the district where I taught for 23 years, is on this list. He was forced to […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "The Best Sentences Of 2026 – Part Two",
-"link": "https://larryferlazzo.edublogs.org/2026/11/25/the-best-sentences-of-2026-part-two/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-25",
-"summary": "Earlier this year I began a series called Sentences Of The Week. Here are my choices for the best ones over the past few months (you might also be interested in The Best Sentences Of 2026 – So Far): A “both sides” diagnosis obscures the asymmetry between a faction seeking to reverse social progress […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Teachers Are Changing How They Teach Thanksgiving",
-"link": "https://www.the74million.org/article/turkey-art-history-myths-how-thanksgiving-lessons-evolved-across-centuries/",
-"source": "The 74",
-"date": "2026-11-25",
-"summary": "",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "SEL Weekly Update",
-"link": "https://larryferlazzo.edublogs.org/2026/11/25/sel-weekly-update-309/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-25",
-"summary": "I’ve begun this weekly post where I’ll be sharing resources I’m adding to The Best Social Emotional Learning (SEL) Resources or other related “Best” lists. Also, check out “Best” Lists Of The Week: Social Emotional Learning Resources. Here are this week’s picks: Revisiting Motivation is by David Duebelbeiss. I’m adding",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Recount requested in Chicago school board race to represent downtown",
-"link": "https://www.chalkbeat.org/chicago/2026/11/25/thotakura-files-petition-for-recount-in-school-board-race/",
-"source": "Chalkbeat",
-"date": "2026-11-25",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Chicago school board member Anusha Thotakura is seeking a recount in her race to represent a downtown school board dist",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Parents fought off an AI high school in Lower Manhattan. Now their middle school is expanding instead.",
-"link": "https://www.chalkbeat.org/newyork/2026/11/25/lower-manhattan-community-school-high-school-expansion-proposal/",
-"source": "Chalkbeat",
-"date": "2026-11-25",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. After New York City closed a tiny Lower Manhattan high school last spring, a popular middle school that shared its buil",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Opinion: Anger Then Action: From Classroom Teacher to Investigative Reporter",
-"link": "https://www.the74million.org/article/anger-then-action-from-classroom-teacher-to-investigative-reporter/",
-"source": "The 74",
-"date": "2026-11-25",
-"summary": "This essay first appeared on Alexander Russo’s The Grade When I walked into The 74’s newsroom on my first day in January of 2024, I couldn’t have known that an idea my editor would share with me would launch me on the hardest and most meaningful reporting of my career so far. The ask: to […]",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Opinion: 4 Approaches to Keep Students from Offloading Their Thinking to AI",
-"link": "https://www.the74million.org/article/4-approaches-to-keep-students-from-offloading-their-thinking-to-ai/",
-"source": "The 74",
-"date": "2026-11-25",
-"summary": "One in 10 American teenagers say they complete all or most of their schoolwork with the help of artificial intelligence chatbots. These are the findings of a recent survey by the Pew Research Center among students aged 13–17. The output generated by AI can be so convincing that teachers are not always able to distingui",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Knox County to replace trade school with data science academy, sparking backlash",
-"link": "https://www.chalkbeat.org/tennessee/2026/11/25/knox-county-replaces-trades-with-data-science/",
-"source": "Chalkbeat",
-"date": "2026-11-25",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Colten Roberto discovered a different way to learn when he stepped into a welding class at Byington-Solway Technology C",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Getting to Know Your ELLs' Literacy Background",
-"link": "https://www.colorincolorado.org/slide/getting-know-your-ells-literacy-background",
-"source": "Colorín Colorado",
-"date": "2026-11-25",
-"summary": "Link See article Image",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Doula Care Aiming to Improve Maternal Health and Wellbeing Grows in NC’s Rural Counties",
-"link": "https://www.the74million.org/article/doula-care-aiming-to-improve-maternal-health-and-wellbeing-grows-in-ncs-rural-counties/",
-"source": "The 74",
-"date": "2026-11-25",
-"summary": "“I just don’t want to die having my baby,” a pregnant woman told her doula, Taya Partin, at their first meeting. Partin shared that memory at a doula training workshop in the Halifax County town of Enfield, where 14 women attended three days of intensive classes offered by N.C. Central University. Fear of death is […]",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Columbia is keeping its gates closed, raising the question of what universities owe their neighborhoods",
-"link": "https://theconversation.com/columbia-is-keeping-its-gates-closed-raising-the-question-of-what-universities-owe-their-neighborhoods-297102",
-"source": "The Conversation — Education",
-"date": "2026-11-25",
-"summary": "Conflicts between universities and their surrounding neighborhoods are far from new.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "After a deadly wildfire, this school district wasn’t sure if families would return. Eight years later, it’s seeing an influx of students",
-"link": "https://hechingerreport.org/after-a-deadly-wildfire-this-school-district-wasnt-sure-if-families-would-return-eight-years-later-its-seeing-an-influx-of-students/",
-"source": "The Hechinger Report",
-"date": "2026-11-25",
-"summary": "PARADISE, Calif. — Surveying the wreckage in the weeks after the Camp Fire — tens of thousands of people displaced, 85 percent of the town’s buildings destroyed and all but one campus of Paradise Unified School District damaged — it was hard for Jake Timm to imagine when or if the town’s population might recover. […] T",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "74 Interview: Karega Rausch Wants to Make All Indianapolis Schools Better",
-"link": "https://www.the74million.org/article/74-interview-karega-rausch-wants-to-make-all-indianapolis-schools-better/",
-"source": "The 74",
-"date": "2026-11-25",
-"summary": "Indianapolis has an aggressive new plan for how district and charter schools are governed, funded and held accountable, and is turning to someone with a long history with city charter schools to guide the shift. Karega Rausch, who helped create many of the city’s charter schools as head of the mayor’s Office of Educati",
-"bucket": "gen",
 "ms": false
 }
 ]
