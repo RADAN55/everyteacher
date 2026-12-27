@@ -1,40 +1,41 @@
 {
-  "updated": "2026-12-26T11:31:38Z",
+  "updated": "2026-12-27T11:32:34Z",
   "picks": [
     {
-      "title": "Head Start Providers Launch Legal Challenge to Halt Trump's New Program Rules",
-      "url": "https://www.edweek.org/teaching-learning/head-start-providers-launch-legal-challenge-to-halt-trumps-new-program-rules/2026/12",
-      "source": "Education Week (AP)",
-      "date": "2026-12-24",
-      "take": "Head Start providers in a dozen states, with the ACLU, asked a Seattle federal court to block new HHS rules that drop class-size and teacher-child ratio requirements. The English-only instruction proposal was abandoned; a separate rule requiring immigration-status checks is still only proposed. Many Mississippi EL families have younger children in Head Start and will bring questions to school.",
-      "try": "Brief your counselor or family liaison so they can tell newcomer families accurately: English-only is off the table, and the status check is a proposal, not a rule.",
+      "title": "More Than 80% of Third Graders in Mississippi Pass State Reading Assessment",
+      "url": "https://www.the74million.org/article/more-than-80-of-third-graders-in-mississippi-pass-state-reading-assessment/",
+      "source": "The 74 (Mississippi Today)",
+      "date": "2026-12-12",
+      "take": "MDE reports 83.8% of third graders passed the 2025-26 reading gate, flat for a fifth year. English learners remain a good-cause exemption, and the state is now aiming its literacy push at grades 4-8 through the new Adolescent Literacy Initiative. That is where our secondary ELs sit, so expect new reading expectations in content classrooms.",
+      "try": "Ask your literacy coach what the Adolescent Literacy Initiative will require of your department this spring, and which ELs it will touch.",
       "lanes": [
-        "Admin",
-        "Newcomer"
-      ]
-    },
-    {
-      "title": "School districts struggle to find math teachers. JPS is growing its own",
-      "url": "https://mississippitoday.org/2026/12/21/jackson-public-schools-teacher-prep/",
-      "source": "Mississippi Today",
-      "date": "2026-12-21",
-      "take": "Jackson Public Schools and Jackson State run a middle-college program that pays for a full bachelor's degree in math education while students finish high school; the first 14 graduates reach classrooms in fall 2027 and owe JPS three years. Mississippi counts about 1,650 vacancies, and the same model could grow bilingual teachers from our own EL graduates.",
-      "try": "Name two multilingual juniors with strong grades, tell them teaching is a paid path, and ask your counselor about dual-enrollment education courses for them.",
-      "lanes": [
+        "Progressing",
         "Challenge",
         "Admin"
       ]
     },
     {
-      "title": "Why an AI-Infused Curriculum Won't Help Most Students",
-      "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
-      "source": "EdSurge",
-      "date": "2026-12-23",
-      "take": "A middle school ELA teacher argues that an expert-written, well-sequenced curriculum beats AI-generated lessons, citing error-filled AI worksheets in Houston and sequencing gaps his PLC found in writing data. ELs depend on vocabulary and skills building in a planned order, and one-off AI materials break that thread. Planning time, he says, is better spent studying adopted lessons than rebuilding them.",
-      "try": "Before handing out any AI-made worksheet, check it against the unit's vocabulary list and cut every term or skill the class has not met yet.",
+      "title": "'Teacher as Participant' and Other Methods to Engage English Learners",
+      "url": "https://www.edweek.org/teaching-learning/opinion-teacher-as-participant-and-other-methods-to-engage-english-learners/2026/11",
+      "source": "Education Week (Classroom Q&A)",
+      "date": "2026-11-13",
+      "take": "Four teachers share low-prep moves that get ELs talking: class sets of mini-whiteboards, sentence frames the teacher answers too, screen-free card and board games, and previewing 5-10 unit words with a picture, a choral read and a posted list. None needs new materials or a device, which matters in a classroom with spotty Wi-Fi.",
+      "try": "Before your next unit, post its ten key words with a visual, say each aloud, and have the class echo them back.",
       "lanes": [
         "Emerging",
+        "Progressing"
+      ]
+    },
+    {
+      "title": "DOGE canceled civil rights initiative grant 'but they can't cancel us'",
+      "url": "https://mississippitoday.org/2026/12/25/doge-canceled-civil-rights-initiative-grant-but-they-cant-cancel-us/",
+      "source": "Mississippi Today",
+      "date": "2026-12-25",
+      "take": "A federal cut hit the Movement History Initiative's NEH grant in 2025; a judge reinstated it, and the group finished anyway. The result is six free teaching toolkits, including one on Freedom Teaching, built on Mississippi civil rights veterans' own accounts. For newcomers learning Mississippi history, first-person local stories beat a textbook summary.",
+      "try": "Pull one short veteran account from the SNCC Digital Gateway, pair it with a photo, and have students retell it in three sentences.",
+      "lanes": [
         "Progressing",
+        "Challenge",
         "Admin"
       ]
     }
