@@ -1,13 +1,26 @@
 {
-  "updated": "2026-12-27T11:32:34Z",
+  "updated": "2026-12-28T11:37:21Z",
   "picks": [
     {
-      "title": "More Than 80% of Third Graders in Mississippi Pass State Reading Assessment",
-      "url": "https://www.the74million.org/article/more-than-80-of-third-graders-in-mississippi-pass-state-reading-assessment/",
-      "source": "The 74 (Mississippi Today)",
-      "date": "2026-12-12",
-      "take": "MDE reports 83.8% of third graders passed the 2025-26 reading gate, flat for a fifth year. English learners remain a good-cause exemption, and the state is now aiming its literacy push at grades 4-8 through the new Adolescent Literacy Initiative. That is where our secondary ELs sit, so expect new reading expectations in content classrooms.",
-      "try": "Ask your literacy coach what the Adolescent Literacy Initiative will require of your department this spring, and which ELs it will touch.",
+      "title": "How All Teachers Can Teach Academic Language to English Learners",
+      "url": "https://www.edweek.org/teaching-learning/how-all-teachers-can-teach-academic-language-to-english-learners/2026/10",
+      "source": "Education Week",
+      "date": "2026-10-27",
+      "take": "Two Maryland ELD specialists coach content teachers to spot the language already in their lessons: a biology passage on Yellowstone wolves runs on words like before, as a result and therefore. Name that signal language, teach it first, and ELs start using it. No new curriculum, just a sharper look at the text you already assign.",
+      "try": "Before tomorrow's reading, highlight five cause-and-effect signal words in the text, post them, and have students use two in a written response.",
+      "lanes": [
+        "Emerging",
+        "Progressing",
+        "Challenge"
+      ]
+    },
+    {
+      "title": "ADHD, grade inflation, school shootings and AI: What the research reveals",
+      "url": "https://hechingerreport.org/top-proof-points-2026/",
+      "source": "The Hechinger Report",
+      "date": "2026-12-21",
+      "take": "Hechinger's year-end research roundup has three findings that land in an EL classroom: AI graders gave thinner feedback on identical essays depending on the student's race, dozens of LLMs produce near-identical writing, and lenient grading tracks with worse later outcomes. If your ELs lean on AI for writing, the feedback they get back may be the weakest part.",
+      "try": "Have students paste one AI-revised paragraph next to their original and mark what the tool changed and whether it still sounds like them.",
       "lanes": [
         "Progressing",
         "Challenge",
@@ -15,27 +28,15 @@
       ]
     },
     {
-      "title": "'Teacher as Participant' and Other Methods to Engage English Learners",
-      "url": "https://www.edweek.org/teaching-learning/opinion-teacher-as-participant-and-other-methods-to-engage-english-learners/2026/11",
-      "source": "Education Week (Classroom Q&A)",
-      "date": "2026-11-13",
-      "take": "Four teachers share low-prep moves that get ELs talking: class sets of mini-whiteboards, sentence frames the teacher answers too, screen-free card and board games, and previewing 5-10 unit words with a picture, a choral read and a posted list. None needs new materials or a device, which matters in a classroom with spotty Wi-Fi.",
-      "try": "Before your next unit, post its ten key words with a visual, say each aloud, and have the class echo them back.",
+      "title": "How to Align IEP Goals and Language Supports for English Learners: A Guide",
+      "url": "https://www.edweek.org/teaching-learning/how-to-align-iep-goals-and-language-supports-for-english-learners-a-guide/2026/10",
+      "source": "Education Week",
+      "date": "2026-10-30",
+      "take": "A Montgomery County ELD specialist lays out four moves for dually identified students: separate language need from disability, read both the IEP and the EL plan, meet across ESL, SPED and content roles, and never let pull-out time replace language services. With spring IEP reviews coming, Mississippi content teachers should ask for the IEP snapshot now.",
+      "try": "Pull the IEP snapshot and the EL service plan for one dually identified student and check that the accommodations on each do not contradict.",
       "lanes": [
+        "Newcomer",
         "Emerging",
-        "Progressing"
-      ]
-    },
-    {
-      "title": "DOGE canceled civil rights initiative grant 'but they can't cancel us'",
-      "url": "https://mississippitoday.org/2026/12/25/doge-canceled-civil-rights-initiative-grant-but-they-cant-cancel-us/",
-      "source": "Mississippi Today",
-      "date": "2026-12-25",
-      "take": "A federal cut hit the Movement History Initiative's NEH grant in 2025; a judge reinstated it, and the group finished anyway. The result is six free teaching toolkits, including one on Freedom Teaching, built on Mississippi civil rights veterans' own accounts. For newcomers learning Mississippi history, first-person local stories beat a textbook summary.",
-      "try": "Pull one short veteran account from the SNCC Digital Gateway, pair it with a photo, and have students retell it in three sentences.",
-      "lanes": [
-        "Progressing",
-        "Challenge",
         "Admin"
       ]
     }
