@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T17:05+00:00",
+"updated": "2026-12-28T21:07+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -70,9 +70,63 @@
 ],
 "counts": {
 "el": 143,
-"gen": 311
+"gen": 312
 },
 "items": [
+{
+"title": "“Show–Say–Do–Tick” Seems Like A Potentially Useful Exercise To Regularly Do In ELL (Or Any) Classrooms",
+"link": "https://larryferlazzo.edublogs.org/2026/12/28/show-say-do-tick-seems-like-a-potentially-useful-exercise-to-regularly-do-in-ell-or-any-classrooms/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-28",
+"summary": "Small Loops, Big Gains: An AI-Supported Formative Micro-Intervention to Boost Engagement in Class VIII ESL—A QuasiExperimental Study is a new study that discusses an intriguing weekly exercises that was done in ELL classrooms. I’m feeling a bit lazy today, so have asked ChatGPT to answer some questions about it. I’ve d",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "SEL Weekly Update",
+"link": "https://larryferlazzo.edublogs.org/2026/12/28/sel-weekly-update-311/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-28",
+"summary": "I’ve begun this weekly post where I’ll be sharing resources I’m adding to The Best Social Emotional Learning (SEL) Resources or other related “Best” lists. Also, check out “Best” Lists Of The Week: Social Emotional Learning Resources. Here are this week’s picks: I’m adding this post to The Best Resources For Learning A",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Rising health care costs are breaking school budgets",
+"link": "https://hechingerreport.org/rising-health-care-costs-are-breaking-school-budgets/",
+"source": "The Hechinger Report",
+"date": "2026-12-28",
+"summary": "Last year, Jessica Crow-Tucker paid $475 a month for health insurance through the Abilene Independent School District in Texas. When the middle school special education teacher learned this summer that her monthly premium would jump to more than $900, she knew she wouldn’t be able to afford it. Instead, her family is g",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Teaching Reading Takes More Than Knowing the Science. How Congress Can Help",
+"link": "https://www.the74million.org/article/teaching-reading-takes-more-than-knowing-the-science-how-congress-can-help/",
+"source": "The 74",
+"date": "2026-12-28",
+"summary": "During a recent coaching session, an undergraduate student in my reading methods teacher preparation course asked whether she should reteach the short a sound to a child who had already demonstrated knowledge of that skill or move on to teaching long vowels (such as the pronunciation of o in home or stove). An assessme",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Agency Is the Word of the Year. So Why Don’t Young Children Have More of It?",
+"link": "https://www.the74million.org/zero2eight/agency-is-the-word-of-the-year-so-why-dont-young-children-have-more-of-it/",
+"source": "The 74",
+"date": "2026-12-28",
+"summary": "Agency, according to Merriam-Webster, is defined as “the ability and freedom to exert one’s own will.” It is also, per that dictionary, the 2026 Word of the Year. A person with agency can decide what to eat for breakfast in the morning, what clothes to wear that day and when to leave their house. They […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "2026’s Best Artificial Intelligence Tools & Resources For Teachers & Students – Part Two",
+"link": "https://larryferlazzo.edublogs.org/2026/12/28/2026s-best-artificial-intelligence-tools-resources-for-teachers-students-part-two/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-28",
+"summary": "I’ve said it before, and I’ll say it again: I don’t believe AI is going to “revolutionize” education, it does – and will – have a place. A limited one, primarily with supporting English Language Learners, students with disabilities, and with learning games and low-stakes practice activities. It can also be helpful with",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "The Best Resources On How Teachers Can Help Students “Reframe” Their Past Challenges",
 "link": "https://larryferlazzo.edublogs.org/2026/12/27/the-best-resources-on-how-teachers-can-help-students-reframe-their-past-challenges/",
@@ -89,6 +143,15 @@
 "date": "2026-12-27",
 "summary": "Having students create New Year’s resolutions have always been great lessons for my classes. You can find a ton of related resources, including lesson plans, at The Best Ways To Help Make Your New Year’s Resolutions Succeed. I usually combine it with one of the goal sheets you can find at Best Posts On […]",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "NYC’s 2-K Is Expanding. Here’s What You Need to Know About Applying",
+"link": "https://www.the74million.org/zero2eight/nycs-2-k-is-expanding-heres-what-you-need-to-know-about-applying/",
+"source": "The 74",
+"date": "2026-12-27",
+"summary": "An additional 10,000 New York City toddlers will have access to Mayor Zohran Mamdani’s free childcare program for 2-year-olds next school year as the program expands. The program, called 2-K, opened in five school districts across four boroughs last year for about 2,000 students. On Thursday, city officials announced s",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -4103,60 +4166,6 @@
 "date": "2026-11-28",
 "summary": "Ten years ago, in another somewhat futile attempt to reduce the backlog of resources I want to share, I began this occasional “Ed Tech Digest” post where I share three or four links I think are particularly useful and related to…ed tech, including some Web 2.0 apps. You might also be interested in checking out all my [",
 "bucket": "el",
-"ms": false
-},
-{
-"title": "“Teachers Can Do Their Own Research. Here’s How”",
-"link": "https://larryferlazzo.edublogs.org/2026/11/27/teachers-can-do-their-own-research-heres-how/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-27",
-"summary": "Teachers Can Do Their Own Research. Here’s How is the headline of one of my recent Education Week columns. The one-way street between teachers and research often doesn’t leave much room for their input. Here are some excerpts:",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "“Geozy” Shows How The Borders Of Countries Have Changed Over 5,000 Years",
-"link": "https://larryferlazzo.edublogs.org/2026/11/27/geozy-shows-how-the-borders-of-countries-have-changed-over-5000-years/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-27",
-"summary": "Geozy is an intriguing tool – click on a country, press play, and it will show you how the borders in that areas have changed over thousands of years. It will also give you data about the present-day country. I’m adding it to The Best Websites For Learning & Teaching Geography.",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "The Best Resources For Learning About The Principle Of Subsidiarity & What It Means For Schools",
-"link": "https://larryferlazzo.edublogs.org/2026/11/27/the-best-resources-for-learning-about-the-principle-of-subsidiarity-what-i-means-for-schools/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-27",
-"summary": "We talked a lot about the principle of subsidiarity when I was a community organizer, and I’ve periodically written posts here about applying it to schools. It basically means that the people who are most affected by problems often tend to have some of the best ideas on how to solve them. I asked […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Screen-free tweens try their hand at Dungeons & Dragons",
-"link": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-"source": "NPR Education",
-"date": "2026-11-27",
-"summary": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Opinion: Behind the Teacher Recruitment and Retention Problem Is a Crisis of Mattering",
-"link": "https://www.the74million.org/article/behind-the-teacher-recruitment-and-retention-problem-is-a-crisis-of-mattering/",
-"source": "The 74",
-"date": "2026-11-27",
-"summary": "Across the country, schools struggle to recruit and retain talented teachers. These challenges are often described as a staffing problem. But new Gallup research points to a deeper issue: Too many educators question whether they matter to the communities they serve. Mattering is the fundamental human need to feel value",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "New Mexico Education Advocates, Lawmakers Oppose Federal Education Tax Credit",
-"link": "https://www.the74million.org/article/new-mexico-education-advocates-lawmakers-oppose-federal-education-tax-credit/",
-"source": "The 74",
-"date": "2026-11-27",
-"summary": "New Mexico education advocates, teachers union representatives and a state lawmaker on Tuesday held a news conference to decry the state’s participation in a controversial federal education tax credit. The Federal Scholarship Tax Credit program, established in President Trump’s One Big Beautiful Bill Act enacted last y",
-"bucket": "gen",
 "ms": false
 }
 ]
