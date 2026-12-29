@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T21:07+00:00",
+"updated": "2026-12-29T18:17+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -69,10 +69,55 @@
 }
 ],
 "counts": {
-"el": 143,
+"el": 142,
 "gen": 312
 },
 "items": [
+{
+"title": "“How You Can Teach Students to Be More Grateful”",
+"link": "https://larryferlazzo.edublogs.org/2026/12/29/how-you-can-teach-students-to-be-more-grateful/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-29",
+"summary": "How You Can Teach Students to Be More Grateful is the headline of a recent post in my Education Week column. When students learn to look for the good, they’re building far-reaching habits. Here are some excerpts:",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "“Cadgy” Could Be A Good Game For ELLs",
+"link": "https://larryferlazzo.edublogs.org/2026/12/29/cadgy-could-be-a-good-game-for-ells/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-29",
+"summary": "Cadgy is an online word game that I think could be played with ELL classes. It’s basically “Sentence Navigators,” but for words. You have to create words using one letter from each of the five columns. The game could be displayed to the class who, in groups, could identify as many words as they […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "CA Schools Still Rely Heavily on Underprepared Teachers Despite $1.7B Investment",
+"link": "https://www.the74million.org/article/ca-schools-still-rely-heavily-on-underprepared-teachers-despite-1-7b-investment/",
+"source": "The 74",
+"date": "2026-12-29",
+"summary": "Nearly 1 in 6 students in California were taught by a teacher who lacked the appropriate credentials and training to teach that class in 2024-25, despite $1.7 billion in state investments in teacher recruitment and retention over the last eight years. The share of teaching assignments filled by underprepared teachers h",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "All My Ed-Related End-Of-Year 2026 “Best” Lists In One Place!",
+"link": "https://larryferlazzo.edublogs.org/2026/12/29/all-my-ed-related-end-of-year-2026-best-lists-in-one-place/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-29",
+"summary": "Here are links to all the end-of-year “Best” lists I’ve published. You can see all of them dating back to 2010 here. 2026’s Best Artificial Intelligence Tools & Resources For Teachers & Students – Part Two The Best Online Learning Games – 2026 (Part Two) The Best Resources On Classroom Instruction In 2026 – […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "2026 Research Roundup: 5 Big Questions Shaping the Push for Affordable Childcare",
+"link": "https://www.the74million.org/zero2eight/2026-research-roundup-5-big-questions-shaping-the-push-for-affordable-childcare/",
+"source": "The 74",
+"date": "2026-12-29",
+"summary": "For early care and education, 2026 brought historic momentum and deep uncertainty. States and cities from New Mexico to New York City laid the groundwork for universal childcare, policymakers debated what a publicly supported system should look like, and several candidates who campaigned on childcare affordability won ",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "“Show–Say–Do–Tick” Seems Like A Potentially Useful Exercise To Regularly Do In ELL (Or Any) Classrooms",
 "link": "https://larryferlazzo.edublogs.org/2026/12/28/show-say-do-tick-seems-like-a-potentially-useful-exercise-to-regularly-do-in-ell-or-any-classrooms/",
@@ -4112,60 +4157,6 @@
 "date": "2026-11-29",
 "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
 "bucket": "gen",
-"ms": false
-},
-{
-"title": "“World AIDS Day” Is On December 1st – Here Are Teaching & Learning Resources",
-"link": "https://larryferlazzo.edublogs.org/2026/11/28/world-aids-day-is-on-december-1st-here-are-teaching-learning-resources-8/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-28",
-"summary": "The United Nations has declared December 1st to be World AIDS Day. You might be interested in The Best Web Resources For Learning About HIV & AIDS.",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "The Best Ideas For Using “Constraints” As An Instructional Strategy",
-"link": "https://larryferlazzo.edublogs.org/2026/11/28/the-best-ideas-for-using-constraints-as-an-instructional-strategy/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-28",
-"summary": "Giving students “constraints,” or limitations, in practice and in assignments can be an effective instructional strategy. I’ve published a few posts about, and others have, too. Here are some of them: Setting Up Constraints to Inspire Creative Thinking is from Edutopia. What Is The “Constraints-Led Approach,” The Hotte",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Spanish Growth Worldwide",
-"link": "https://languagemagazine.com/2026/11/28/spanish-growth-worldwide/?utm_source=rss&utm_medium=rss&utm_campaign=spanish-growth-worldwide",
-"source": "Language Magazine",
-"date": "2026-11-28",
-"summary": "Spanish Boom in China Fuels Teacher Demand The number of students learning Spanish in China is growing at an incredible rate, according to figures recently released by the Instituto Cervantes. Enrollments in Spanish as a foreign language courses soared by 12.6% between 2023 and 2025, resulting in a shortage of teachers",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Michigan Advocates Form Coalition for Paid Leave, Childcare and Higher Wages",
-"link": "https://www.the74million.org/article/mi-advocates-launch-coalition-to-push-paid-leave-universal-childcare-and-more/",
-"source": "The 74",
-"date": "2026-11-28",
-"summary": "A new coalition of advocacy organizations, pushing for policies that enable a living wage, universal childcare and paid family and medical leave, launched this week as affordability takes center stage in political conversations around Michigan and nationwide. Jayme Vosovic, the community engagement director at the Mich",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Inside Fresno Unified’s Prop. 28-Funded Push for Sustainable Arts Education",
-"link": "https://www.the74million.org/article/inside-fresno-unifieds-prop-28-funded-push-for-sustainable-arts-education/",
-"source": "The 74",
-"date": "2026-11-28",
-"summary": "David Hunter, known for sporting colorful ties printed with art palettes and paintbrushes, is popular among his elementary students. Not only for his eccentric fashion sense, but also because, for many young children in Fresno Unified School District, he is their introduction to the arts. “Every kid knows who I am and ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Ed Tech Digest",
-"link": "https://larryferlazzo.edublogs.org/2026/11/28/ed-tech-digest-447/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-28",
-"summary": "Ten years ago, in another somewhat futile attempt to reduce the backlog of resources I want to share, I began this occasional “Ed Tech Digest” post where I share three or four links I think are particularly useful and related to…ed tech, including some Web 2.0 apps. You might also be interested in checking out all my [",
-"bucket": "el",
 "ms": false
 }
 ]
