@@ -1,42 +1,40 @@
 {
-  "updated": "2026-12-28T11:37:21Z",
+  "updated": "2026-12-29T11:30:56Z",
   "picks": [
     {
-      "title": "How All Teachers Can Teach Academic Language to English Learners",
-      "url": "https://www.edweek.org/teaching-learning/how-all-teachers-can-teach-academic-language-to-english-learners/2026/10",
-      "source": "Education Week",
-      "date": "2026-10-27",
-      "take": "Two Maryland ELD specialists coach content teachers to spot the language already in their lessons: a biology passage on Yellowstone wolves runs on words like before, as a result and therefore. Name that signal language, teach it first, and ELs start using it. No new curriculum, just a sharper look at the text you already assign.",
-      "try": "Before tomorrow's reading, highlight five cause-and-effect signal words in the text, post them, and have students use two in a written response.",
+      "title": "Valley English learners made academic gains this year",
+      "url": "https://hanfordsentinel.com/community/selma-kingsburg/news/valley-english-learners-made-academic-gains-this-year/article_32a15db8-78d7-4878-8c97-be06dcc0d7a4.html",
+      "source": "Hanford Sentinel / Central Valley Journalism Collective",
+      "date": "2026-12-26",
+      "take": "Three Central Valley districts posted gains on California's English proficiency test, and Merced credits one change: classroom teachers now give the test to their own ELs. Teachers saw the language demands firsthand and built more speaking and writing practice into the day. Mississippi's ELPT runs in February, so the same logic applies now.",
+      "try": "Pull up one released ELPT speaking or writing task and have students do it as a warm-up, then note what language they lacked.",
       "lanes": [
         "Emerging",
         "Progressing",
-        "Challenge"
-      ]
-    },
-    {
-      "title": "ADHD, grade inflation, school shootings and AI: What the research reveals",
-      "url": "https://hechingerreport.org/top-proof-points-2026/",
-      "source": "The Hechinger Report",
-      "date": "2026-12-21",
-      "take": "Hechinger's year-end research roundup has three findings that land in an EL classroom: AI graders gave thinner feedback on identical essays depending on the student's race, dozens of LLMs produce near-identical writing, and lenient grading tracks with worse later outcomes. If your ELs lean on AI for writing, the feedback they get back may be the weakest part.",
-      "try": "Have students paste one AI-revised paragraph next to their original and mark what the tool changed and whether it still sounds like them.",
-      "lanes": [
-        "Progressing",
-        "Challenge",
         "Admin"
       ]
     },
     {
-      "title": "How to Align IEP Goals and Language Supports for English Learners: A Guide",
-      "url": "https://www.edweek.org/teaching-learning/how-to-align-iep-goals-and-language-supports-for-english-learners-a-guide/2026/10",
+      "title": "Trump Admin. Proposes Scrapping 'Equity in IDEA' Regulation",
+      "url": "https://edweek.org/teaching-learning/trump-admin-proposes-scrapping-equity-in-idea-regulation/2026/12",
       "source": "Education Week",
-      "date": "2026-10-30",
-      "take": "A Montgomery County ELD specialist lays out four moves for dually identified students: separate language need from disability, read both the IEP and the EL plan, meet across ESL, SPED and content roles, and never let pull-out time replace language services. With spring IEP reviews coming, Mississippi content teachers should ask for the IEP snapshot now.",
-      "try": "Pull the IEP snapshot and the EL service plan for one dually identified student and check that the accommodations on each do not contradict.",
+      "date": "2026-12-28",
+      "take": "The Education Department wants to drop the 2016 rule that makes every state measure racial disproportionality in special education the same way; comments run 75 days. The article does not mention ELs, but dually identified students are where over- and under-referral shows up most. Without a standard yardstick, Mississippi's own definition will decide what gets flagged.",
+      "try": "Before referring an EL for special education, check that the concern shows up in the home language or in nonverbal tasks, not only in English.",
       "lanes": [
         "Newcomer",
         "Emerging",
+        "Admin"
+      ]
+    },
+    {
+      "title": "Mississippi Teacher Vacancies Plummet: Retention and Recruitment Efforts Pay Off",
+      "url": "https://the74million.org/article/mississippi-teacher-vacancies-plummet-retention-and-recruitment-efforts-pay-off/",
+      "source": "The 74 (from Mississippi Today)",
+      "date": "2026-12-26",
+      "take": "Unfilled teaching jobs fell to 1,650 this fall, half of last year's count, with the retiree rehire law and the residency program credited. Nearly a fifth of what is still open is special education, and the Delta and Jackson carry the most vacancies. That is where ELs most often get a long-term sub instead of a trained teacher.",
+      "try": "If your school has a special education opening, ask who is handling language-support accommodations for dually identified ELs in the meantime.",
+      "lanes": [
         "Admin"
       ]
     }
