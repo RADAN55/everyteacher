@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-29T11:30:56Z",
+  "updated": "2026-12-30T11:30:40Z",
   "picks": [
     {
-      "title": "Valley English learners made academic gains this year",
-      "url": "https://hanfordsentinel.com/community/selma-kingsburg/news/valley-english-learners-made-academic-gains-this-year/article_32a15db8-78d7-4878-8c97-be06dcc0d7a4.html",
-      "source": "Hanford Sentinel / Central Valley Journalism Collective",
-      "date": "2026-12-26",
-      "take": "Three Central Valley districts posted gains on California's English proficiency test, and Merced credits one change: classroom teachers now give the test to their own ELs. Teachers saw the language demands firsthand and built more speaking and writing practice into the day. Mississippi's ELPT runs in February, so the same logic applies now.",
-      "try": "Pull up one released ELPT speaking or writing task and have students do it as a warm-up, then note what language they lacked.",
+      "title": "Can AI Help Teachers Analyze English Learners' Small-Group Discussions?",
+      "url": "https://www.edweek.org/technology/can-ai-help-teachers-analyze-english-learners-small-group-discussions/2026/12",
+      "source": "Education Week",
+      "date": "2026-12-29",
+      "take": "UW-Madison researchers, with WIDA as a partner, built a tool that records small-group talk, transcribes and translates it, and shows a teacher each student's progress toward content and language standards. No outcome data yet, and it is for formative use only. The lesson for a Mississippi classroom: what ELs say in groups is evidence you are probably not collecting.",
+      "try": "Sit with one small group for five minutes, note what each EL actually said, and hand a sentence frame to anyone who gave only one-word answers.",
       "lanes": [
         "Emerging",
         "Progressing",
@@ -15,26 +15,28 @@
       ]
     },
     {
-      "title": "Trump Admin. Proposes Scrapping 'Equity in IDEA' Regulation",
-      "url": "https://edweek.org/teaching-learning/trump-admin-proposes-scrapping-equity-in-idea-regulation/2026/12",
-      "source": "Education Week",
-      "date": "2026-12-28",
-      "take": "The Education Department wants to drop the 2016 rule that makes every state measure racial disproportionality in special education the same way; comments run 75 days. The article does not mention ELs, but dually identified students are where over- and under-referral shows up most. Without a standard yardstick, Mississippi's own definition will decide what gets flagged.",
-      "try": "Before referring an EL for special education, check that the concern shows up in the home language or in nonverbal tasks, not only in English.",
+      "title": "Oracy is a critical link for multilingual learners",
+      "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/29/oracy-is-a-critical-link-for-multilingual-learners/",
+      "source": "eSchool News",
+      "date": "2026-12-29",
+      "take": "A veteran ESL teacher follows one intermediate learner through two lessons: in science, built around partner talk and sentence stems, he speaks often; in history, where the teacher explains and questions, he speaks once. Same student, different opportunities. Speaking is where ELs rehearse the language they will later write, and a yearly proficiency test cannot show that growth.",
+      "try": "After any student answer tomorrow, ask \"Why does that work?\" and require the next speaker to begin with \"I agree with ___ because\" or \"I'd challenge that because.\"",
       "lanes": [
-        "Newcomer",
         "Emerging",
-        "Admin"
+        "Progressing",
+        "Challenge"
       ]
     },
     {
-      "title": "Mississippi Teacher Vacancies Plummet: Retention and Recruitment Efforts Pay Off",
-      "url": "https://the74million.org/article/mississippi-teacher-vacancies-plummet-retention-and-recruitment-efforts-pay-off/",
-      "source": "The 74 (from Mississippi Today)",
-      "date": "2026-12-26",
-      "take": "Unfilled teaching jobs fell to 1,650 this fall, half of last year's count, with the retiree rehire law and the residency program credited. Nearly a fifth of what is still open is special education, and the Delta and Jackson carry the most vacancies. That is where ELs most often get a long-term sub instead of a trained teacher.",
-      "try": "If your school has a special education opening, ask who is handling language-support accommodations for dually identified ELs in the meantime.",
+      "title": "Teaching Reading Takes More Than Knowing the Science. How Congress Can Help",
+      "url": "https://www.the74million.org/article/teaching-reading-takes-more-than-knowing-the-science-how-congress-can-help/",
+      "source": "The 74 (opinion)",
+      "date": "2026-12-28",
+      "take": "A Florida A&M literacy professor argues the federal science-of-reading bills that stalled this year judged teacher prep by course content, not by whether candidates can read assessment data and choose the next lesson. She wants student teaching to require that reasoning. The piece never mentions ELs, but that gap is exactly where secondary ELs with decoding needs get missed.",
+      "try": "Pick one EL who reads below grade level and write down, from a recent assessment, the single next skill you would teach and why.",
       "lanes": [
+        "Newcomer",
+        "Emerging",
         "Admin"
       ]
     }
