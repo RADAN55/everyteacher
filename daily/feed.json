@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T18:17+00:00",
+"updated": "2026-12-30T17:59+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -70,9 +70,63 @@
 ],
 "counts": {
 "el": 142,
-"gen": 312
+"gen": 313
 },
 "items": [
+{
+"title": "“What Will 2027 Bring for Schools? 10 Education Predictions”",
+"link": "https://larryferlazzo.edublogs.org/2026/12/30/what-will-2027-bring-for-schools-10-education-predictions/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-30",
+"summary": "What Will 2027 Bring for Schools? 10 Education Predictions is the headline of one of my Education Week columns. After a difficult 2026 for K-12, will things look up next year? I prognosticate.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "The Year in Education: Our Standout Stories of 2026",
+"link": "https://www.the74million.org/article/the-year-in-education-our-standout-stories-of-2026/",
+"source": "The 74",
+"date": "2026-12-30",
+"summary": "This year, The 74 published roughly 1,400 articles about students, schools and the policies shaping our education system. We offered up deep-dive investigations into New York’s Child Victims Act and how private equity is changing autism therapy. We identified America’s literacy “Bright Spots” — 2,000 schools that are d",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Schools Can Be Measles Hotspots. With Disease Resurgent, They Need Cleaner Air",
+"link": "https://www.the74million.org/article/schools-can-be-measles-hotspots-with-disease-resurgent-they-need-cleaner-air/",
+"source": "The 74",
+"date": "2026-12-30",
+"summary": "Vaccination defeated measles, a potentially deadly childhood disease, in the United States during the second half of the 20th century. But this country just lost its measles-elimination status. Confirmed cases numbered over 9,000 as of Dec. 22 and are rising fast, with more than 20 deaths in 2026. History shows schools",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "My Best Posts That Appeared In December",
+"link": "https://larryferlazzo.edublogs.org/2026/12/30/my-best-posts-that-appeared-in-december-5/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-30",
+"summary": "I regularly highlight my picks for the most useful posts for each month — not including “The Best…” lists. I also use some of them in a more extensive monthly newsletter I send-out. You can see older Best Posts of the Month at Websites Of The Month (more recent lists can be found here). […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Here Are Hundreds Of Articles About Education I’ve Written Over The Years",
+"link": "https://larryferlazzo.edublogs.org/2026/12/30/here-are-hundreds-of-articles-about-education-ive-written-over-the-years-3/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-30",
+"summary": "Along with thirteen books and thousands of blog posts, I’ve written several hundred articles about education over the years. You can access their titles and links here, and see my choices for the best ones here.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Head Start faces Trump administration overhaul",
+"link": "https://hechingerreport.org/head-start-faces-trump-administration-overhaul/",
+"source": "The Hechinger Report",
+"date": "2026-12-30",
+"summary": "A few months after a little boy started attending Starla Bailey’s Head Start program in Atlanta, his teachers noticed something concerning: The toddler’s head was developing differently from those of his classmates. A Head Start family service worker referred the child and his parents to a health clinic, where he was d",
+"bucket": "gen",
+"ms": false
+},
 {
 "title": "“How You Can Teach Students to Be More Grateful”",
 "link": "https://larryferlazzo.edublogs.org/2026/12/29/how-you-can-teach-students-to-be-more-grateful/",
@@ -89,6 +143,24 @@
 "date": "2026-12-29",
 "summary": "Cadgy is an online word game that I think could be played with ELL classes. It’s basically “Sentence Navigators,” but for words. You have to create words using one letter from each of the five columns. The game could be displayed to the class who, in groups, could identify as many words as they […]",
 "bucket": "el",
+"ms": false
+},
+{
+"title": "Whitmer opts Michigan into federal scholarship tax credit program",
+"link": "https://www.chalkbeat.org/detroit/2026/12/29/michigan-governor-gretchen-whitmer-opts-into-federal-scholarship-tax-credit/",
+"source": "Chalkbeat",
+"date": "2026-12-29",
+"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Gov. Gretchen Whitmer has opted Michigan into the Federal Scholarship Tax Credit, angering education advocates who said",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Retired auto mechanic inspired to create the Vicksburg Civil War Museum",
+"link": "https://mississippitoday.org/2026/12/29/vicksburg-civil-war-museum-retired-auto-mechanic-creates/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-29",
+"summary": "Charles Pendleton, an auto mechanic, was inspired to create the Vicksburg Civil War Museum after learning the story of 7-year-old Ella who was sold as \"a slave for life.\"",
+"bucket": "gen",
 "ms": false
 },
 {
@@ -4094,69 +4166,6 @@
 "date": "2026-11-30",
 "summary": "Ten years ago I began this regular feature where I share a few posts and resources from around the Web related to ESL/EFL or to language in general that have caught my attention. You might also be interested in all my Best lists on teaching ELLs. Also, check out A Collection Of My Best […]",
 "bucket": "el",
-"ms": false
-},
-{
-"title": "Why School Districts Are Using Corporate Buzzwords to Rebrand School Closures",
-"link": "https://www.the74million.org/article/why-school-districts-are-using-corporate-buzzwords-to-rebrand-school-closures/",
-"source": "The 74",
-"date": "2026-11-29",
-"summary": "A sleek Minneapolis school district webpage markets a “districtwide effort to reimagine a district where every student thrives.” A Tucson, Arizona school district presentation promises that the community is “Reimagining Our Schools Together.” In Fort Worth, Texas, parents can read about how students will be afforded “B",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Research Studies Of The Week",
-"link": "https://larryferlazzo.edublogs.org/2026/11/29/research-studies-of-the-week-217/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-29",
-"summary": "I often write about research studies from various fields and how they can be applied to the classroom. I write individual posts about ones that I think are especially significant, and will continue to do so. However, so many studies are published that it’s hard to keep up. So I’ve started writing a “round-up” […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It.",
-"link": "https://www.the74million.org/article/oklahoma-added-millions-in-childrens-literacy-funding-schools-are-still-waiting-for-it/",
-"source": "The 74",
-"date": "2026-11-29",
-"summary": "OKLAHOMA CITY — While ratcheting up pressure on third-grade reading scores, Oklahoma lawmakers more than doubled state funding for early literacy support, but public school leaders complain they’re still waiting to receive the money. District leaders said the timing of the $43.57 million Strong Readers Act funding, usu",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "My Best Posts That Appeared In November",
-"link": "https://larryferlazzo.edublogs.org/2026/11/29/my-best-posts-that-appeared-in-november-5/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-29",
-"summary": "I regularly highlight my picks for the most useful posts for each month — not including “The Best…” lists. I also use some of them in a more extensive monthly newsletter I send-out. You can see older Best Posts of the Month at Websites Of The Month (more recent lists can be found here). […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "LAUSD becomes the largest school district to join the fight against Google AI",
-"link": "https://www.npr.org/2026/11/29/nx-s1-6055693/lausd-becomes-the-largest-school-district-to-join-the-fight-against-google-ai",
-"source": "NPR Education",
-"date": "2026-11-29",
-"summary": "School districts using Google are pushing back against AI features that come with Google products, saying they hurt student learning. Los Angeles Unified is now the largest district to turn off AI.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Just Sent-Out Free Monthly Email Newsletter",
-"link": "https://larryferlazzo.edublogs.org/2026/11/29/just-sent-out-free-monthly-email-newsletter-101/",
-"source": "Larry Ferlazzo",
-"date": "2026-11-29",
-"summary": "I’ve just mailed out the December issue of my very simple free monthly email newsletter. It has over 3,000 subscribers, and you can subscribe here. Of course, you can also join the tens of thousands of others who subscribe to this blog daily: 7 WAYS YOU CAN SUBSCRIBE TO MY DAILY BLOG POSTS FOR […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "College Board says hackers likely used AI to access student accounts",
-"link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-"source": "NPR Education",
-"date": "2026-11-29",
-"summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
-"bucket": "gen",
 "ms": false
 }
 ]
