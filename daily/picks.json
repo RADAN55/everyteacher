@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-30T11:30:40Z",
+  "updated": "2026-12-31T11:26:57Z",
   "picks": [
     {
-      "title": "Can AI Help Teachers Analyze English Learners' Small-Group Discussions?",
-      "url": "https://www.edweek.org/technology/can-ai-help-teachers-analyze-english-learners-small-group-discussions/2026/12",
-      "source": "Education Week",
-      "date": "2026-12-29",
-      "take": "UW-Madison researchers, with WIDA as a partner, built a tool that records small-group talk, transcribes and translates it, and shows a teacher each student's progress toward content and language standards. No outcome data yet, and it is for formative use only. The lesson for a Mississippi classroom: what ELs say in groups is evidence you are probably not collecting.",
-      "try": "Sit with one small group for five minutes, note what each EL actually said, and hand a sentence frame to anyone who gave only one-word answers.",
+      "title": "At least 37 different languages are spoken at this San Antonio elementary school for newcomers",
+      "url": "https://www.tpr.org/education/2026-12-28/at-least-37-different-languages-are-spoken-at-this-san-antonio-elementary-school-for-newcomers",
+      "source": "Texas Public Radio / San Antonio Report",
+      "date": "2026-12-28",
+      "take": "Mead Elementary in San Antonio serves about 750 students, 600 of them emergent bilinguals, and moved newcomers out of separate classrooms into general education with ESL support, visuals, extra time and structured conversation. Its state rating went from F to B in a year. Every teacher holds an ESL or bilingual certificate, the part Mississippi schools can copy.",
+      "try": "Open class tomorrow with a five-minute \"social bingo\" where students must ask three classmates a question in English before sitting down.",
       "lanes": [
+        "Newcomer",
         "Emerging",
-        "Progressing",
         "Admin"
       ]
     },
     {
-      "title": "Oracy is a critical link for multilingual learners",
-      "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/29/oracy-is-a-critical-link-for-multilingual-learners/",
-      "source": "eSchool News",
+      "title": "Why These English and Science Teachers Joined Forces on Reading Instruction",
+      "url": "https://www.edweek.org/teaching-learning/why-these-english-and-science-teachers-joined-forces-on-reading-instruction/2026/12",
+      "source": "Education Week",
       "date": "2026-12-29",
-      "take": "A veteran ESL teacher follows one intermediate learner through two lessons: in science, built around partner talk and sentence stems, he speaks often; in history, where the teacher explains and questions, he speaks once. Same student, different opportunities. Speaking is where ELs rehearse the language they will later write, and a yearly proficiency test cannot show that growth.",
-      "try": "After any student answer tomorrow, ask \"Why does that work?\" and require the next speaker to begin with \"I agree with ___ because\" or \"I'd challenge that because.\"",
+      "take": "A New Hampshire English teacher and a seventh-grade science teacher mapped their units so Greek and Latin word parts taught in English appear the same week in biology. Thirty minutes a week, a quiz every ten word parts, now in its fourth year. ELs never come up, but morphology pays off in every content class at once.",
+      "try": "Pick three word parts from next week's science or history vocabulary (bio-, -ology, trans-), teach them Monday, and have ELs collect words using them all week.",
       "lanes": [
         "Emerging",
         "Progressing",
@@ -28,15 +28,15 @@
       ]
     },
     {
-      "title": "Teaching Reading Takes More Than Knowing the Science. How Congress Can Help",
-      "url": "https://www.the74million.org/article/teaching-reading-takes-more-than-knowing-the-science-how-congress-can-help/",
-      "source": "The 74 (opinion)",
-      "date": "2026-12-28",
-      "take": "A Florida A&M literacy professor argues the federal science-of-reading bills that stalled this year judged teacher prep by course content, not by whether candidates can read assessment data and choose the next lesson. She wants student teaching to require that reasoning. The piece never mentions ELs, but that gap is exactly where secondary ELs with decoding needs get missed.",
-      "try": "Pick one EL who reads below grade level and write down, from a recent assessment, the single next skill you would teach and why.",
+      "title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
+      "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+      "source": "The Hechinger Report (Proof Points)",
+      "date": "2026-12-14",
+      "take": "An NBER working paper tracked 350-plus districts that bought teacher-facing AI tools like MagicSchool and Diffit and found grade 3-8 scores about 0.07 standard deviations higher after two years, more in middle school math. Most teacher use was differentiating and translating materials, exactly what EL teachers ask of content teachers. Updated December 30; EL-specific gains were not measured.",
+      "try": "Run one reading passage through a leveling tool for your Emerging students, then check the output yourself for lost content before handing it out.",
       "lanes": [
-        "Newcomer",
         "Emerging",
+        "Progressing",
         "Admin"
       ]
     }
