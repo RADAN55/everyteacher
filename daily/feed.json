@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:07+00:00",
+"updated": "2027-01-01T18:29+00:00",
 "keep_days": 30,
 "sources": [
 {
@@ -40,7 +40,7 @@
 {
 "source": "KQED MindShift",
 "ok": true,
-"items": 5
+"items": 4
 },
 {
 "source": "NPR Education",
@@ -70,9 +70,63 @@
 ],
 "counts": {
 "el": 139,
-"gen": 304
+"gen": 294
 },
 "items": [
+{
+"title": "Word of the Year 2026: Agency",
+"link": "https://languagemagazine.com/2026/12/31/word-of-the-year-2026-agency/?utm_source=rss&utm_medium=rss&utm_campaign=word-of-the-year-2026-agency",
+"source": "Language Magazine",
+"date": "2027-01-01",
+"summary": "We are living in a moment of cultural unease. Every day brings more news reports about AI—who controls it, who profits from it, how it is powered. It is a split narrative between a magical potential with purported infinite capacity to improve our lives contrasted with a doomsday scenario of machines taking over the pla",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Three Accessible Ways To Search For & Find My “Best” Lists",
+"link": "https://larryferlazzo.edublogs.org/2027/01/01/three-accessible-ways-to-search-for-find-my-best-lists-67/",
+"source": "Larry Ferlazzo",
+"date": "2027-01-01",
+"summary": "(Note: I am going to publish this same post regularly to remind regular readers and inform newer ones about how to access my “Best” lists) As regular readers know, I have about 2,500 categorized and regularly updated “Best” lists. You can find all of them in broad categories here. The link to that […]",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "This Week’s “Round-Up” Of Useful Posts & Articles On Ed Policy Issues",
+"link": "https://larryferlazzo.edublogs.org/2027/01/01/this-weeks-round-up-of-useful-posts-articles-on-ed-policy-issues-537/",
+"source": "Larry Ferlazzo",
+"date": "2027-01-01",
+"summary": "Here are some recent useful posts and articles on educational policy issues (You might also be interested in seeing all my “Best” lists related to education policy here): Becerra names former LAUSD administrator as California’s first education commissioner LEARN MORE: buff.ly/pjrwfOA [image or embed] — EdSource (@edsou",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "Parents struggling to keep up with school apps",
+"link": "https://www.npr.org/2027/01/01/nx-s1-6077485/parents-struggling-to-keep-up-with-school-apps",
+"source": "NPR Education",
+"date": "2027-01-01",
+"summary": "Parents are overwhelmed by the glut of apps they need to keep track of for their kid's education.",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Opinion: Democracy Doesn’t Begin at 18",
+"link": "https://www.the74million.org/article/democracy-doesnt-begin-at-18/",
+"source": "The 74",
+"date": "2027-01-01",
+"summary": "In the days since the midterms, I’ve been thinking about a question that can get lost in conversations about voter turnout: Where do young people who are still too young to cast a ballot fit into our democracy? Before I could even vote, I understood the importance of political participation. In 2014, I saw myself […]",
+"bucket": "gen",
+"ms": false
+},
+{
+"title": "Ellis Island Opened On This Day In 1892 – Here Are Teaching & Learning Resources On Immigration",
+"link": "https://larryferlazzo.edublogs.org/2027/01/01/ellis-island-opened-on-this-day-in-1892-here-are-teaching-learning-resources-on-immigration-2/",
+"source": "Larry Ferlazzo",
+"date": "2027-01-01",
+"summary": "The Ellis Island Immigration Station opened on this date in 1892. You might be interested in: The Best Sites For Learning About Immigration In The United States The Best Places Where Students Can Tell Their – And/Or Their Families – Immigration Story The Best Resources To Support Schools, Teachers, Students & Families ",
+"bucket": "el",
+"ms": false
+},
 {
 "title": "“The ‘Science of Reading’ Has Made Its Way Into the Classroom. Here’s How”",
 "link": "https://larryferlazzo.edublogs.org/2026/12/31/the-science-of-reading-has-made-its-way-into-the-classroom-heres-how/",
@@ -92,11 +146,29 @@
 "ms": false
 },
 {
+"title": "More than an attraction: How Wild Acres in Stone County gives exotic animals a second chance",
+"link": "https://mississippitoday.org/2026/12/31/wild-acres-stone-county-exotic-animals-second-chance/?utm_medium=rss",
+"source": "Mississippi Today — Education",
+"date": "2026-12-31",
+"summary": "Wild Acres in Stone County houses about 125 exotic animals, with roughly 90% coming through rescues or surrenders.",
+"bucket": "gen",
+"ms": false
+},
+{
 "title": "Infographic: “The World’s Most Powerful Countries by Soft Power in 2026”",
 "link": "https://larryferlazzo.edublogs.org/2026/12/31/infographic-the-worlds-most-powerful-countries-by-soft-power-in-2026/",
 "source": "Larry Ferlazzo",
 "date": "2026-12-31",
 "summary": "This infographic from Visual Capitalist could start an engaging classroom discussion about what is soft power, what is hard power, etc.",
+"bucket": "el",
+"ms": false
+},
+{
+"title": "For What It’s Worth, Here’s My Personal “Education Year In Review”",
+"link": "https://larryferlazzo.edublogs.org/2026/12/31/for-what-its-worth-heres-my-personal-education-year-in-review/",
+"source": "Larry Ferlazzo",
+"date": "2026-12-31",
+"summary": "Well, I’ve completed all my year-end “Best” lists (see All My Ed-Related End-Of-Year 2026 “Best” Lists In One Place!), and thought it would be a good reflective exercise for me to review my own education-related work over the past year. It’s possible, though unlikely, that others might also want to read about what I’ve",
 "bucket": "el",
 "ms": false
 },
@@ -3896,168 +3968,6 @@
 "date": "2026-12-02",
 "summary": "At the recent opening of the Second International Conference on Spanish as a Foreign Language, held at the University of Viña del Mar in Chile, the director of the Instituto Cervantes, Luis García Montero, warned of the risks AI poses to teaching and highlighted the importance of the “watchdog” role played by Spanish t",
 "bucket": "el",
-"ms": false
-},
-{
-"title": "‘The rug’s pulled out’: Costs triple for some student borrowers forced to switch loan programs",
-"link": "https://hechingerreport.org/costs-triple-for-some-student-borrowers-forced-to-switch-loan-programs/",
-"source": "The Hechinger Report",
-"date": "2026-12-01",
-"summary": "Cindy Scott, who just turned 70, expected to coast through retirement. Social Security, a small pension and IRA distributions bring in about $5,000 a month after taxes. But costs are squeezing her. Her mortgage payment on her home in western Oregon has climbed to $2,150. A loan for a new roof tacked on $400 a […] The p",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Where Reading Joy Meets the Science of Reading",
-"link": "https://languagemagazine.com/2026/12/01/where-reading-joy-meets-the-science-of-reading/?utm_source=rss&utm_medium=rss&utm_campaign=where-reading-joy-meets-the-science-of-reading",
-"source": "Language Magazine",
-"date": "2026-12-01",
-"summary": "Erin Bailey lays out the formula to blend joy with rigor The Decline of Reading for PleasurePick up a newspaper or turn on the news and you will probably see that reading for pleasure has declined among youth and adults (Horowitch, 2026). The 2024 National Assessment of Educational Progress found that eighth graders re",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "What’s keeping Democratic governors from embracing a new source of education funding?",
-"link": "https://www.chalkbeat.org/2026/12/01/wes-moore-concerns-over-federal-school-choice-tax-credit/",
-"source": "Chalkbeat",
-"date": "2026-12-01",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Many Democratic governors are leaving a high-stakes decision to the last moment: whether to participate in a new federa",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "School Climate, Safety Are Strongly Tied to Attendance. How to Boost Those Links",
-"link": "https://www.the74million.org/article/school-climate-safety-are-strongly-tied-to-attendance-how-to-boost-those-links/",
-"source": "The 74",
-"date": "2026-12-01",
-"summary": "Chronic absenteeism remains above pre-pandemic levels nationwide, with the highest rates among traditionally underserved students. The stubborn nature of the challenge can, in part, be attributed to a new and more complicated set of barriers that go beyond chronic illness, inconsistent transportation and other longstan",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Rosa Parks Arrested On This Day For Refusing To Give Up Her Seat To A White Person – Here Are Teaching & Learning Resources",
-"link": "https://larryferlazzo.edublogs.org/2026/12/01/rosa-parks-arrested-on-this-day-for-refusing-to-give-up-her-seat-to-a-white-person-here-are-teaching-learning-resources-2/",
-"source": "Larry Ferlazzo",
-"date": "2026-12-01",
-"summary": "From The Associated Press: On Dec. 1, 1955, Rosa Parks, a Black seamstress, was arrested after refusing to give up her seat to a white man on a Montgomery, Alabama, city bus; the incident sparked a yearlong boycott of the buses and helped fuel the U.S. civil rights movement. You might be interested in […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Portland Is Closing 10 District Schools. Will the Students Land in Better Ones?",
-"link": "https://www.the74million.org/article/portland-is-closing-10-district-schools-will-the-students-land-in-better-ones/",
-"source": "The 74",
-"date": "2026-12-01",
-"summary": "In October, the Portland, Oregon, school district released a proposal to close up to 14 schools. That initial “rightsizing” plan would have resulted in 27% of its students being reassigned to a new school. The district superintendent has since narrowed the list of schools at risk of closure or consolidation down to 10,",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Pearl Harbor Remembrance Day Is On December 7th – Here Are Teaching & Learning Resources",
-"link": "https://larryferlazzo.edublogs.org/2026/12/01/pearl-harbor-remembrance-day-is-on-december-7th-here-are-teaching-learning-resources-8/",
-"source": "Larry Ferlazzo",
-"date": "2026-12-01",
-"summary": "Pearl Harbor Remembrance Day is on December 7th here in the United States. You might be interested in The Best Sites For Learning About Pearl Harbor.",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine",
-"link": "https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126",
-"source": "The Conversation — Education",
-"date": "2026-12-01",
-"summary": "From 1935 to 1965, the organization offered rural Black boys and young men a chance to reclaim their agricultural heritage, on their own terms.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "More New Jersey Parents Need Help Affording Childcare, Advocates Say",
-"link": "https://www.the74million.org/article/more-new-jersey-parents-need-help-affording-childcare-advocates-say/",
-"source": "The 74",
-"date": "2026-12-01",
-"summary": "New Jersey has ramped up what it spends to help people afford childcare, but people like Patricia Velez, the longtime owner of Wonder World childcare center in Union, say that too many families are still struggling to get the services they need. “Ultimately you want to keep parents in the workforce. And you want to […]",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Mamdani weighs midyear budget cuts for NYC schools with declining enrollment, sources say",
-"link": "https://www.chalkbeat.org/newyork/2026/12/01/mamdani-weighs-nyc-midyear-school-budget-cuts/",
-"source": "Chalkbeat",
-"date": "2026-12-01",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Mayor Zohran Mamdani is considering ending a pandemic-era policy of holding budgets steady at New York City’s shrinking",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Kids Count Survey Shows Education Levels Rising in West Virginia",
-"link": "https://www.the74million.org/article/kids-count-survey-shows-education-levels-rising-in-west-virginia/",
-"source": "The 74",
-"date": "2026-12-01",
-"summary": "Reading and math skills appear to be rising, according to the latest West Virginia Kids Count Survey. The annual survey measures the well-being of children across the Mountain State, looking at poverty, education and health. As a part of a national survey by the Annie E Casey Foundation, the state survey is performed b",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Jackson State celebrates alumna Denise Jones Gregory’s ‘full circle moment’ as its 14th president",
-"link": "https://mississippitoday.org/2026/12/01/jackson-state-celebrates-alumna-denise-jones-gregorys-full-circle-moment-as-its-14th-president/?utm_medium=rss",
-"source": "Mississippi Today — Education",
-"date": "2026-12-01",
-"summary": "Denise Jones Gregory was officially installed as Jackson State University's 14th president during a ceremony Tuesday.",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Homeschool reporting bill wins OK from NJ Senate panel",
-"link": "https://www.chalkbeat.org/newark/2026/12/01/homeschool-reform-bill-passes-new-jersey-senatecommittee/",
-"source": "Chalkbeat",
-"date": "2026-12-01",
-"summary": "This story was originally published by the New Jersey Monitor. A controversial bill that would require parents of children not taught in public schools to annually report where their child is being educated cleared the Senate Education Committee by a party-line vote after nearly five hours of testimony Monday. Supporte",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Here’s A Pronunciation Practice Tool I’ve Created For Younger & Older English Language Learners",
-"link": "https://larryferlazzo.edublogs.org/2026/12/01/heres-a-pronunciation-practice-tool-ive-created-for-younger-older-english-language-learners/",
-"source": "Larry Ferlazzo",
-"date": "2026-12-01",
-"summary": "As regular readers know, I’ve been creating a series of AI-powered tools through Google Gemini for Beginning English Language Learners. AI appears to have finally reached the point where a tech novice like me can use it to create tools for ELLs exactly like I want them! Here are links to my previous tools: […]",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "Detroit school district eyes $200 million plan to rebuild or combine Northwestern and Sampson-Webber",
-"link": "https://www.chalkbeat.org/detroit/2026/12/01/dpscd-weighs-new-buildings-for-two-schools-with-major-infrastructure-needs/",
-"source": "Chalkbeat",
-"date": "2026-12-01",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Two Detroit schools with “extreme infrastructure needs” could be moved into new buildings, district officials said last",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Detroit school board weighs $4.4 million mentoring expansion with community violence intervention groups",
-"link": "https://www.chalkbeat.org/detroit/2026/11/25/dpscd-weighs-student-mentoring-expansion-to-prevent-violence/",
-"source": "Chalkbeat",
-"date": "2026-12-01",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. The Detroit school district plans to contract with a handful of community violence intervention programs to expand the ",
-"bucket": "gen",
-"ms": false
-},
-{
-"title": "Denver school board approves superintendent’s yearly goals after tense discussion",
-"link": "https://www.chalkbeat.org/colorado/2026/12/01/split-denver-school-board-approves-superintendent-yearly-goals/",
-"source": "Chalkbeat",
-"date": "2026-12-01",
-"summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. After a tense discussion on Monday during which Superintendent Alex Marrero said he was frustrated, the Denver school b",
-"bucket": "el",
-"ms": false
-},
-{
-"title": "A Clinic, Food Bank & More: How a California Community School Supports Students",
-"link": "https://www.the74million.org/article/a-clinic-food-bank-more-how-a-california-community-school-supports-students/",
-"source": "The 74",
-"date": "2026-12-01",
-"summary": "In mid-October, the principal of Huron Elementary School got word that federal immigration agents were spotted in the rural town an hour south of Fresno, California. More than 100 kids stayed away from school and when counselors called, 45 parents acknowledged they’d kept their children home because of the potential ra",
-"bucket": "gen",
 "ms": false
 }
 ]
