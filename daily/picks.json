@@ -1,42 +1,40 @@
 {
-  "updated": "2026-12-31T11:26:57Z",
+  "updated": "2027-01-01T11:33:52Z",
   "picks": [
     {
-      "title": "At least 37 different languages are spoken at this San Antonio elementary school for newcomers",
-      "url": "https://www.tpr.org/education/2026-12-28/at-least-37-different-languages-are-spoken-at-this-san-antonio-elementary-school-for-newcomers",
-      "source": "Texas Public Radio / San Antonio Report",
+      "title": "How an AI Tool Could Help New Math Teachers Plan Lessons for English Learners",
+      "url": "https://www.edweek.org/technology/how-an-ai-tool-could-help-new-math-teachers-plan-lessons-for-english-learners/2026/12",
+      "source": "Education Week",
       "date": "2026-12-28",
-      "take": "Mead Elementary in San Antonio serves about 750 students, 600 of them emergent bilinguals, and moved newcomers out of separate classrooms into general education with ESL support, visuals, extra time and structured conversation. Its state rating went from F to B in a year. Every teacher holds an ESL or bilingual certificate, the part Mississippi schools can copy.",
-      "try": "Open class tomorrow with a five-minute \"social bingo\" where students must ask three classmates a question in English before sitting down.",
+      "take": "DSST, a Colorado charter network where a quarter of students are ELs and most middle school math teachers are new, is piloting Premo, an AI planning module that scripts routines teaching math and English together, keyed to proficiency level. Not a chatbot: it runs on vetted curriculum and prints an exemplar. Experts say it supports coaching, not replaces it.",
+      "try": "Before your next math lesson, write one language objective beside the content objective (e.g., \"explain why, using because\") and have students say it aloud in pairs.",
       "lanes": [
-        "Newcomer",
         "Emerging",
+        "Progressing",
         "Admin"
       ]
     },
     {
-      "title": "Why These English and Science Teachers Joined Forces on Reading Instruction",
-      "url": "https://www.edweek.org/teaching-learning/why-these-english-and-science-teachers-joined-forces-on-reading-instruction/2026/12",
-      "source": "Education Week",
-      "date": "2026-12-29",
-      "take": "A New Hampshire English teacher and a seventh-grade science teacher mapped their units so Greek and Latin word parts taught in English appear the same week in biology. Thirty minutes a week, a quiz every ten word parts, now in its fourth year. ELs never come up, but morphology pays off in every content class at once.",
-      "try": "Pick three word parts from next week's science or history vocabulary (bio-, -ology, trans-), teach them Monday, and have ELs collect words using them all week.",
+      "title": "Career-Technical Ed. Has a Lot to Teach Us About Reading Instruction",
+      "url": "https://www.edweek.org/teaching-learning/opinion-career-technical-ed-has-a-lot-to-teach-us-about-reading-instruction/2026/12",
+      "source": "Education Week (Opinion)",
+      "date": "2026-12-18",
+      "take": "Two Portland school leaders argue literacy belongs in shop, auto and health-science classes, and show how: students read a bridge-failure report to justify design changes, or write a repair recommendation with cause, evidence and alternatives. A text becomes consequential when students must use it to decide something. That framing works for ELs, who need a reason to produce language.",
+      "try": "Take one technical text you already use (a schematic, a recipe, a lab sheet) and replace the summary task with a decision: what would you change, and why?",
       "lanes": [
-        "Emerging",
         "Progressing",
         "Challenge"
       ]
     },
     {
-      "title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
-      "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
-      "source": "The Hechinger Report (Proof Points)",
-      "date": "2026-12-14",
-      "take": "An NBER working paper tracked 350-plus districts that bought teacher-facing AI tools like MagicSchool and Diffit and found grade 3-8 scores about 0.07 standard deviations higher after two years, more in middle school math. Most teacher use was differentiating and translating materials, exactly what EL teachers ask of content teachers. Updated December 30; EL-specific gains were not measured.",
-      "try": "Run one reading passage through a leveling tool for your Emerging students, then check the output yourself for lost content before handing it out.",
+      "title": "School Screen Time Laws Are Evolving From ‘How Much?’ to ‘What Kind of Content?’",
+      "url": "https://www.the74million.org/article/school-screen-time-laws-are-evolving-from-how-much-to-what-kind-of-content/",
+      "source": "The 74 / Stateline",
+      "date": "2026-12-31",
+      "take": "A Stateline report, republished by The 74, tracks state screen-time laws shifting from minute caps to rules about what kind of content counts. Alabama's early-grade limits start January 1 and Iowa caps elementary digital instruction at 60 minutes a day. ELs lean on translation and speech tools, so be ready to justify them as interactive learning, not passive viewing.",
+      "try": "List which device tasks your ELs did this week, sort them into interactive versus passive, and swap one video-watching slot for a speaking or translation task.",
       "lanes": [
-        "Emerging",
-        "Progressing",
+        "Newcomer",
         "Admin"
       ]
     }
