@@ -1,41 +1,41 @@
 {
-  "updated": "2027-01-01T11:33:52Z",
+  "updated": "2027-01-02T11:26:08Z",
   "picks": [
     {
-      "title": "How an AI Tool Could Help New Math Teachers Plan Lessons for English Learners",
-      "url": "https://www.edweek.org/technology/how-an-ai-tool-could-help-new-math-teachers-plan-lessons-for-english-learners/2026/12",
-      "source": "Education Week",
-      "date": "2026-12-28",
-      "take": "DSST, a Colorado charter network where a quarter of students are ELs and most middle school math teachers are new, is piloting Premo, an AI planning module that scripts routines teaching math and English together, keyed to proficiency level. Not a chatbot: it runs on vetted curriculum and prints an exemplar. Experts say it supports coaching, not replaces it.",
-      "try": "Before your next math lesson, write one language objective beside the content objective (e.g., \"explain why, using because\") and have students say it aloud in pairs.",
-      "lanes": [
-        "Emerging",
-        "Progressing",
-        "Admin"
-      ]
-    },
-    {
-      "title": "Career-Technical Ed. Has a Lot to Teach Us About Reading Instruction",
-      "url": "https://www.edweek.org/teaching-learning/opinion-career-technical-ed-has-a-lot-to-teach-us-about-reading-instruction/2026/12",
-      "source": "Education Week (Opinion)",
-      "date": "2026-12-18",
-      "take": "Two Portland school leaders argue literacy belongs in shop, auto and health-science classes, and show how: students read a bridge-failure report to justify design changes, or write a repair recommendation with cause, evidence and alternatives. A text becomes consequential when students must use it to decide something. That framing works for ELs, who need a reason to produce language.",
-      "try": "Take one technical text you already use (a schematic, a recipe, a lab sheet) and replace the summary task with a decision: what would you change, and why?",
+      "title": "Word of the Year 2026: Agency",
+      "url": "https://languagemagazine.com/2026/12/31/word-of-the-year-2026-agency/",
+      "source": "Language Magazine",
+      "date": "2027-01-01",
+      "take": "Merriam-Webster's Peter Sokolowski explains why \"agency\" won 2026: it names a person's power to act and also describes AI systems that act on their own. He warns that AI fixing grammar is not the same as AI doing the thinking. For ELs, the word is a lesson in Latin roots and in the line between tool and substitute.",
+      "try": "Put \"agency,\" \"agent\" and \"agentic\" on the board, have students sort who or what is doing the acting in three sentences, then write one of their own.",
       "lanes": [
         "Progressing",
         "Challenge"
       ]
     },
     {
-      "title": "School Screen Time Laws Are Evolving From ‘How Much?’ to ‘What Kind of Content?’",
-      "url": "https://www.the74million.org/article/school-screen-time-laws-are-evolving-from-how-much-to-what-kind-of-content/",
-      "source": "The 74 / Stateline",
-      "date": "2026-12-31",
-      "take": "A Stateline report, republished by The 74, tracks state screen-time laws shifting from minute caps to rules about what kind of content counts. Alabama's early-grade limits start January 1 and Iowa caps elementary digital instruction at 60 minutes a day. ELs lean on translation and speech tools, so be ready to justify them as interactive learning, not passive viewing.",
-      "try": "List which device tasks your ELs did this week, sort them into interactive versus passive, and swap one video-watching slot for a speaking or translation task.",
+      "title": "A Team Effort: Collaborating Around Structured Literacy for English Learners",
+      "url": "https://www.colorincolorado.org/article/team-effort-collaborating-around-structured-literacy-english-learners",
+      "source": "Colorín Colorado",
+      "date": "2026-12-10",
+      "take": "A reading specialist and an ML specialist in Pennsylvania describe how they paired weekly observation with joint planning to serve secondary newcomers who needed daily reading intervention. Their lesson sequence is plain: review sounds, teach new ones, preview vocabulary, read a short passage, discuss, then talk. A small rural district could copy the setup with one shared progress document.",
+      "try": "Invite your EL teacher to watch one intervention lesson this week and agree on a single language support (sentence starters, visuals, gestures) to add next time.",
       "lanes": [
         "Newcomer",
+        "Emerging",
         "Admin"
+      ]
+    },
+    {
+      "title": "Reading Requires Instruction AND Practice",
+      "url": "https://languagemagazine.com/2026/12/07/reading-requires-instruction-and-practice/",
+      "source": "Language Magazine",
+      "date": "2026-12-07",
+      "take": "Scholastic's Michael Haggen argues schools have fixed foundational skills teaching but cut actual reading time, sometimes to under ten minutes in a 90-minute block. He proposes 20-20-20: twenty minutes in the literacy block, twenty across the day in content classes, twenty at home. ELs who only meet excerpts never build the stamina that state tests and ELPA21 reading demand.",
+      "try": "Time how many minutes your ELs spent reading continuous text today, then replace one worksheet tomorrow with ten minutes of a leveled article plus a two-sentence response.",
+      "lanes": [
+        "Emerging",
+        "Progressing"
       ]
     }
   ]
